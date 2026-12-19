@@ -10,20 +10,20 @@ A comprehensive Electronic Program Guide (EPG) collection for Indian television 
 Provides television program schedules and guide information for supported Indian TV channels.
 
 ```xml
-https://raw.githubusercontent.com/senvora/runn_tv/main/epg/runntv.xml.gz
+https://raw.githubusercontent.com/senvora/epg/main/epg/runntv.xml.gz
 ```
 
-[📥 Download RunnTV EPG](https://raw.githubusercontent.com/senvora/runn_tv/main/epg/runntv.xml.gz)
+[📥 Download RunnTV EPG](https://raw.githubusercontent.com/senvora/epg/main/epg/runntv.xml.gz)
 
 **2. Airtel EPG**
 
 Provides television program schedules and guide information from Airtel EPG.
 
 ```xml
-https://raw.githubusercontent.com/senvora/runn_tv/main/epg/airtel.xml.gz
+https://raw.githubusercontent.com/senvora/epg/main/epg/airtel.xml.gz
 ```
 
-[📥 Download Airtel EPG](https://raw.githubusercontent.com/senvora/runn_tv/main/epg/airtel.xml.gz)
+[📥 Download Airtel EPG](https://raw.githubusercontent.com/senvora/epg/main/epg/airtel.xml.gz)
 
 ## Compatibility
 Compatible with IPTV players that support XMLTV EPG formats, including:
