@@ -1,0 +1,66 @@
+name: Generate EPG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-epg
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      TZ: Asia/Kolkata
+      EPG_TIMEZONE: Asia/Kolkata
+      RUNNTV_JSON_URL: ${{ secrets.RUNNTV_JSON_URL }}
+      SAMSUNG_PLAYLIST_URL: ${{ secrets.SAMSUNG_PLAYLIST_URL }}
+
+    steps:
+      # ======================================================
+      # CHECKOUT REPOSITORY
+      # ======================================================
+
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      # ======================================================
+      # SETUP NODE.JS
+      # ======================================================
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
+      # ======================================================
+      # RUN UNIVERSAL EPG SCHEDULER
+      # ======================================================
+
+      - name: Generate EPG
+        run: node scripts/index.js
+
+      # ======================================================
+      # CLEANUP TEMPORARY FILES
+      # ======================================================
+
+      - name: Cleanup EPG Source & Uncompressed XML
+        run: |
+          rm -rf .epg-source
+          rm -f epg/airtel.xml
+          
+      # ======================================================
+      # COMMIT & PUSH GENERATED FILES
+      # ======================================================
+
+      - name: Commit & Push EPG
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Auto Updated"
