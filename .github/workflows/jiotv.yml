@@ -1,0 +1,185 @@
+name: Jio EPG Generator
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jiotv-epg-generator
+  cancel-in-progress: false
+
+jobs:
+  generate-epg:
+    name: Generate JioTV EPG
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    env:
+      TZ: Asia/Kolkata
+      JIOTV_EPG_API: ${{ vars.JIOTV_EPG_API }}
+      HPROXY_API_URL: ${{ vars.HPROXY_API_URL }}
+
+    steps:
+      # ======================================================
+      # 1. CHECKOUT REPOSITORY
+      # ======================================================
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          show-progress: false
+
+      # ======================================================
+      # 2. SETUP NODE.JS
+      # ======================================================
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # ======================================================
+      # 3. SYNCHRONIZE AND INSTALL DEPENDENCIES
+      # ======================================================
+
+      - name: Synchronize and install dependencies
+        run: |
+          set -euo pipefail
+
+          if [ ! -f package.json ]; then
+            echo "::error::package.json not found."
+            exit 1
+          fi
+
+          npm install axios@latest https-proxy-agent@latest \
+            --save \
+            --no-audit \
+            --no-fund \
+            > /dev/null 2>&1
+
+          npm ci --no-audit --no-fund \
+            > /dev/null 2>&1
+
+          echo "Dependencies synchronized and installed."
+
+      # ======================================================
+      # 4. RUN JIOTV EPG GENERATOR
+      # ======================================================
+
+      - name: Run JioTV EPG generator
+        id: generate
+        run: |
+          set -euo pipefail
+
+          if ! node scripts/jiotv.js > /dev/null 2>&1; then
+            echo "::error::JioTV EPG generation failed. Check the script configuration and API connectivity."
+            exit 1
+          fi
+
+          echo "JioTV EPG generation completed."
+
+      # ======================================================
+      # 5. VERIFY GENERATED FILES
+      # ======================================================
+
+      - name: Verify generated files
+        id: verify
+        run: |
+          set -euo pipefail
+
+          test -s epg/jiotv.xml.gz || {
+            echo "::error::EPG GZIP file missing or empty."
+            exit 1
+          }
+
+          test -s epg/channels.json || {
+            echo "::error::Channel list missing or empty."
+            exit 1
+          }
+
+          gzip -t epg/jiotv.xml.gz || {
+            echo "::error::EPG GZIP integrity check failed."
+            exit 1
+          }
+
+          node -e "
+            JSON.parse(
+              require('node:fs').readFileSync(
+                'epg/channels.json',
+                'utf8'
+              )
+            )
+          " || {
+            echo "::error::Channel JSON validation failed."
+            exit 1
+          }
+
+          echo "Output verification passed."
+
+      # ======================================================
+      # 6. COMMIT AND PUSH
+      # ======================================================
+
+      - name: Commit and push
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "senvora"
+          git config user.email "192395417+senvora@users.noreply.github.com"
+
+          git add \
+            package.json \
+            package-lock.json \
+            epg/channels.json \
+            epg/jiotv.xml.gz
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Auto Updated JioTV EPG" \
+            > /dev/null 2>&1
+
+          for attempt in 1 2 3; do
+            git fetch origin main > /dev/null 2>&1
+
+            if ! git rebase origin/main > /dev/null 2>&1; then
+              git rebase --abort > /dev/null 2>&1 || true
+              echo "::error::Git rebase failed."
+              exit 1
+            fi
+
+            if git push origin HEAD:main > /dev/null 2>&1; then
+              echo "JioTV EPG successfully pushed."
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "::error::Failed to push after 3 attempts."
+          exit 1
+
+      # ======================================================
+      # 7. FINAL SUMMARY
+      # ======================================================
+
+      - name: Jio EPG Generator Summary
+        if: always()
+        run: |
+          echo "======================================"
+          echo "          JIO EPG GENERATOR"
+          echo "======================================"
+          echo "Timezone: Asia/Kolkata"
+          echo "Generation: ${{ steps.generate.outcome || 'Not run' }}"
+          echo "Verification: ${{ steps.verify.outcome || 'Not run' }}"
+          echo "Commit & push: ${{ steps.commit.outcome || 'Not run' }}"
+          echo "Workflow status: ${{ job.status }}"
+          echo "======================================"

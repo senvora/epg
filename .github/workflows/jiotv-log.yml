@@ -1,0 +1,207 @@
+name: Jio EPG Generator Log
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jiotv-epg-generator-log
+  cancel-in-progress: false
+
+jobs:
+  generate-epg:
+    name: Generate JioTV EPG
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    env:
+      TZ: Asia/Kolkata
+      JIOTV_EPG_API: ${{ vars.JIOTV_EPG_API }}
+      HPROXY_API_URL: ${{ vars.HPROXY_API_URL }}
+
+    steps:
+      # ------------------------------------------------------
+      # 1. CHECKOUT REPOSITORY
+      # ------------------------------------------------------
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      # ------------------------------------------------------
+      # 2. SETUP NODE.JS
+      # ------------------------------------------------------
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # ------------------------------------------------------
+      # 3. SYNCHRONIZE PACKAGE FILES AND INSTALL DEPENDENCIES
+      # ------------------------------------------------------
+
+      - name: Synchronize and install dependencies
+        run: |
+          set -euo pipefail
+
+          echo "Checking package.json..."
+
+          if [ ! -f package.json ]; then
+            echo "::error::package.json not found."
+            exit 1
+          fi
+
+          echo "Updating required dependencies..."
+
+          npm install axios@latest https-proxy-agent@latest \
+            --save \
+            --no-audit \
+            --no-fund
+
+          echo "Installing synchronized dependencies..."
+
+          npm ci --no-audit --no-fund
+
+          echo "Dependencies installed successfully."
+
+      # ------------------------------------------------------
+      # 4. GENERATE EPG AND UPDATE CHANNEL LIST
+      # ------------------------------------------------------
+
+      - name: Run JioTV EPG generator
+        id: generate
+        run: |
+          set -euo pipefail
+
+          node scripts/jiotv.js
+
+          echo "JioTV EPG generation completed."
+
+      # ------------------------------------------------------
+      # 5. VERIFY OUTPUT FILES
+      # ------------------------------------------------------
+
+      - name: Verify generated files
+        id: verify
+        run: |
+          set -euo pipefail
+
+          if [ ! -f "epg/jiotv.xml.gz" ]; then
+            echo "::error::epg/jiotv.xml.gz was not generated."
+            exit 1
+          fi
+
+          if [ ! -f "epg/channels.json" ]; then
+            echo "::error::epg/channels.json was not generated."
+            exit 1
+          fi
+
+          echo "Both output files found."
+
+          # Verify GZIP integrity
+          gzip -t epg/jiotv.xml.gz
+
+          echo "GZIP integrity check passed."
+
+          # Verify channel JSON syntax
+          node -e "
+            JSON.parse(
+              require('node:fs').readFileSync(
+                'epg/channels.json',
+                'utf8'
+              )
+            );
+            console.log('Channel JSON validation passed.');
+          "
+
+          echo "----------------------------------------"
+          echo "Generated files:"
+          echo "----------------------------------------"
+
+          ls -lh \
+            package.json \
+            package-lock.json \
+            epg/jiotv.xml.gz \
+            epg/channels.json
+
+      # ------------------------------------------------------
+      # 6. COMMIT, FETCH LATEST AND PUSH
+      # ------------------------------------------------------
+
+      - name: Commit, Pull & Push EPG
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Stage dependency and generated files
+          git add \
+            package.json \
+            package-lock.json \
+            epg/channels.json \
+            epg/jiotv.xml.gz
+
+          # Check whether any file has changed
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          # Create local commit
+          git commit -m "Auto Updated JioTV EPG"
+
+          # Fetch latest changes immediately before pushing
+          for attempt in 1 2 3; do
+            echo "----------------------------------------"
+            echo "Push attempt: $attempt"
+            echo "----------------------------------------"
+
+            # Fetch latest remote main
+            git fetch origin main
+
+            # Rebase local commit onto latest main
+            if ! git rebase origin/main; then
+              echo "ERROR: Rebase conflict detected."
+              git rebase --abort || true
+              exit 1
+            fi
+
+            # Push updated branch
+            if git push origin HEAD:main; then
+              echo "Successfully pushed JioTV EPG, channel list and dependency files."
+              exit 0
+            fi
+
+            echo "Push failed. Another workflow may have updated main."
+
+            sleep 5
+          done
+
+          echo "ERROR: Failed to push after 3 attempts."
+          exit 1
+
+      # ------------------------------------------------------
+      # 7. FINAL SUMMARY
+      # ------------------------------------------------------
+
+      - name: Jio EPG Generator Summary
+        if: always()
+        run: |
+          echo "======================================"
+          echo "         JIO EPG GENERATOR"
+          echo "======================================"
+          echo "Timezone: Asia/Kolkata"
+          echo "Generation: ${{ steps.generate.outcome || 'Not run' }}"
+          echo "Verification: ${{ steps.verify.outcome || 'Not run' }}"
+          echo "Commit & push: ${{ steps.commit.outcome || 'Not run' }}"
+          echo "Workflow status: ${{ job.status }}"
+          echo "======================================"

@@ -1,0 +1,143 @@
+name: Generate EPG All
+
+on:
+  workflow_dispatch:
+
+env:
+  TZ: Asia/Kolkata
+  EPG_TIMEZONE: Asia/Kolkata
+
+  RUN_ALL_ENABLED: "true"
+
+  RUNNTV_JSON_URL: ${{ secrets.RUNNTV_JSON_URL }}
+  SAMSUNG_PLAYLIST_URL: ${{ secrets.SAMSUNG_PLAYLIST_URL }}
+  JIOTV_EPG_URL: ${{ secrets.JIOTV_EPG_URL }}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-epg-all
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      # ------------------------------------------------------
+      # 1. CHECKOUT REPOSITORY
+      # ------------------------------------------------------
+
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          show-progress: false
+
+      # ------------------------------------------------------
+      # 2. SETUP NODE.JS
+      # ------------------------------------------------------
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
+      # ------------------------------------------------------
+      # 3. SYNCHRONIZE AND INSTALL DEPENDENCIES
+      # ------------------------------------------------------
+
+      - name: Synchronize and Install Dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [ ! -f package.json ]; then
+            echo "::error::package.json not found."
+            exit 1
+          fi
+
+          echo "Synchronizing package-lock.json..."
+
+          npm install --package-lock-only --no-audit --no-fund
+
+          echo "Installing dependencies..."
+
+          npm ci --no-audit --no-fund
+
+          echo "Dependencies installed successfully."
+
+      # ------------------------------------------------------
+      # 4. SHOW EPG EXECUTION MODE
+      # ------------------------------------------------------
+
+      - name: Show EPG Execution Mode
+        run: |
+          echo "Timezone: $EPG_TIMEZONE"
+          echo "Run all enabled: $RUN_ALL_ENABLED"
+
+          if [ "$RUN_ALL_ENABLED" = "true" ]; then
+            echo "Mode: RUN ALL ENABLED SCRIPTS"
+          else
+            echo "Mode: RESPECT INDIVIDUAL INTERVALS"
+          fi
+
+      # ------------------------------------------------------
+      # 5. GENERATE EPG
+      # ------------------------------------------------------
+
+      - name: Generate EPG
+        id: generate
+        run: |
+          set -euo pipefail
+          node scripts/index.js
+          echo "EPG generation completed successfully."
+
+      # ------------------------------------------------------
+      # 6. CLEANUP EPG SOURCE & UNCOMPRESSED XML
+      # ------------------------------------------------------
+
+      - name: Cleanup EPG Source & Uncompressed XML
+        id: cleanup
+        run: |
+          set -euo pipefail
+
+          rm -rf .epg-source
+          rm -f epg/airtel.xml
+
+          echo "Cleanup completed."
+
+      # ------------------------------------------------------
+      # 7. COMMIT & PUSH EPG
+      # ------------------------------------------------------
+
+      - name: Commit & Push EPG
+        id: commit
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Auto Updated"
+          file_pattern: .
+          commit_user_name: senvora
+          commit_user_email: 192395417+senvora@users.noreply.github.com
+          commit_author: senvora <192395417+senvora@users.noreply.github.com>
+
+      # ------------------------------------------------------
+      # 8. FINAL SUMMARY
+      # ------------------------------------------------------
+
+      - name: Generate EPG Summary
+        if: always()
+        run: |
+          echo "======================================"
+          echo "             GENERATE EPG ALL"
+          echo "======================================"
+          echo "Timezone: $EPG_TIMEZONE"
+          echo "Execution mode: $RUN_ALL_ENABLED"
+          echo "EPG generation: ${{ steps.generate.outcome || 'Not run' }}"
+          echo "Cleanup: ${{ steps.cleanup.outcome || 'Not run' }}"
+          echo "Commit & push: ${{ steps.commit.outcome || 'Not run' }}"
+          echo "Workflow status: ${{ job.status }}"
+          echo "======================================"

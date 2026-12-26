@@ -1,0 +1,6284 @@
+[
+  {
+    "channel_id": 143,
+    "channel_name": "CNBC TV18 Prime",
+    "category": null,
+    "logo_url": "CNBCTV18Prime1.png"
+  },
+  {
+    "channel_id": 144,
+    "channel_name": "Colors HD",
+    "category": null,
+    "logo_url": "ColorsHD1.png"
+  },
+  {
+    "channel_id": 146,
+    "channel_name": "History TV18 HD",
+    "category": null,
+    "logo_url": "History_HD.png"
+  },
+  {
+    "channel_id": 151,
+    "channel_name": "Movies Now HD",
+    "category": null,
+    "logo_url": "Movies_Now_HD.png"
+  },
+  {
+    "channel_id": 154,
+    "channel_name": "Sony SAB",
+    "category": null,
+    "logo_url": "Sony_SAB.png"
+  },
+  {
+    "channel_id": 155,
+    "channel_name": "Sony Ten 5 HD",
+    "category": null,
+    "logo_url": "Six_HD.png"
+  },
+  {
+    "channel_id": 156,
+    "channel_name": "Star Gold HD",
+    "category": null,
+    "logo_url": "StarGoldHD11.png"
+  },
+  {
+    "channel_id": 162,
+    "channel_name": "Sony Ten 1 HD",
+    "category": null,
+    "logo_url": "Ten_HD.png"
+  },
+  {
+    "channel_id": 164,
+    "channel_name": "Travelxp HD",
+    "category": null,
+    "logo_url": "Travel_XP_HD.png"
+  },
+  {
+    "channel_id": 166,
+    "channel_name": "Cartoon Network Telugu",
+    "category": null,
+    "logo_url": "CNTelugu1.png"
+  },
+  {
+    "channel_id": 173,
+    "channel_name": "Aaj Tak",
+    "category": null,
+    "logo_url": "Aaj_Tak.png"
+  },
+  {
+    "channel_id": 175,
+    "channel_name": "Aastha",
+    "category": null,
+    "logo_url": "Aastha.png"
+  },
+  {
+    "channel_id": 177,
+    "channel_name": "ABP News India",
+    "category": null,
+    "logo_url": "ABP_News_India.png"
+  },
+  {
+    "channel_id": 180,
+    "channel_name": "Asianet News",
+    "category": null,
+    "logo_url": "Asianet_News.png"
+  },
+  {
+    "channel_id": 182,
+    "channel_name": "B4U Movies",
+    "category": null,
+    "logo_url": "b4u_movies.png"
+  },
+  {
+    "channel_id": 183,
+    "channel_name": "B4U Music",
+    "category": null,
+    "logo_url": "B4U_Music.png"
+  },
+  {
+    "channel_id": 190,
+    "channel_name": "CNBC Awaaz",
+    "category": null,
+    "logo_url": "CNBCAwaaz1.png"
+  },
+  {
+    "channel_id": 193,
+    "channel_name": "CNN",
+    "category": null,
+    "logo_url": "CNN.png"
+  },
+  {
+    "channel_id": 196,
+    "channel_name": "Colors Gujarati",
+    "category": null,
+    "logo_url": "ColorsGujarati2.png"
+  },
+  {
+    "channel_id": 202,
+    "channel_name": "DD National",
+    "category": null,
+    "logo_url": "DD_National.png"
+  },
+  {
+    "channel_id": 203,
+    "channel_name": "DD News",
+    "category": null,
+    "logo_url": "DD_News.png"
+  },
+  {
+    "channel_id": 204,
+    "channel_name": "DD Sports",
+    "category": null,
+    "logo_url": "DD_Sports.png"
+  },
+  {
+    "channel_id": 212,
+    "channel_name": "ET Now",
+    "category": null,
+    "logo_url": "ET_Now.png"
+  },
+  {
+    "channel_id": 231,
+    "channel_name": "News 18 India",
+    "category": null,
+    "logo_url": "IBN_7.png"
+  },
+  {
+    "channel_id": 232,
+    "channel_name": "News18 Marathi",
+    "category": null,
+    "logo_url": "News18Lokmat.png"
+  },
+  {
+    "channel_id": 235,
+    "channel_name": "India TV",
+    "category": null,
+    "logo_url": "IndiaTV1.png"
+  },
+  {
+    "channel_id": 242,
+    "channel_name": "Discovery English",
+    "category": null,
+    "logo_url": "DiscoveryEng1.png"
+  },
+  {
+    "channel_id": 248,
+    "channel_name": "MTV",
+    "category": null,
+    "logo_url": "MTV2.png"
+  },
+  {
+    "channel_id": 250,
+    "channel_name": "Music India",
+    "category": null,
+    "logo_url": "Music_India.png"
+  },
+  {
+    "channel_id": 252,
+    "channel_name": "ETV Cinema",
+    "category": null,
+    "logo_url": "ETV_Cinema.png"
+  },
+  {
+    "channel_id": 255,
+    "channel_name": "NDTV",
+    "category": null,
+    "logo_url": "NDTV_24x7_1.png"
+  },
+  {
+    "channel_id": 258,
+    "channel_name": "NDTV India",
+    "category": null,
+    "logo_url": "NDTVIndia1.png"
+  },
+  {
+    "channel_id": 259,
+    "channel_name": "NDTV Profit",
+    "category": null,
+    "logo_url": "NDTV_Profit.png"
+  },
+  {
+    "channel_id": 279,
+    "channel_name": "Colors Rishtey",
+    "category": null,
+    "logo_url": "ColorsRishtey1.png"
+  },
+  {
+    "channel_id": 286,
+    "channel_name": "Animal Planet HD English",
+    "category": null,
+    "logo_url": "AnimalPlanetHDEng1.png"
+  },
+  {
+    "channel_id": 288,
+    "channel_name": "Sanskar",
+    "category": null,
+    "logo_url": "Sanskar.png"
+  },
+  {
+    "channel_id": 289,
+    "channel_name": "Sony Max SD",
+    "category": null,
+    "logo_url": "Sony_Max_SD.png"
+  },
+  {
+    "channel_id": 290,
+    "channel_name": "sonic Tamil",
+    "category": null,
+    "logo_url": "SonicTamil2.png"
+  },
+  {
+    "channel_id": 291,
+    "channel_name": "SET HD",
+    "category": null,
+    "logo_url": "Sony_HD.png"
+  },
+  {
+    "channel_id": 317,
+    "channel_name": "Star Jalsha HD",
+    "category": null,
+    "logo_url": "StarJalshaHD1.png"
+  },
+  {
+    "channel_id": 336,
+    "channel_name": "Star Pravah HD",
+    "category": null,
+    "logo_url": "StarPravahHD1.png"
+  },
+  {
+    "channel_id": 368,
+    "channel_name": "Star Vijay HD",
+    "category": null,
+    "logo_url": "StarVijayHD1.png"
+  },
+  {
+    "channel_id": 370,
+    "channel_name": "Suvarna HD",
+    "category": null,
+    "logo_url": "SuvarnaHD1.png"
+  },
+  {
+    "channel_id": 383,
+    "channel_name": "Times NOW",
+    "category": null,
+    "logo_url": "Times_NOW.png"
+  },
+  {
+    "channel_id": 400,
+    "channel_name": "PM e Vidya 01",
+    "category": null,
+    "logo_url": "evidya_1.png"
+  },
+  {
+    "channel_id": 401,
+    "channel_name": "Swayam Prabha 19",
+    "category": null,
+    "logo_url": "Swayam_Prabha_19.png"
+  },
+  {
+    "channel_id": 402,
+    "channel_name": "PM e Vidya 02",
+    "category": null,
+    "logo_url": "evidya_2.png"
+  },
+  {
+    "channel_id": 403,
+    "channel_name": "Swayam Prabha 20",
+    "category": null,
+    "logo_url": "Swayam_Prabha_20.png"
+  },
+  {
+    "channel_id": 404,
+    "channel_name": "PM e Vidya 07",
+    "category": null,
+    "logo_url": "evidya_7.png"
+  },
+  {
+    "channel_id": 405,
+    "channel_name": "PM e Vidya 03",
+    "category": null,
+    "logo_url": "evidya_3.png"
+  },
+  {
+    "channel_id": 406,
+    "channel_name": "PM e Vidya 04",
+    "category": null,
+    "logo_url": "evidya_4.png"
+  },
+  {
+    "channel_id": 407,
+    "channel_name": "PM e Vidya 05",
+    "category": null,
+    "logo_url": "evidya_5.png"
+  },
+  {
+    "channel_id": 408,
+    "channel_name": "PM e Vidya 06",
+    "category": null,
+    "logo_url": "evidya_6.png"
+  },
+  {
+    "channel_id": 409,
+    "channel_name": "PM e Vidya 08",
+    "category": null,
+    "logo_url": "_evidya_8.png"
+  },
+  {
+    "channel_id": 410,
+    "channel_name": "PM e Vidya 09",
+    "category": null,
+    "logo_url": "evidya_9.png"
+  },
+  {
+    "channel_id": 411,
+    "channel_name": "PM e Vidya 10",
+    "category": null,
+    "logo_url": "evidya_10.png"
+  },
+  {
+    "channel_id": 412,
+    "channel_name": "Wion",
+    "category": null,
+    "logo_url": "Wion1.png"
+  },
+  {
+    "channel_id": 417,
+    "channel_name": "J Movies",
+    "category": null,
+    "logo_url": "J_Movies.png"
+  },
+  {
+    "channel_id": 418,
+    "channel_name": "Jaya Plus",
+    "category": null,
+    "logo_url": "Jaya_Plus.png"
+  },
+  {
+    "channel_id": 419,
+    "channel_name": "Jaya TV HD",
+    "category": null,
+    "logo_url": "Jaya_TV_HD.png"
+  },
+  {
+    "channel_id": 420,
+    "channel_name": "Jaya Max",
+    "category": null,
+    "logo_url": "Jaya_Max.png"
+  },
+  {
+    "channel_id": 422,
+    "channel_name": "In Goa 24x7",
+    "category": null,
+    "logo_url": "InGoa24x7.png"
+  },
+  {
+    "channel_id": 429,
+    "channel_name": "Colors Tamil HD",
+    "category": null,
+    "logo_url": "ColorsTamilHD1.png"
+  },
+  {
+    "channel_id": 440,
+    "channel_name": "9X Jalwa",
+    "category": null,
+    "logo_url": "9XJalwa1.png"
+  },
+  {
+    "channel_id": 441,
+    "channel_name": "9x Jhakaas",
+    "category": null,
+    "logo_url": "9xJhakaas22.png"
+  },
+  {
+    "channel_id": 442,
+    "channel_name": "Zee 24 Taas",
+    "category": null,
+    "logo_url": "Zee24Taas1.png"
+  },
+  {
+    "channel_id": 443,
+    "channel_name": "Asianet HD",
+    "category": null,
+    "logo_url": "AsianetHD1.png"
+  },
+  {
+    "channel_id": 457,
+    "channel_name": "Jalsha Movies HD",
+    "category": null,
+    "logo_url": "JalsaMoviesHD1.png"
+  },
+  {
+    "channel_id": 459,
+    "channel_name": "Asianet Movies HD",
+    "category": null,
+    "logo_url": "AsianetMoviesHD1.png"
+  },
+  {
+    "channel_id": 463,
+    "channel_name": "Discovery HD English",
+    "category": null,
+    "logo_url": "DiscoveryHDEng12.png"
+  },
+  {
+    "channel_id": 464,
+    "channel_name": "Zee 24 Ghanta",
+    "category": null,
+    "logo_url": "Zee24Ghanta1.png"
+  },
+  {
+    "channel_id": 465,
+    "channel_name": "Jaihind tv",
+    "category": null,
+    "logo_url": "Jaihind_tv.png"
+  },
+  {
+    "channel_id": 466,
+    "channel_name": "Dharma Sandesh",
+    "category": null,
+    "logo_url": "Arihant_TV.png"
+  },
+  {
+    "channel_id": 471,
+    "channel_name": "Sony SAB HD",
+    "category": null,
+    "logo_url": "SonySAB.png"
+  },
+  {
+    "channel_id": 474,
+    "channel_name": "Sony Pal",
+    "category": null,
+    "logo_url": "SonyPAL.png"
+  },
+  {
+    "channel_id": 476,
+    "channel_name": "Sony Max HD",
+    "category": null,
+    "logo_url": "SonyMAX.png"
+  },
+  {
+    "channel_id": 477,
+    "channel_name": "MN+ HD",
+    "category": null,
+    "logo_url": "MNPLUS.png"
+  },
+  {
+    "channel_id": 479,
+    "channel_name": "TLC HD English",
+    "category": null,
+    "logo_url": "TLCHDEnglish.png"
+  },
+  {
+    "channel_id": 482,
+    "channel_name": "Colors Cineplex",
+    "category": null,
+    "logo_url": "ColorsCineplex1.png"
+  },
+  {
+    "channel_id": 483,
+    "channel_name": "Sony MAX2",
+    "category": null,
+    "logo_url": "SonyMAX2.png"
+  },
+  {
+    "channel_id": 489,
+    "channel_name": "CNBC TV18",
+    "category": null,
+    "logo_url": "CNBCTV181.png"
+  },
+  {
+    "channel_id": 490,
+    "channel_name": "CNBC Bajar",
+    "category": null,
+    "logo_url": "CNBCBajar1.png"
+  },
+  {
+    "channel_id": 491,
+    "channel_name": "Mirror Now",
+    "category": null,
+    "logo_url": "MirrorNow.png"
+  },
+  {
+    "channel_id": 492,
+    "channel_name": "CNN NEWS18",
+    "category": null,
+    "logo_url": "CNNNEWS18.png"
+  },
+  {
+    "channel_id": 493,
+    "channel_name": "India Today",
+    "category": null,
+    "logo_url": "India_Today.png"
+  },
+  {
+    "channel_id": 494,
+    "channel_name": "AL Jazeera",
+    "category": null,
+    "logo_url": "AL_Jazeera.png"
+  },
+  {
+    "channel_id": 495,
+    "channel_name": "News X",
+    "category": null,
+    "logo_url": "News_X.png"
+  },
+  {
+    "channel_id": 496,
+    "channel_name": "dw",
+    "category": null,
+    "logo_url": "dw.png"
+  },
+  {
+    "channel_id": 498,
+    "channel_name": "India news",
+    "category": null,
+    "logo_url": "India_news.png"
+  },
+  {
+    "channel_id": 499,
+    "channel_name": "News Nation",
+    "category": null,
+    "logo_url": "News_Nation.png"
+  },
+  {
+    "channel_id": 501,
+    "channel_name": "News 24",
+    "category": null,
+    "logo_url": "News_24.png"
+  },
+  {
+    "channel_id": 502,
+    "channel_name": "Good News Today",
+    "category": null,
+    "logo_url": "Tez.png"
+  },
+  {
+    "channel_id": 503,
+    "channel_name": "IBC24",
+    "category": null,
+    "logo_url": "IBC-24.png"
+  },
+  {
+    "channel_id": 504,
+    "channel_name": "Zee News",
+    "category": null,
+    "logo_url": "ZeeNews1.png"
+  },
+  {
+    "channel_id": 510,
+    "channel_name": "VIP News",
+    "category": null,
+    "logo_url": "VIP_News.png"
+  },
+  {
+    "channel_id": 511,
+    "channel_name": "Mh One News",
+    "category": null,
+    "logo_url": "Mh_One_News.png"
+  },
+  {
+    "channel_id": 512,
+    "channel_name": "India News UP",
+    "category": null,
+    "logo_url": "India_News_UP.png"
+  },
+  {
+    "channel_id": 513,
+    "channel_name": "India News Rajasthan",
+    "category": null,
+    "logo_url": "India_News_Rajasthan.png"
+  },
+  {
+    "channel_id": 514,
+    "channel_name": "Sony Ten 1",
+    "category": null,
+    "logo_url": "Ten_1.png"
+  },
+  {
+    "channel_id": 515,
+    "channel_name": "India News MP",
+    "category": null,
+    "logo_url": "India_News_MP.png"
+  },
+  {
+    "channel_id": 516,
+    "channel_name": "India News Haryana",
+    "category": null,
+    "logo_url": "India_News_Haryana.png"
+  },
+  {
+    "channel_id": 517,
+    "channel_name": "Chardikla Time TV",
+    "category": null,
+    "logo_url": "Chardikla_Time_TV.png"
+  },
+  {
+    "channel_id": 518,
+    "channel_name": "Sudarshan",
+    "category": null,
+    "logo_url": "Sudarshan.png"
+  },
+  {
+    "channel_id": 519,
+    "channel_name": "Sadhna News Plus",
+    "category": null,
+    "logo_url": "Sadhna_News_Plus.png"
+  },
+  {
+    "channel_id": 520,
+    "channel_name": "Sansad TV HD",
+    "category": null,
+    "logo_url": "DD_Rajyasabha.png"
+  },
+  {
+    "channel_id": 522,
+    "channel_name": "Sansad TV",
+    "category": null,
+    "logo_url": "Loksabha_TV.png"
+  },
+  {
+    "channel_id": 523,
+    "channel_name": "Ten 2",
+    "category": null,
+    "logo_url": "Ten_2.png"
+  },
+  {
+    "channel_id": 524,
+    "channel_name": "Sony Ten 3 Hindi",
+    "category": null,
+    "logo_url": "Ten_3.png"
+  },
+  {
+    "channel_id": 525,
+    "channel_name": "Sony Ten 5",
+    "category": null,
+    "logo_url": "Sony_Six_SD.png"
+  },
+  {
+    "channel_id": 527,
+    "channel_name": "Investigation Discovery Hindi",
+    "category": null,
+    "logo_url": "IDHindi1.png"
+  },
+  {
+    "channel_id": 528,
+    "channel_name": "DD India",
+    "category": null,
+    "logo_url": "DD_India.png"
+  },
+  {
+    "channel_id": 529,
+    "channel_name": "News18 MP Chhattisgarh",
+    "category": null,
+    "logo_url": "News18MPCG.png"
+  },
+  {
+    "channel_id": 530,
+    "channel_name": "News18 UP Uttarakhand",
+    "category": null,
+    "logo_url": "News18UPUttarakhand.png"
+  },
+  {
+    "channel_id": 531,
+    "channel_name": "News18 Rajasthan",
+    "category": null,
+    "logo_url": "News18Rajasthan.png"
+  },
+  {
+    "channel_id": 533,
+    "channel_name": "Raj Pariwar",
+    "category": null,
+    "logo_url": "Raj_Pariwar.png"
+  },
+  {
+    "channel_id": 536,
+    "channel_name": "DD Madhya Pradesh",
+    "category": null,
+    "logo_url": "DD_Madhya_Pradesh.png"
+  },
+  {
+    "channel_id": 538,
+    "channel_name": "DD Rajasthan (Jaipur)",
+    "category": null,
+    "logo_url": "DD_Rajasthan_Jaipur.png"
+  },
+  {
+    "channel_id": 539,
+    "channel_name": "DD Bihar",
+    "category": null,
+    "logo_url": "DD_Bihar.png"
+  },
+  {
+    "channel_id": 540,
+    "channel_name": "DD Uttar Pradesh",
+    "category": null,
+    "logo_url": "DD_Uttar_Pradesh.png"
+  },
+  {
+    "channel_id": 541,
+    "channel_name": "Discovery Turbo",
+    "category": null,
+    "logo_url": "DiscoveryTurbo1.png"
+  },
+  {
+    "channel_id": 542,
+    "channel_name": "Pogo Tamil",
+    "category": null,
+    "logo_url": "Pogo_Tamil.png"
+  },
+  {
+    "channel_id": 543,
+    "channel_name": "Nick Telugu",
+    "category": null,
+    "logo_url": "Nick_Telugu.png"
+  },
+  {
+    "channel_id": 544,
+    "channel_name": "Nick Junior",
+    "category": null,
+    "logo_url": "Nick_Junior.png"
+  },
+  {
+    "channel_id": 545,
+    "channel_name": "Nick Hindi",
+    "category": null,
+    "logo_url": "Nick_Hindi.png"
+  },
+  {
+    "channel_id": 546,
+    "channel_name": "Nick Tamil",
+    "category": null,
+    "logo_url": "Nick_Tamil.png"
+  },
+  {
+    "channel_id": 548,
+    "channel_name": "Nickelodeon Jr.",
+    "category": null,
+    "logo_url": "Nickelodeon_Jr.png"
+  },
+  {
+    "channel_id": 550,
+    "channel_name": "Discovery Kids Tamil",
+    "category": null,
+    "logo_url": "DiscoveryKidsTam1.png"
+  },
+  {
+    "channel_id": 551,
+    "channel_name": "TEST14 HD",
+    "category": null,
+    "logo_url": "TEST14_HD.png"
+  },
+  {
+    "channel_id": 554,
+    "channel_name": "Discovery Kids Hindi",
+    "category": null,
+    "logo_url": "DiscoveryKidsHin1.png"
+  },
+  {
+    "channel_id": 555,
+    "channel_name": "Chintu TV",
+    "category": null,
+    "logo_url": "Chintu_TV.png"
+  },
+  {
+    "channel_id": 556,
+    "channel_name": "Kochu TV",
+    "category": null,
+    "logo_url": "Kochu_TV.png"
+  },
+  {
+    "channel_id": 557,
+    "channel_name": "Chutti TV",
+    "category": null,
+    "logo_url": "Chutti_TV.png"
+  },
+  {
+    "channel_id": 558,
+    "channel_name": "Kushi TV",
+    "category": null,
+    "logo_url": "Kushi_TV.png"
+  },
+  {
+    "channel_id": 559,
+    "channel_name": "Pogo Hindi",
+    "category": null,
+    "logo_url": "Pogo_Hindi.png"
+  },
+  {
+    "channel_id": 560,
+    "channel_name": "GOOD TiMES",
+    "category": null,
+    "logo_url": "NDTV_Good_Times.png"
+  },
+  {
+    "channel_id": 561,
+    "channel_name": "Food Food",
+    "category": null,
+    "logo_url": "Food_Food.png"
+  },
+  {
+    "channel_id": 562,
+    "channel_name": "Travelxp HD Hindi",
+    "category": null,
+    "logo_url": "Travel_XP.png"
+  },
+  {
+    "channel_id": 563,
+    "channel_name": "Kaumudy TV",
+    "category": null,
+    "logo_url": "Kaumudy_TV.png"
+  },
+  {
+    "channel_id": 565,
+    "channel_name": "ETV Music",
+    "category": null,
+    "logo_url": "ETVMusic12.png"
+  },
+  {
+    "channel_id": 566,
+    "channel_name": "Animal Planet Hindi",
+    "category": null,
+    "logo_url": "AnimalPlanetHin1.png"
+  },
+  {
+    "channel_id": 567,
+    "channel_name": "Animal Planet English",
+    "category": null,
+    "logo_url": "AnimalPlanetEng1.png"
+  },
+  {
+    "channel_id": 568,
+    "channel_name": "Discovery Science English",
+    "category": null,
+    "logo_url": "DiscoveryScienceEng.png"
+  },
+  {
+    "channel_id": 569,
+    "channel_name": "D Tamil",
+    "category": null,
+    "logo_url": "Discovery_Channel_Tamil.png"
+  },
+  {
+    "channel_id": 570,
+    "channel_name": "ETV Life",
+    "category": null,
+    "logo_url": "ETV_Life.png"
+  },
+  {
+    "channel_id": 571,
+    "channel_name": "TLC Hindi",
+    "category": null,
+    "logo_url": "TLCHindi.png"
+  },
+  {
+    "channel_id": 572,
+    "channel_name": "Zee UP UK",
+    "category": null,
+    "logo_url": "ZeeUPUK1.png"
+  },
+  {
+    "channel_id": 573,
+    "channel_name": "Discovery Bengali",
+    "category": null,
+    "logo_url": "DiscoveryBen1.png"
+  },
+  {
+    "channel_id": 574,
+    "channel_name": "TLC English",
+    "category": null,
+    "logo_url": "TLCEnglish.png"
+  },
+  {
+    "channel_id": 575,
+    "channel_name": "Discovery Hindi",
+    "category": null,
+    "logo_url": "DiscoveryHin1.png"
+  },
+  {
+    "channel_id": 576,
+    "channel_name": "Discovery Telugu",
+    "category": null,
+    "logo_url": "DiscoveryTel1.png"
+  },
+  {
+    "channel_id": 577,
+    "channel_name": "History TV18 HD Telugu",
+    "category": null,
+    "logo_url": "History_18_Telugu.png"
+  },
+  {
+    "channel_id": 578,
+    "channel_name": "History TV18 HD Hindi",
+    "category": null,
+    "logo_url": "History_18_Hindi.png"
+  },
+  {
+    "channel_id": 579,
+    "channel_name": "History TV18 HD Tamil",
+    "category": null,
+    "logo_url": "History_18_Tamil.png"
+  },
+  {
+    "channel_id": 580,
+    "channel_name": "DD bharati",
+    "category": null,
+    "logo_url": "DD_bharati.png"
+  },
+  {
+    "channel_id": 583,
+    "channel_name": "DD Kisan",
+    "category": null,
+    "logo_url": "DD_Kisan.png"
+  },
+  {
+    "channel_id": 587,
+    "channel_name": "9XM",
+    "category": null,
+    "logo_url": "9XM1.png"
+  },
+  {
+    "channel_id": 591,
+    "channel_name": "E 24",
+    "category": null,
+    "logo_url": "E_24.png"
+  },
+  {
+    "channel_id": 592,
+    "channel_name": "ZOOM",
+    "category": null,
+    "logo_url": "Zoom.png"
+  },
+  {
+    "channel_id": 593,
+    "channel_name": "Sadhna",
+    "category": null,
+    "logo_url": "Sadhna.png"
+  },
+  {
+    "channel_id": 594,
+    "channel_name": "Aastha Bhajan",
+    "category": null,
+    "logo_url": "Aastha_Bhajan.png"
+  },
+  {
+    "channel_id": 595,
+    "channel_name": "Prarthana Life",
+    "category": null,
+    "logo_url": "Prarthana_Life.png"
+  },
+  {
+    "channel_id": 596,
+    "channel_name": "Jinvani TV",
+    "category": null,
+    "logo_url": "Jinvani_TV.png"
+  },
+  {
+    "channel_id": 597,
+    "channel_name": "Satsang TV",
+    "category": null,
+    "logo_url": "Satsang_TV.png"
+  },
+  {
+    "channel_id": 598,
+    "channel_name": "Sri Venkateshwar Bhakti",
+    "category": null,
+    "logo_url": "Sri_Venkateshwar_Bhakti.png"
+  },
+  {
+    "channel_id": 599,
+    "channel_name": "Disha tv",
+    "category": null,
+    "logo_url": "Disha_tv.png"
+  },
+  {
+    "channel_id": 601,
+    "channel_name": "Ishwar TV",
+    "category": null,
+    "logo_url": "Ishwar_TV.png"
+  },
+  {
+    "channel_id": 602,
+    "channel_name": "Paras tv",
+    "category": null,
+    "logo_url": "Paras_tv.png"
+  },
+  {
+    "channel_id": 603,
+    "channel_name": "Nambikkai",
+    "category": null,
+    "logo_url": "Nambikkai.png"
+  },
+  {
+    "channel_id": 605,
+    "channel_name": "Channel Win",
+    "category": null,
+    "logo_url": "Channel_Win.png"
+  },
+  {
+    "channel_id": 606,
+    "channel_name": "Shalom",
+    "category": null,
+    "logo_url": "Shalom.png"
+  },
+  {
+    "channel_id": 607,
+    "channel_name": "Subhavartha TV",
+    "category": null,
+    "logo_url": "Subhavartha_TV.png"
+  },
+  {
+    "channel_id": 608,
+    "channel_name": "Shubhsandesh TV",
+    "category": null,
+    "logo_url": "Shubhsandesh_TV.png"
+  },
+  {
+    "channel_id": 609,
+    "channel_name": "mh1 Shraddha",
+    "category": null,
+    "logo_url": "mh1_Shraddha.png"
+  },
+  {
+    "channel_id": 611,
+    "channel_name": "Darshan 24",
+    "category": null,
+    "logo_url": "Darshan_24.png"
+  },
+  {
+    "channel_id": 612,
+    "channel_name": "ABP Majha",
+    "category": null,
+    "logo_url": "ABP_Majha.png"
+  },
+  {
+    "channel_id": 613,
+    "channel_name": "Newslive",
+    "category": null,
+    "logo_url": "Newslive.png"
+  },
+  {
+    "channel_id": 614,
+    "channel_name": "ETV Andhra pradesh",
+    "category": null,
+    "logo_url": "ETV_Andhra_pradesh.png"
+  },
+  {
+    "channel_id": 615,
+    "channel_name": "News18 Tamil nadu",
+    "category": null,
+    "logo_url": "News18TamilNadu.png"
+  },
+  {
+    "channel_id": 616,
+    "channel_name": "TV9 Gujarati",
+    "category": null,
+    "logo_url": "Tv_9_Gujarat.png"
+  },
+  {
+    "channel_id": 617,
+    "channel_name": "TV9 Marathi",
+    "category": null,
+    "logo_url": "TV9_Maharashtra.png"
+  },
+  {
+    "channel_id": 618,
+    "channel_name": "TV9 Telugu",
+    "category": null,
+    "logo_url": "TV9_Telugu_News.png"
+  },
+  {
+    "channel_id": 619,
+    "channel_name": "TV9 Kannada",
+    "category": null,
+    "logo_url": "TV9_Karnataka.png"
+  },
+  {
+    "channel_id": 620,
+    "channel_name": "News18 Gujarati",
+    "category": null,
+    "logo_url": "News18Gujarati.png"
+  },
+  {
+    "channel_id": 623,
+    "channel_name": "Rang",
+    "category": null,
+    "logo_url": "Rang.png"
+  },
+  {
+    "channel_id": 624,
+    "channel_name": "Prag News",
+    "category": null,
+    "logo_url": "Prag_News.png"
+  },
+  {
+    "channel_id": 626,
+    "channel_name": "Suvarna News",
+    "category": null,
+    "logo_url": "Suvarna_News.png"
+  },
+  {
+    "channel_id": 627,
+    "channel_name": "News18 Assam NE",
+    "category": null,
+    "logo_url": "News18AssamNE.png"
+  },
+  {
+    "channel_id": 629,
+    "channel_name": "ETV Telugu",
+    "category": null,
+    "logo_url": "ETV_Telugu.png"
+  },
+  {
+    "channel_id": 630,
+    "channel_name": "ETV Telangana",
+    "category": null,
+    "logo_url": "ETV_Telangana.png"
+  },
+  {
+    "channel_id": 631,
+    "channel_name": "MBC",
+    "category": null,
+    "logo_url": "MBC.png"
+  },
+  {
+    "channel_id": 632,
+    "channel_name": "Sakshi tv",
+    "category": null,
+    "logo_url": "Sakshi_tv.png"
+  },
+  {
+    "channel_id": 633,
+    "channel_name": "DY 365",
+    "category": null,
+    "logo_url": "DY_365.png"
+  },
+  {
+    "channel_id": 634,
+    "channel_name": "Flower TV",
+    "category": null,
+    "logo_url": "Flower_TV.png"
+  },
+  {
+    "channel_id": 636,
+    "channel_name": "Polimer News",
+    "category": null,
+    "logo_url": "Polimer_News.png"
+  },
+  {
+    "channel_id": 637,
+    "channel_name": "North East Live",
+    "category": null,
+    "logo_url": "North_East_Live.png"
+  },
+  {
+    "channel_id": 639,
+    "channel_name": "Ramdhenu",
+    "category": null,
+    "logo_url": "Ramdhenu.png"
+  },
+  {
+    "channel_id": 641,
+    "channel_name": "ABP Asmita",
+    "category": null,
+    "logo_url": "ABP_Asmita.png"
+  },
+  {
+    "channel_id": 642,
+    "channel_name": "VTV Gujarati",
+    "category": null,
+    "logo_url": "VTV_Gujarati.png"
+  },
+  {
+    "channel_id": 643,
+    "channel_name": "GS TV",
+    "category": null,
+    "logo_url": "GS_TV.png"
+  },
+  {
+    "channel_id": 646,
+    "channel_name": "NTV",
+    "category": null,
+    "logo_url": "NTV.png"
+  },
+  {
+    "channel_id": 647,
+    "channel_name": "Pratidin Time",
+    "category": null,
+    "logo_url": "Pratidin_News.png"
+  },
+  {
+    "channel_id": 648,
+    "channel_name": "Mazhavil Manorama",
+    "category": null,
+    "logo_url": "Mazhavil_Manorama.png"
+  },
+  {
+    "channel_id": 650,
+    "channel_name": "Raj News Malayalam",
+    "category": null,
+    "logo_url": "Raj_News_Malayalam.png"
+  },
+  {
+    "channel_id": 651,
+    "channel_name": "Raj News Kannada",
+    "category": null,
+    "logo_url": "Raj_News_Kannada.png"
+  },
+  {
+    "channel_id": 652,
+    "channel_name": "Zee Bharat",
+    "category": null,
+    "logo_url": "ZeeBharat1.png"
+  },
+  {
+    "channel_id": 653,
+    "channel_name": "News18 Kannada",
+    "category": null,
+    "logo_url": "News18Kannada.png"
+  },
+  {
+    "channel_id": 654,
+    "channel_name": "Zee Punjab Haryana HP",
+    "category": null,
+    "logo_url": "ZeePunjabHRHP1.png"
+  },
+  {
+    "channel_id": 655,
+    "channel_name": "News18 Punjab Haryana Himachal",
+    "category": null,
+    "logo_url": "News18PunjabHaryana.png"
+  },
+  {
+    "channel_id": 656,
+    "channel_name": "News 9",
+    "category": null,
+    "logo_url": "News9.png"
+  },
+  {
+    "channel_id": 657,
+    "channel_name": "Zee Business",
+    "category": null,
+    "logo_url": "ZeeBusiness1.png"
+  },
+  {
+    "channel_id": 658,
+    "channel_name": "Zee MP Chattisgarh",
+    "category": null,
+    "logo_url": "ZeeNewsMPCH1.png"
+  },
+  {
+    "channel_id": 659,
+    "channel_name": "Zee Rajasthan",
+    "category": null,
+    "logo_url": "ZeeRajasthan1.png"
+  },
+  {
+    "channel_id": 661,
+    "channel_name": "Zee Bihar Jharkhand",
+    "category": null,
+    "logo_url": "ZeeBiharJH1.png"
+  },
+  {
+    "channel_id": 662,
+    "channel_name": "Manorama News",
+    "category": null,
+    "logo_url": "Manorama_News.png"
+  },
+  {
+    "channel_id": 664,
+    "channel_name": "Raj News Telugu",
+    "category": null,
+    "logo_url": "Raj_News_Telugu.png"
+  },
+  {
+    "channel_id": 665,
+    "channel_name": "HM TV",
+    "category": null,
+    "logo_url": "hmtv.png"
+  },
+  {
+    "channel_id": 666,
+    "channel_name": "ABN Andhra Jyothi",
+    "category": null,
+    "logo_url": "ABN_Andhra_Jyothi.png"
+  },
+  {
+    "channel_id": 667,
+    "channel_name": "T News",
+    "category": null,
+    "logo_url": "T_News.png"
+  },
+  {
+    "channel_id": 668,
+    "channel_name": "TV 5 News",
+    "category": null,
+    "logo_url": "TV_5_News.png"
+  },
+  {
+    "channel_id": 670,
+    "channel_name": "6 TV",
+    "category": null,
+    "logo_url": "6_TV.png"
+  },
+  {
+    "channel_id": 671,
+    "channel_name": "Sathiyam TV",
+    "category": null,
+    "logo_url": "Sathiyam.png"
+  },
+  {
+    "channel_id": 672,
+    "channel_name": "ABP Ananda",
+    "category": null,
+    "logo_url": "ABP_Ananda_2.png"
+  },
+  {
+    "channel_id": 673,
+    "channel_name": "News7 Tamil",
+    "category": null,
+    "logo_url": "News7_Tamil.png"
+  },
+  {
+    "channel_id": 675,
+    "channel_name": "Assam Talks",
+    "category": null,
+    "logo_url": "Assam_Talks.png"
+  },
+  {
+    "channel_id": 676,
+    "channel_name": "Sun News",
+    "category": null,
+    "logo_url": "Sun_News.png"
+  },
+  {
+    "channel_id": 677,
+    "channel_name": "Puthiya Thalimurai",
+    "category": null,
+    "logo_url": "Puthiya_Thalimurai.png"
+  },
+  {
+    "channel_id": 678,
+    "channel_name": "Sun Udaya Movies",
+    "category": null,
+    "logo_url": "Udaya_Movies.png"
+  },
+  {
+    "channel_id": 682,
+    "channel_name": "Sun Life",
+    "category": null,
+    "logo_url": "Sun_Life.png"
+  },
+  {
+    "channel_id": 683,
+    "channel_name": "Raj Digital Plus",
+    "category": null,
+    "logo_url": "Raj_Digital_Plus.png"
+  },
+  {
+    "channel_id": 684,
+    "channel_name": "Sun Gemini Life",
+    "category": null,
+    "logo_url": "Gemini_Life.png"
+  },
+  {
+    "channel_id": 686,
+    "channel_name": "Alankar",
+    "category": null,
+    "logo_url": "Alankar_TV.png"
+  },
+  {
+    "channel_id": 687,
+    "channel_name": "News Time TV",
+    "category": null,
+    "logo_url": "News_Time_TV.png"
+  },
+  {
+    "channel_id": 690,
+    "channel_name": "DD Bangla",
+    "category": null,
+    "logo_url": "DD_Bangla.png"
+  },
+  {
+    "channel_id": 691,
+    "channel_name": "Saam TV",
+    "category": null,
+    "logo_url": "SAAMTV.png"
+  },
+  {
+    "channel_id": 692,
+    "channel_name": "ETV Plus",
+    "category": null,
+    "logo_url": "ETV_Plus.png"
+  },
+  {
+    "channel_id": 693,
+    "channel_name": "News18 Bihar Jharkhand",
+    "category": null,
+    "logo_url": "News18BiharJK.png"
+  },
+  {
+    "channel_id": 694,
+    "channel_name": "News18 Delhi NCR JK",
+    "category": null,
+    "logo_url": "News18JKLH.png"
+  },
+  {
+    "channel_id": 695,
+    "channel_name": "DD Sahayadri",
+    "category": null,
+    "logo_url": "DD_Sahayadri.png"
+  },
+  {
+    "channel_id": 696,
+    "channel_name": "News18 Odia",
+    "category": null,
+    "logo_url": "News18odia.png"
+  },
+  {
+    "channel_id": 697,
+    "channel_name": "Sony aath",
+    "category": null,
+    "logo_url": "SonyAATH.png"
+  },
+  {
+    "channel_id": 698,
+    "channel_name": "Aakash Aath",
+    "category": null,
+    "logo_url": "Aakaash_bangla.png"
+  },
+  {
+    "channel_id": 699,
+    "channel_name": "DD Malayalam",
+    "category": null,
+    "logo_url": "DD_Malayalam.png"
+  },
+  {
+    "channel_id": 702,
+    "channel_name": "DD Oriya",
+    "category": null,
+    "logo_url": "DD_Oriya.png"
+  },
+  {
+    "channel_id": 703,
+    "channel_name": "Tarang",
+    "category": null,
+    "logo_url": "Tarang_TV.png"
+  },
+  {
+    "channel_id": 704,
+    "channel_name": "OTV",
+    "category": null,
+    "logo_url": "OTV_Odisha_TV.png"
+  },
+  {
+    "channel_id": 705,
+    "channel_name": "Polimer TV",
+    "category": null,
+    "logo_url": "Polimer_TV.png"
+  },
+  {
+    "channel_id": 706,
+    "channel_name": "DD Saptagiri",
+    "category": null,
+    "logo_url": "DD_Saptagiri.png"
+  },
+  {
+    "channel_id": 707,
+    "channel_name": "Raj TV",
+    "category": null,
+    "logo_url": "Raj_TV.png"
+  },
+  {
+    "channel_id": 708,
+    "channel_name": "Makkal TV",
+    "category": null,
+    "logo_url": "Makkal_TV.png"
+  },
+  {
+    "channel_id": 709,
+    "channel_name": "Adithya TV",
+    "category": null,
+    "logo_url": "Adithya_TV.png"
+  },
+  {
+    "channel_id": 710,
+    "channel_name": "Kairali TV",
+    "category": null,
+    "logo_url": "Kairali_TV.png"
+  },
+  {
+    "channel_id": 712,
+    "channel_name": "DD urdu",
+    "category": null,
+    "logo_url": "DD_urdu.png"
+  },
+  {
+    "channel_id": 713,
+    "channel_name": "DD9 chandana (kannada)",
+    "category": null,
+    "logo_url": "DD9_chandana_kannada.png"
+  },
+  {
+    "channel_id": 714,
+    "channel_name": "DD Girnar",
+    "category": null,
+    "logo_url": "DD_Girnar.png"
+  },
+  {
+    "channel_id": 715,
+    "channel_name": "DD Punjabi",
+    "category": null,
+    "logo_url": "DD_Punjabi.png"
+  },
+  {
+    "channel_id": 716,
+    "channel_name": "DD Kashir",
+    "category": null,
+    "logo_url": "DD_Kashir.png"
+  },
+  {
+    "channel_id": 717,
+    "channel_name": "News18 Bangla",
+    "category": null,
+    "logo_url": "News18Bangla.png"
+  },
+  {
+    "channel_id": 718,
+    "channel_name": "Kanak News",
+    "category": null,
+    "logo_url": "Kanak_TV.png"
+  },
+  {
+    "channel_id": 719,
+    "channel_name": "Nepal one",
+    "category": null,
+    "logo_url": "Nepal_one.png"
+  },
+  {
+    "channel_id": 723,
+    "channel_name": "Amrita TV",
+    "category": null,
+    "logo_url": "Amrita_TV.png"
+  },
+  {
+    "channel_id": 724,
+    "channel_name": "Zee Delhi NCR Haryana",
+    "category": null,
+    "logo_url": "ZeeDelhiNCRHR1.png"
+  },
+  {
+    "channel_id": 725,
+    "channel_name": "Kairali News",
+    "category": null,
+    "logo_url": "Kairali_People_TV.png"
+  },
+  {
+    "channel_id": 726,
+    "channel_name": "DD Tamil",
+    "category": null,
+    "logo_url": "DDTamil.png"
+  },
+  {
+    "channel_id": 727,
+    "channel_name": "Vasanth TV",
+    "category": null,
+    "logo_url": "Vasanth_TV.png"
+  },
+  {
+    "channel_id": 728,
+    "channel_name": "Salaam TV",
+    "category": null,
+    "logo_url": "SalaamTV1.png"
+  },
+  {
+    "channel_id": 729,
+    "channel_name": "Sun Gemini Comedy",
+    "category": null,
+    "logo_url": "Gemini_Comedy.png"
+  },
+  {
+    "channel_id": 731,
+    "channel_name": "Kairali WE TV",
+    "category": null,
+    "logo_url": "Kairali_WE_TV.png"
+  },
+  {
+    "channel_id": 732,
+    "channel_name": "9X Tashan",
+    "category": null,
+    "logo_url": "9XTashan1.png"
+  },
+  {
+    "channel_id": 733,
+    "channel_name": "Sun Udaya Comedy",
+    "category": null,
+    "logo_url": "Udaya_Comedy.png"
+  },
+  {
+    "channel_id": 734,
+    "channel_name": "Vissa TV",
+    "category": null,
+    "logo_url": "Vissa_TV.png"
+  },
+  {
+    "channel_id": 735,
+    "channel_name": "Sangeet Marathi",
+    "category": null,
+    "logo_url": "Sangeet_Marathi.png"
+  },
+  {
+    "channel_id": 737,
+    "channel_name": "Raj Music Telugu",
+    "category": null,
+    "logo_url": "Raj_Music_Telugu.png"
+  },
+  {
+    "channel_id": 739,
+    "channel_name": "Raj Music Malayalam",
+    "category": null,
+    "logo_url": "Raj_Music_Malayalam.png"
+  },
+  {
+    "channel_id": 740,
+    "channel_name": "Sangeet Bangla",
+    "category": null,
+    "logo_url": "Sangeet_Bangla.png"
+  },
+  {
+    "channel_id": 741,
+    "channel_name": "Sangeet Bhojpuri",
+    "category": null,
+    "logo_url": "Sangeet_Bhojpuri.png"
+  },
+  {
+    "channel_id": 742,
+    "channel_name": "mh1 (Music)",
+    "category": null,
+    "logo_url": "mh1_Music.png"
+  },
+  {
+    "channel_id": 743,
+    "channel_name": "Raj Music Kannada",
+    "category": null,
+    "logo_url": "Raj_Music_Kannada.png"
+  },
+  {
+    "channel_id": 744,
+    "channel_name": "Sun Udaya Music",
+    "category": null,
+    "logo_url": "Udaya_Music.png"
+  },
+  {
+    "channel_id": 747,
+    "channel_name": "Sun Surya Music",
+    "category": null,
+    "logo_url": "Surya_Music.png"
+  },
+  {
+    "channel_id": 748,
+    "channel_name": "Raj Musix",
+    "category": null,
+    "logo_url": "Raj_Musix.png"
+  },
+  {
+    "channel_id": 751,
+    "channel_name": "Tarang Music",
+    "category": null,
+    "logo_url": "Tarang_Music.png"
+  },
+  {
+    "channel_id": 755,
+    "channel_name": "Colors Marathi HD",
+    "category": null,
+    "logo_url": "ColorsMarathiHD1.png"
+  },
+  {
+    "channel_id": 756,
+    "channel_name": "Colors Bangla HD",
+    "category": null,
+    "logo_url": "ColorsBanglaHD2.png"
+  },
+  {
+    "channel_id": 757,
+    "channel_name": "Colors Kannada HD",
+    "category": null,
+    "logo_url": "ColorsKannadaHD2.png"
+  },
+  {
+    "channel_id": 760,
+    "channel_name": "Maa Movies HD",
+    "category": null,
+    "logo_url": "MaaMoviesHD1.png"
+  },
+  {
+    "channel_id": 762,
+    "channel_name": "Sony Pix HD",
+    "category": null,
+    "logo_url": "SonyPIX.png"
+  },
+  {
+    "channel_id": 764,
+    "channel_name": "Channel News Asia International",
+    "category": null,
+    "logo_url": "Channel_News_Asia_International.png"
+  },
+  {
+    "channel_id": 765,
+    "channel_name": "Jonack",
+    "category": null,
+    "logo_url": "Jonack.png"
+  },
+  {
+    "channel_id": 767,
+    "channel_name": "Raj News 24x7",
+    "category": null,
+    "logo_url": "Raj_News_24x7.png"
+  },
+  {
+    "channel_id": 768,
+    "channel_name": "Jan TV",
+    "category": null,
+    "logo_url": "Jan_TV.png"
+  },
+  {
+    "channel_id": 769,
+    "channel_name": "V6 News",
+    "category": null,
+    "logo_url": "V6_News.png"
+  },
+  {
+    "channel_id": 770,
+    "channel_name": "Kashish News",
+    "category": null,
+    "logo_url": "Kashish_News.png"
+  },
+  {
+    "channel_id": 772,
+    "channel_name": "CVR OM Spiritual",
+    "category": null,
+    "logo_url": "CVR_OM_Spiritual.png"
+  },
+  {
+    "channel_id": 773,
+    "channel_name": "Public Music",
+    "category": null,
+    "logo_url": "Public_Music.png"
+  },
+  {
+    "channel_id": 774,
+    "channel_name": "CVR Health",
+    "category": null,
+    "logo_url": "CVR_Health.png"
+  },
+  {
+    "channel_id": 775,
+    "channel_name": "Vanitha",
+    "category": null,
+    "logo_url": "Vanitha.png"
+  },
+  {
+    "channel_id": 776,
+    "channel_name": "Bhakti TV",
+    "category": null,
+    "logo_url": "Bhakti_TV.png"
+  },
+  {
+    "channel_id": 777,
+    "channel_name": "Aradhana TV",
+    "category": null,
+    "logo_url": "Aradhana_TV.png"
+  },
+  {
+    "channel_id": 778,
+    "channel_name": "Public TV",
+    "category": null,
+    "logo_url": "Public_TV.png"
+  },
+  {
+    "channel_id": 779,
+    "channel_name": "Prameya News 7",
+    "category": null,
+    "logo_url": "Prameya_News_7.png"
+  },
+  {
+    "channel_id": 780,
+    "channel_name": "Mathrubhumi News",
+    "category": null,
+    "logo_url": "Mathrubhumi_News.png"
+  },
+  {
+    "channel_id": 781,
+    "channel_name": "Kalinga TV",
+    "category": null,
+    "logo_url": "Kalinga_TV.png"
+  },
+  {
+    "channel_id": 782,
+    "channel_name": "Sandesh News",
+    "category": null,
+    "logo_url": "Sandesh_News.png"
+  },
+  {
+    "channel_id": 783,
+    "channel_name": "K News India",
+    "category": null,
+    "logo_url": "K_News_India.png"
+  },
+  {
+    "channel_id": 784,
+    "channel_name": "CVR News",
+    "category": null,
+    "logo_url": "CVR_News.png"
+  },
+  {
+    "channel_id": 785,
+    "channel_name": "Colors Super",
+    "category": null,
+    "logo_url": "ColorsSuper2.png"
+  },
+  {
+    "channel_id": 786,
+    "channel_name": "Kappa TV",
+    "category": null,
+    "logo_url": "Kappa_TV.png"
+  },
+  {
+    "channel_id": 787,
+    "channel_name": "CVR English",
+    "category": null,
+    "logo_url": "CVR_English.png"
+  },
+  {
+    "channel_id": 788,
+    "channel_name": "India Voice",
+    "category": null,
+    "logo_url": "India_Voice.png"
+  },
+  {
+    "channel_id": 789,
+    "channel_name": "JK 24x7 News",
+    "category": null,
+    "logo_url": "JK_24x7_News.png"
+  },
+  {
+    "channel_id": 790,
+    "channel_name": "I News",
+    "category": null,
+    "logo_url": "I_News.png"
+  },
+  {
+    "channel_id": 791,
+    "channel_name": "Taaza TV",
+    "category": null,
+    "logo_url": "taazatv.png"
+  },
+  {
+    "channel_id": 792,
+    "channel_name": "News State UK UP",
+    "category": null,
+    "logo_url": "News_State_UK_UP.png"
+  },
+  {
+    "channel_id": 794,
+    "channel_name": "Peace of Mind",
+    "category": null,
+    "logo_url": "Peace_of_Mind.png"
+  },
+  {
+    "channel_id": 795,
+    "channel_name": "testa",
+    "category": null,
+    "logo_url": "Wellness.png"
+  },
+  {
+    "channel_id": 796,
+    "channel_name": "Peppers TV",
+    "category": null,
+    "logo_url": "Peppers_TV.png"
+  },
+  {
+    "channel_id": 801,
+    "channel_name": "Divya TV",
+    "category": null,
+    "logo_url": "Divya_TV.png"
+  },
+  {
+    "channel_id": 803,
+    "channel_name": "Tunes 6",
+    "category": null,
+    "logo_url": "Tunes_6.png"
+  },
+  {
+    "channel_id": 804,
+    "channel_name": "Samachar Plus",
+    "category": null,
+    "logo_url": "Samachar_Plus.png"
+  },
+  {
+    "channel_id": 807,
+    "channel_name": "Gulistan News",
+    "category": null,
+    "logo_url": "Gulistan_News.png"
+  },
+  {
+    "channel_id": 808,
+    "channel_name": "Hindi Khabar",
+    "category": null,
+    "logo_url": "Hindi_Khabar.png"
+  },
+  {
+    "channel_id": 810,
+    "channel_name": "Janam TV",
+    "category": null,
+    "logo_url": "Janam_TV.png"
+  },
+  {
+    "channel_id": 814,
+    "channel_name": "Travelxp Tamil",
+    "category": null,
+    "logo_url": "Travel_XP_Tamil.png"
+  },
+  {
+    "channel_id": 815,
+    "channel_name": "Sonic Hindi",
+    "category": null,
+    "logo_url": "SonicHindi2.png"
+  },
+  {
+    "channel_id": 816,
+    "channel_name": "Cartoon Network Hindi",
+    "category": null,
+    "logo_url": "CNHindi1.png"
+  },
+  {
+    "channel_id": 817,
+    "channel_name": "Cartoon Network Tamil",
+    "category": null,
+    "logo_url": "CNTamil1.png"
+  },
+  {
+    "channel_id": 823,
+    "channel_name": "Sony BBC Earth SD",
+    "category": null,
+    "logo_url": "Sony_BBC_Earth_SD.png"
+  },
+  {
+    "channel_id": 824,
+    "channel_name": "Puthu Yugam",
+    "category": null,
+    "logo_url": "Puthu_Yugam.png"
+  },
+  {
+    "channel_id": 826,
+    "channel_name": "Malaimurasu Seithigal",
+    "category": null,
+    "logo_url": "Malai_Murasu.png"
+  },
+  {
+    "channel_id": 828,
+    "channel_name": "Shubh TV",
+    "category": null,
+    "logo_url": "Shubh_TV.png"
+  },
+  {
+    "channel_id": 829,
+    "channel_name": "Sri Sankara",
+    "category": null,
+    "logo_url": "Sri_Sankara.png"
+  },
+  {
+    "channel_id": 830,
+    "channel_name": "Thanthi TV",
+    "category": null,
+    "logo_url": "Thanthi_TV.png"
+  },
+  {
+    "channel_id": 831,
+    "channel_name": "Living India News",
+    "category": null,
+    "logo_url": "Living_India_News.png"
+  },
+  {
+    "channel_id": 832,
+    "channel_name": "10 TV",
+    "category": null,
+    "logo_url": "10_TV.png"
+  },
+  {
+    "channel_id": 835,
+    "channel_name": "Angel TV HD",
+    "category": null,
+    "logo_url": "Angel_TV_HD.png"
+  },
+  {
+    "channel_id": 837,
+    "channel_name": "Euro News",
+    "category": null,
+    "logo_url": "Euro_News.png"
+  },
+  {
+    "channel_id": 838,
+    "channel_name": "France 24",
+    "category": null,
+    "logo_url": "France_24.png"
+  },
+  {
+    "channel_id": 842,
+    "channel_name": "Jeevan TV",
+    "category": null,
+    "logo_url": "Jeevan_TV.png"
+  },
+  {
+    "channel_id": 843,
+    "channel_name": "Madhimugam TV",
+    "category": null,
+    "logo_url": "Madhimugam_TV.png"
+  },
+  {
+    "channel_id": 844,
+    "channel_name": "Mazhavil Manorama HD",
+    "category": null,
+    "logo_url": "Mazavali_Manorama_HD.png"
+  },
+  {
+    "channel_id": 846,
+    "channel_name": "MKN News",
+    "category": null,
+    "logo_url": "MK_News.png"
+  },
+  {
+    "channel_id": 850,
+    "channel_name": "News India 24x7",
+    "category": null,
+    "logo_url": "News_India_24_X_7.png"
+  },
+  {
+    "channel_id": 851,
+    "channel_name": "SMBC TV",
+    "category": null,
+    "logo_url": "SMBC_TV.png"
+  },
+  {
+    "channel_id": 852,
+    "channel_name": "Sony BBC Earth HD English",
+    "category": null,
+    "logo_url": "SonyBBCEarthEng.png"
+  },
+  {
+    "channel_id": 855,
+    "channel_name": "Total TV",
+    "category": null,
+    "logo_url": "Total_TV.png"
+  },
+  {
+    "channel_id": 856,
+    "channel_name": "Vedic TV",
+    "category": null,
+    "logo_url": "Vedic_TV.png"
+  },
+  {
+    "channel_id": 857,
+    "channel_name": "Vendhar TV",
+    "category": null,
+    "logo_url": "Vendhar_TV.png"
+  },
+  {
+    "channel_id": 858,
+    "channel_name": "Republic TV",
+    "category": null,
+    "logo_url": "Republic_TV.png"
+  },
+  {
+    "channel_id": 871,
+    "channel_name": "Jio Events HD",
+    "category": null,
+    "logo_url": "JioEventsHD2.png"
+  },
+  {
+    "channel_id": 872,
+    "channel_name": "Sony Yay Hindi",
+    "category": null,
+    "logo_url": "SonyYAYHin.png"
+  },
+  {
+    "channel_id": 873,
+    "channel_name": "Sony Yay Tamil",
+    "category": null,
+    "logo_url": "SonyYAYTam.png"
+  },
+  {
+    "channel_id": 874,
+    "channel_name": "Sony Yay Telugu",
+    "category": null,
+    "logo_url": "SonyYAYTel.png"
+  },
+  {
+    "channel_id": 875,
+    "channel_name": "Eurosport HD",
+    "category": null,
+    "logo_url": "Dsports_HD.png"
+  },
+  {
+    "channel_id": 876,
+    "channel_name": "Times Now World",
+    "category": null,
+    "logo_url": "Times_Now_HD.png"
+  },
+  {
+    "channel_id": 877,
+    "channel_name": "MNX HD",
+    "category": null,
+    "logo_url": "Movies_Now2_HD.png"
+  },
+  {
+    "channel_id": 879,
+    "channel_name": "Hare krsna",
+    "category": null,
+    "logo_url": "Harekrsna.png"
+  },
+  {
+    "channel_id": 880,
+    "channel_name": "Janta TV",
+    "category": null,
+    "logo_url": "Janta_TV.png"
+  },
+  {
+    "channel_id": 882,
+    "channel_name": "News11",
+    "category": null,
+    "logo_url": "News11.png"
+  },
+  {
+    "channel_id": 883,
+    "channel_name": "Oscar Movies",
+    "category": null,
+    "logo_url": "Osar_Movies.png"
+  },
+  {
+    "channel_id": 885,
+    "channel_name": "TV5 Monde",
+    "category": null,
+    "logo_url": "TV_5_Monde.png"
+  },
+  {
+    "channel_id": 886,
+    "channel_name": "Lakshya TV",
+    "category": null,
+    "logo_url": "Lakshya_TV.png"
+  },
+  {
+    "channel_id": 887,
+    "channel_name": "Vedant Ras Swar Shree",
+    "category": null,
+    "logo_url": "swarshreejio.png"
+  },
+  {
+    "channel_id": 891,
+    "channel_name": "Sony Ten 2 HD",
+    "category": null,
+    "logo_url": "Ten2_HD.png"
+  },
+  {
+    "channel_id": 892,
+    "channel_name": "Sony Ten 3 HD Hindi",
+    "category": null,
+    "logo_url": "Ten3_HD.png"
+  },
+  {
+    "channel_id": 894,
+    "channel_name": "KTV HD",
+    "category": null,
+    "logo_url": "KTV_HD.png"
+  },
+  {
+    "channel_id": 895,
+    "channel_name": "Sun Music HD",
+    "category": null,
+    "logo_url": "Sun_Music_HD.png"
+  },
+  {
+    "channel_id": 896,
+    "channel_name": "Sun TV HD",
+    "category": null,
+    "logo_url": "Sun_TV_HD.png"
+  },
+  {
+    "channel_id": 897,
+    "channel_name": "Sun Gemini HD",
+    "category": null,
+    "logo_url": "Gemini_TV_HD.png"
+  },
+  {
+    "channel_id": 898,
+    "channel_name": "Sun Gemini Music HD",
+    "category": null,
+    "logo_url": "Gemini_Music_HD.png"
+  },
+  {
+    "channel_id": 899,
+    "channel_name": "Sun Gemini Movies HD",
+    "category": null,
+    "logo_url": "Gemini_Movies_HD.png"
+  },
+  {
+    "channel_id": 900,
+    "channel_name": "Sun Surya HD",
+    "category": null,
+    "logo_url": "Surya_HD.png"
+  },
+  {
+    "channel_id": 901,
+    "channel_name": "Sun Udaya HD",
+    "category": null,
+    "logo_url": "Udaya_HD.png"
+  },
+  {
+    "channel_id": 903,
+    "channel_name": "Only Music",
+    "category": null,
+    "logo_url": "Only_Music.png"
+  },
+  {
+    "channel_id": 904,
+    "channel_name": "Sanjha TV",
+    "category": null,
+    "logo_url": "Sanjha_TV.png"
+  },
+  {
+    "channel_id": 906,
+    "channel_name": "Desi Channel",
+    "category": null,
+    "logo_url": "Desi_Channel.png"
+  },
+  {
+    "channel_id": 907,
+    "channel_name": "GoodNews Channel",
+    "category": null,
+    "logo_url": "GoodNews_Channel.png"
+  },
+  {
+    "channel_id": 908,
+    "channel_name": "Newslive Bangla",
+    "category": null,
+    "logo_url": "Indradhanu.png"
+  },
+  {
+    "channel_id": 910,
+    "channel_name": "Media One TV",
+    "category": null,
+    "logo_url": "Media_One_TV.png"
+  },
+  {
+    "channel_id": 915,
+    "channel_name": "Khabar Fast",
+    "category": null,
+    "logo_url": "Khabar_Fast.png"
+  },
+  {
+    "channel_id": 916,
+    "channel_name": "TV 100",
+    "category": null,
+    "logo_url": "TV_100.png"
+  },
+  {
+    "channel_id": 917,
+    "channel_name": "APN News",
+    "category": null,
+    "logo_url": "APN_News_1.png"
+  },
+  {
+    "channel_id": 918,
+    "channel_name": "Bharat Samachar",
+    "category": null,
+    "logo_url": "Bharat_Samachar.png"
+  },
+  {
+    "channel_id": 919,
+    "channel_name": "Anjan TV",
+    "category": null,
+    "logo_url": "Anjan_TV.png"
+  },
+  {
+    "channel_id": 921,
+    "channel_name": "Prime News",
+    "category": null,
+    "logo_url": "Prime_News.png"
+  },
+  {
+    "channel_id": 923,
+    "channel_name": "R.Kannada",
+    "category": null,
+    "logo_url": "R.Kannada.png"
+  },
+  {
+    "channel_id": 924,
+    "channel_name": "Mercy TV",
+    "category": null,
+    "logo_url": "Rujumargam_TV.png"
+  },
+  {
+    "channel_id": 927,
+    "channel_name": "First India News",
+    "category": null,
+    "logo_url": "First_India_News.png"
+  },
+  {
+    "channel_id": 929,
+    "channel_name": "Zee 24 Kalak",
+    "category": null,
+    "logo_url": "Zee24Kalak1.png"
+  },
+  {
+    "channel_id": 931,
+    "channel_name": "Star Bharat HD",
+    "category": null,
+    "logo_url": "StarBharatHD1.png"
+  },
+  {
+    "channel_id": 933,
+    "channel_name": "4 TV",
+    "category": null,
+    "logo_url": "4_TV.png"
+  },
+  {
+    "channel_id": 934,
+    "channel_name": "Divya Vani",
+    "category": null,
+    "logo_url": "Divya_Vani.png"
+  },
+  {
+    "channel_id": 936,
+    "channel_name": "News 1 India",
+    "category": null,
+    "logo_url": "News_1_India.png"
+  },
+  {
+    "channel_id": 937,
+    "channel_name": "Sai TV",
+    "category": null,
+    "logo_url": "SaiTV.png"
+  },
+  {
+    "channel_id": 939,
+    "channel_name": "Bhakti Sagar TV",
+    "category": null,
+    "logo_url": "Bhaktisagar.png"
+  },
+  {
+    "channel_id": 944,
+    "channel_name": "Mantavya News",
+    "category": null,
+    "logo_url": "Mantavya_News.png"
+  },
+  {
+    "channel_id": 946,
+    "channel_name": "Pitaara",
+    "category": null,
+    "logo_url": "Pitaara.png"
+  },
+  {
+    "channel_id": 950,
+    "channel_name": "R Plus",
+    "category": null,
+    "logo_url": "RPLUS.png"
+  },
+  {
+    "channel_id": 952,
+    "channel_name": "Garv Punjabi Gurbani",
+    "category": null,
+    "logo_url": "garvgurbani.png"
+  },
+  {
+    "channel_id": 953,
+    "channel_name": "Propex TV",
+    "category": null,
+    "logo_url": "Propex_TV.png"
+  },
+  {
+    "channel_id": 955,
+    "channel_name": "Hindu Dharmam",
+    "category": null,
+    "logo_url": "Hindu_Dharmam.png"
+  },
+  {
+    "channel_id": 956,
+    "channel_name": "TV 5 Kannada",
+    "category": null,
+    "logo_url": "TV_5_Kannada.png"
+  },
+  {
+    "channel_id": 957,
+    "channel_name": "INH 24x7",
+    "category": null,
+    "logo_url": "INH_24x7.png"
+  },
+  {
+    "channel_id": 958,
+    "channel_name": "DNN",
+    "category": null,
+    "logo_url": "DNN.png"
+  },
+  {
+    "channel_id": 959,
+    "channel_name": "JUS PUNJABI HD",
+    "category": null,
+    "logo_url": "JUSPunjabi.png"
+  },
+  {
+    "channel_id": 961,
+    "channel_name": "JUS ONE HD",
+    "category": null,
+    "logo_url": "JUSOne.png"
+  },
+  {
+    "channel_id": 962,
+    "channel_name": "Boogle Bollywood",
+    "category": null,
+    "logo_url": "Boogle_Bollywood.png"
+  },
+  {
+    "channel_id": 964,
+    "channel_name": "Om Shanti",
+    "category": null,
+    "logo_url": "Om_Shanti.png"
+  },
+  {
+    "channel_id": 965,
+    "channel_name": "News18 Kerala",
+    "category": null,
+    "logo_url": "News18Kerala.png"
+  },
+  {
+    "channel_id": 970,
+    "channel_name": "Win TV",
+    "category": null,
+    "logo_url": "Win_TV.png"
+  },
+  {
+    "channel_id": 971,
+    "channel_name": "Vaanavil TV",
+    "category": null,
+    "logo_url": "Vaanavil_TV.png"
+  },
+  {
+    "channel_id": 972,
+    "channel_name": "Sarv Dharam Sangam",
+    "category": null,
+    "logo_url": "Sarv_Dharam_Sangam.png"
+  },
+  {
+    "channel_id": 975,
+    "channel_name": "Jantantra",
+    "category": null,
+    "logo_url": "Jantantra.png"
+  },
+  {
+    "channel_id": 977,
+    "channel_name": "Calvary",
+    "category": null,
+    "logo_url": "Calvary.png"
+  },
+  {
+    "channel_id": 978,
+    "channel_name": "TEST1 HD",
+    "category": null,
+    "logo_url": "TEST1_HD.png"
+  },
+  {
+    "channel_id": 979,
+    "channel_name": "TEST2 HD",
+    "category": null,
+    "logo_url": "TEST2_HD.png"
+  },
+  {
+    "channel_id": 980,
+    "channel_name": "Swayam Prabha 01",
+    "category": null,
+    "logo_url": "Swayam_Prabha_01.png"
+  },
+  {
+    "channel_id": 981,
+    "channel_name": "Swayam Prabha 02",
+    "category": null,
+    "logo_url": "Swayam_Prabha_02.png"
+  },
+  {
+    "channel_id": 982,
+    "channel_name": "Swayam Prabha 03",
+    "category": null,
+    "logo_url": "Swayam_Prabha_03.png"
+  },
+  {
+    "channel_id": 983,
+    "channel_name": "Swayam Prabha 08",
+    "category": null,
+    "logo_url": "Swayam_Prabha_08.png"
+  },
+  {
+    "channel_id": 984,
+    "channel_name": "Swayam Prabha 04",
+    "category": null,
+    "logo_url": "Swayam_Prabha_04.png"
+  },
+  {
+    "channel_id": 985,
+    "channel_name": "Swayam Prabha 07",
+    "category": null,
+    "logo_url": "Swayam_Prabha_07.png"
+  },
+  {
+    "channel_id": 986,
+    "channel_name": "Swayam Prabha 05",
+    "category": null,
+    "logo_url": "Swayam_Prabha_05.png"
+  },
+  {
+    "channel_id": 987,
+    "channel_name": "Swayam Prabha 06",
+    "category": null,
+    "logo_url": "Swayam_Prabha_06.png"
+  },
+  {
+    "channel_id": 988,
+    "channel_name": "Swayam Prabha 09",
+    "category": null,
+    "logo_url": "Swayam_Prabha_09.png"
+  },
+  {
+    "channel_id": 989,
+    "channel_name": "Swayam Prabha 10",
+    "category": null,
+    "logo_url": "Swayam_Prabha_10.png"
+  },
+  {
+    "channel_id": 990,
+    "channel_name": "Swayam Prabha 11",
+    "category": null,
+    "logo_url": "Swayam_Prabha_11.png"
+  },
+  {
+    "channel_id": 991,
+    "channel_name": "Swayam Prabha 12",
+    "category": null,
+    "logo_url": "Swayam_Prabha_12.png"
+  },
+  {
+    "channel_id": 992,
+    "channel_name": "Swayam Prabha 13",
+    "category": null,
+    "logo_url": "Swayam_Prabha_13.png"
+  },
+  {
+    "channel_id": 993,
+    "channel_name": "Swayam Prabha 14",
+    "category": null,
+    "logo_url": "Swayam_Prabha_14.png"
+  },
+  {
+    "channel_id": 994,
+    "channel_name": "Swayam Prabha 16",
+    "category": null,
+    "logo_url": "Swayam_Prabha_16.png"
+  },
+  {
+    "channel_id": 995,
+    "channel_name": "Swayam Prabha 15",
+    "category": null,
+    "logo_url": "Swayam_Prabha_15.png"
+  },
+  {
+    "channel_id": 996,
+    "channel_name": "Swayam Prabha 17",
+    "category": null,
+    "logo_url": "Swayam_Prabha_17.png"
+  },
+  {
+    "channel_id": 997,
+    "channel_name": "Swayam Prabha 21",
+    "category": null,
+    "logo_url": "Swayam_Prabha_21.png"
+  },
+  {
+    "channel_id": 998,
+    "channel_name": "Swayam Prabha 22",
+    "category": null,
+    "logo_url": "Swayam_Prabha_22.png"
+  },
+  {
+    "channel_id": 999,
+    "channel_name": "Swayam Prabha 18",
+    "category": null,
+    "logo_url": "Swayam_Prabha_18.png"
+  },
+  {
+    "channel_id": 1059,
+    "channel_name": "TEST3 HD",
+    "category": null,
+    "logo_url": "Test03_HD.png"
+  },
+  {
+    "channel_id": 1061,
+    "channel_name": "TEST5 HD",
+    "category": null,
+    "logo_url": "TEST5_HD.png"
+  },
+  {
+    "channel_id": 1062,
+    "channel_name": "TEST6 HD",
+    "category": null,
+    "logo_url": "TEST6_HD.png"
+  },
+  {
+    "channel_id": 1069,
+    "channel_name": "Vande Gujarat 1",
+    "category": null,
+    "logo_url": "VandeGujarat1_1.png"
+  },
+  {
+    "channel_id": 1070,
+    "channel_name": "Vande Gujarat 2",
+    "category": null,
+    "logo_url": "VandeGujarat2_1.png"
+  },
+  {
+    "channel_id": 1071,
+    "channel_name": "Vande Gujarat 4",
+    "category": null,
+    "logo_url": "VandeGujarat4_1.png"
+  },
+  {
+    "channel_id": 1075,
+    "channel_name": "Ayush TV",
+    "category": null,
+    "logo_url": "Ayush_TV.png"
+  },
+  {
+    "channel_id": 1077,
+    "channel_name": "Sharnam TV",
+    "category": null,
+    "logo_url": "Sharnam_TV.png"
+  },
+  {
+    "channel_id": 1078,
+    "channel_name": "Soham TV",
+    "category": null,
+    "logo_url": "Soham_TV.png"
+  },
+  {
+    "channel_id": 1079,
+    "channel_name": "Cartoon Network HD+ English",
+    "category": null,
+    "logo_url": "CNHDEnglish1.png"
+  },
+  {
+    "channel_id": 1080,
+    "channel_name": "Cartoon Network HD+ Telugu",
+    "category": null,
+    "logo_url": "CNHDTelugu1.png"
+  },
+  {
+    "channel_id": 1081,
+    "channel_name": "Cartoon Network HD+ Tamil",
+    "category": null,
+    "logo_url": "CNHDTamil1.png"
+  },
+  {
+    "channel_id": 1082,
+    "channel_name": "Vande Gujarat 3",
+    "category": null,
+    "logo_url": "VandeGujarat3_1.png"
+  },
+  {
+    "channel_id": 1083,
+    "channel_name": "Vande Gujarat 5",
+    "category": null,
+    "logo_url": "VandeGujarat5_1.png"
+  },
+  {
+    "channel_id": 1084,
+    "channel_name": "Vande Gujarat 6",
+    "category": null,
+    "logo_url": "VandeGujarat6_1.png"
+  },
+  {
+    "channel_id": 1085,
+    "channel_name": "Vande Gujarat 7",
+    "category": null,
+    "logo_url": "VandeGujarat7_1.png"
+  },
+  {
+    "channel_id": 1086,
+    "channel_name": "Vande Gujarat 8",
+    "category": null,
+    "logo_url": "VandeGujarat8_1.png"
+  },
+  {
+    "channel_id": 1087,
+    "channel_name": "Vande Gujarat 9",
+    "category": null,
+    "logo_url": "VandeGujarat9_1.png"
+  },
+  {
+    "channel_id": 1088,
+    "channel_name": "Vande Gujarat 10",
+    "category": null,
+    "logo_url": "VandeGujarat10_1.png"
+  },
+  {
+    "channel_id": 1089,
+    "channel_name": "Vande Gujarat 11",
+    "category": null,
+    "logo_url": "VandeGujarat11_1.png"
+  },
+  {
+    "channel_id": 1090,
+    "channel_name": "Vande Gujarat 12",
+    "category": null,
+    "logo_url": "VandeGujarat12_1.png"
+  },
+  {
+    "channel_id": 1091,
+    "channel_name": "Vande Gujarat 13",
+    "category": null,
+    "logo_url": "VandeGujarat13_1.png"
+  },
+  {
+    "channel_id": 1092,
+    "channel_name": "Vande Gujarat 14",
+    "category": null,
+    "logo_url": "VandeGujarat14_1.png"
+  },
+  {
+    "channel_id": 1093,
+    "channel_name": "Vande Gujarat 15",
+    "category": null,
+    "logo_url": "VandeGujarat15_1.png"
+  },
+  {
+    "channel_id": 1094,
+    "channel_name": "Vande Gujarat 16",
+    "category": null,
+    "logo_url": "VandeGujarat16_1.png"
+  },
+  {
+    "channel_id": 1103,
+    "channel_name": "PEACE MUSIC",
+    "category": null,
+    "logo_url": "PEACE_MUSIC.png"
+  },
+  {
+    "channel_id": 1104,
+    "channel_name": "Star Movies HD",
+    "category": null,
+    "logo_url": "StarMoviesHD1.png"
+  },
+  {
+    "channel_id": 1110,
+    "channel_name": "Star Movies Select HD",
+    "category": null,
+    "logo_url": "StarMoviesSelectHD1.png"
+  },
+  {
+    "channel_id": 1112,
+    "channel_name": "Maa HD",
+    "category": null,
+    "logo_url": "MaaHD1.png"
+  },
+  {
+    "channel_id": 1113,
+    "channel_name": "Star Gold Select HD",
+    "category": null,
+    "logo_url": "StarGoldSelectHD1.png"
+  },
+  {
+    "channel_id": 1129,
+    "channel_name": "Maa Music",
+    "category": null,
+    "logo_url": "MaaMusic1.png"
+  },
+  {
+    "channel_id": 1132,
+    "channel_name": "Star Plus HD",
+    "category": null,
+    "logo_url": "StarPlusHD1.png"
+  },
+  {
+    "channel_id": 1136,
+    "channel_name": "Star Utsav Movies",
+    "category": null,
+    "logo_url": "StarUtsavMovies1.png"
+  },
+  {
+    "channel_id": 1137,
+    "channel_name": "Maa Gold",
+    "category": null,
+    "logo_url": "MaaGold2.png"
+  },
+  {
+    "channel_id": 1139,
+    "channel_name": "Asianet Plus",
+    "category": null,
+    "logo_url": "AsianetPlus1.png"
+  },
+  {
+    "channel_id": 1140,
+    "channel_name": "Suvarna Plus",
+    "category": null,
+    "logo_url": "SuvarnaPlus1.png"
+  },
+  {
+    "channel_id": 1143,
+    "channel_name": "Star Utsav",
+    "category": null,
+    "logo_url": "StarUtsav1.png"
+  },
+  {
+    "channel_id": 1145,
+    "channel_name": "MTV HD",
+    "category": null,
+    "logo_url": "MTVHD2.png"
+  },
+  {
+    "channel_id": 1146,
+    "channel_name": "Sony Marathi SD",
+    "category": null,
+    "logo_url": "SonyMarathi.png"
+  },
+  {
+    "channel_id": 1148,
+    "channel_name": "TEST8 HD",
+    "category": null,
+    "logo_url": "TEST8_HD.png"
+  },
+  {
+    "channel_id": 1151,
+    "channel_name": "Rangamanch",
+    "category": null,
+    "logo_url": "rangmanchtv.png"
+  },
+  {
+    "channel_id": 1158,
+    "channel_name": "Colors Infinity HD",
+    "category": null,
+    "logo_url": "ColorsInfinityHD2.png"
+  },
+  {
+    "channel_id": 1159,
+    "channel_name": "Tulja Bhavani",
+    "category": null,
+    "logo_url": "Tulja_Bhavani.png"
+  },
+  {
+    "channel_id": 1163,
+    "channel_name": "JioGames HD",
+    "category": null,
+    "logo_url": "JioGamesHD1.png"
+  },
+  {
+    "channel_id": 1170,
+    "channel_name": "PTC News",
+    "category": null,
+    "logo_url": "PTC_News.png"
+  },
+  {
+    "channel_id": 1171,
+    "channel_name": "PTC Punjabi",
+    "category": null,
+    "logo_url": "PTC_Punjabi.png"
+  },
+  {
+    "channel_id": 1172,
+    "channel_name": "PTC Chak De",
+    "category": null,
+    "logo_url": "PTC_Chak_De.png"
+  },
+  {
+    "channel_id": 1174,
+    "channel_name": "Fateh TV",
+    "category": null,
+    "logo_url": "Fateh_TV.png"
+  },
+  {
+    "channel_id": 1175,
+    "channel_name": "Awakening",
+    "category": null,
+    "logo_url": "Awakening.png"
+  },
+  {
+    "channel_id": 1179,
+    "channel_name": "Bansal News",
+    "category": null,
+    "logo_url": "Bansal_News.png"
+  },
+  {
+    "channel_id": 1185,
+    "channel_name": "Swadesh News",
+    "category": null,
+    "logo_url": "Swadesh_News.png"
+  },
+  {
+    "channel_id": 1186,
+    "channel_name": "Kartavya TV",
+    "category": null,
+    "logo_url": "Kartavya_Tv.png"
+  },
+  {
+    "channel_id": 1187,
+    "channel_name": "Valam TV",
+    "category": null,
+    "logo_url": "Valambhakti.png"
+  },
+  {
+    "channel_id": 1189,
+    "channel_name": "PTC Music",
+    "category": null,
+    "logo_url": "PTC_Music.png"
+  },
+  {
+    "channel_id": 1190,
+    "channel_name": "PTC Punjabi Gold ",
+    "category": null,
+    "logo_url": "PTC_Punjabi_Gold.png"
+  },
+  {
+    "channel_id": 1191,
+    "channel_name": "PTC Simran",
+    "category": null,
+    "logo_url": "PTC_Simran.png"
+  },
+  {
+    "channel_id": 1192,
+    "channel_name": "Brit Asia",
+    "category": null,
+    "logo_url": "Brit_Asia.png"
+  },
+  {
+    "channel_id": 1193,
+    "channel_name": "Hare Krsna Music",
+    "category": null,
+    "logo_url": "Hare_Krsna_music.png"
+  },
+  {
+    "channel_id": 1205,
+    "channel_name": "ABP Ganga",
+    "category": null,
+    "logo_url": "ABP_Ganga.png"
+  },
+  {
+    "channel_id": 1209,
+    "channel_name": "Kalaignar TV",
+    "category": null,
+    "logo_url": "Kalaignar_TV.png"
+  },
+  {
+    "channel_id": 1210,
+    "channel_name": "Kalaignar Seithigal ",
+    "category": null,
+    "logo_url": "Kalaignar_Seithigal_.png"
+  },
+  {
+    "channel_id": 1212,
+    "channel_name": "Hare Krsna Pravachan",
+    "category": null,
+    "logo_url": "Hare_Krsna_Pravachan.png"
+  },
+  {
+    "channel_id": 1219,
+    "channel_name": "Animal Planet HD Tamil",
+    "category": null,
+    "logo_url": "AnimalPlanetHDTam1.png"
+  },
+  {
+    "channel_id": 1220,
+    "channel_name": "Rajyoga TV",
+    "category": null,
+    "logo_url": "Rajyoga_TV.png"
+  },
+  {
+    "channel_id": 1221,
+    "channel_name": "Rajyoga TV Kannada",
+    "category": null,
+    "logo_url": "Rajyoga_Malayalam.png"
+  },
+  {
+    "channel_id": 1224,
+    "channel_name": "Nimbark TV",
+    "category": null,
+    "logo_url": "nimbarktv.png"
+  },
+  {
+    "channel_id": 1226,
+    "channel_name": "Nick HD+",
+    "category": null,
+    "logo_url": "Nick_HD_Plus.png"
+  },
+  {
+    "channel_id": 1227,
+    "channel_name": "Digishala",
+    "category": null,
+    "logo_url": "Digishala.png"
+  },
+  {
+    "channel_id": 1229,
+    "channel_name": "TEST9 HD",
+    "category": null,
+    "logo_url": "TEST9_HD.png"
+  },
+  {
+    "channel_id": 1232,
+    "channel_name": "Hi Dost!",
+    "category": null,
+    "logo_url": "Hi_Dost.png"
+  },
+  {
+    "channel_id": 1240,
+    "channel_name": "TEST10 HD",
+    "category": null,
+    "logo_url": "TEST10_HD.png"
+  },
+  {
+    "channel_id": 1241,
+    "channel_name": "God TV",
+    "category": null,
+    "logo_url": "God_TV.png"
+  },
+  {
+    "channel_id": 1242,
+    "channel_name": "Sonic Telugu",
+    "category": null,
+    "logo_url": "SonicTelugu2.png"
+  },
+  {
+    "channel_id": 1243,
+    "channel_name": "Sonic Kannada",
+    "category": null,
+    "logo_url": "SonicKannada2.png"
+  },
+  {
+    "channel_id": 1244,
+    "channel_name": "Nick Kannada",
+    "category": null,
+    "logo_url": "Nick_Kannada.png"
+  },
+  {
+    "channel_id": 1250,
+    "channel_name": "Twenty Four News",
+    "category": null,
+    "logo_url": "TWENTY_FOUR_NEWS.png"
+  },
+  {
+    "channel_id": 1251,
+    "channel_name": "TV9 Bharatvarsh",
+    "category": null,
+    "logo_url": "TV9_Bharatvarsh.png"
+  },
+  {
+    "channel_id": 1252,
+    "channel_name": "Tehzeeb TV",
+    "category": null,
+    "logo_url": "TEHZEEB_TV.png"
+  },
+  {
+    "channel_id": 1254,
+    "channel_name": "Aastha Telugu",
+    "category": null,
+    "logo_url": "Aastha_Telugu.png"
+  },
+  {
+    "channel_id": 1255,
+    "channel_name": "Aastha Gujarati",
+    "category": null,
+    "logo_url": "Aastha_Tamil.png"
+  },
+  {
+    "channel_id": 1256,
+    "channel_name": "Aastha Kannada",
+    "category": null,
+    "logo_url": "Aastha_Kannada.png"
+  },
+  {
+    "channel_id": 1260,
+    "channel_name": "Ctvn Akd Plus",
+    "category": null,
+    "logo_url": "CTVN_AKD_Plus.png"
+  },
+  {
+    "channel_id": 1261,
+    "channel_name": "Calcutta News",
+    "category": null,
+    "logo_url": "Calcutta_News.png"
+  },
+  {
+    "channel_id": 1263,
+    "channel_name": "BRK News",
+    "category": null,
+    "logo_url": "Total_Tv_Haryana.png"
+  },
+  {
+    "channel_id": 1264,
+    "channel_name": "Kolkata TV",
+    "category": null,
+    "logo_url": "Kolkata_TV.png"
+  },
+  {
+    "channel_id": 1265,
+    "channel_name": "Global Sanjh",
+    "category": null,
+    "logo_url": "Global_Sanjh.png"
+  },
+  {
+    "channel_id": 1273,
+    "channel_name": "Gomantak TV",
+    "category": null,
+    "logo_url": "Gomantak_TV.png"
+  },
+  {
+    "channel_id": 1274,
+    "channel_name": "Studio One",
+    "category": null,
+    "logo_url": "Studio_One_1.png"
+  },
+  {
+    "channel_id": 1278,
+    "channel_name": "Prarthana Bhawan",
+    "category": null,
+    "logo_url": "Prarthana_Bhawan.png"
+  },
+  {
+    "channel_id": 1284,
+    "channel_name": "Vignesh TV",
+    "category": null,
+    "logo_url": "Vignesh_TV.png"
+  },
+  {
+    "channel_id": 1286,
+    "channel_name": "Insync",
+    "category": null,
+    "logo_url": "Insync.png"
+  },
+  {
+    "channel_id": 1287,
+    "channel_name": "ANB News",
+    "category": null,
+    "logo_url": "ANBNews.png"
+  },
+  {
+    "channel_id": 1291,
+    "channel_name": "ABP Sanjha",
+    "category": null,
+    "logo_url": "ABP_Sanjha.png"
+  },
+  {
+    "channel_id": 1293,
+    "channel_name": "Lokshahi News",
+    "category": null,
+    "logo_url": "Lokshahi_News.png"
+  },
+  {
+    "channel_id": 1294,
+    "channel_name": "Eurosport",
+    "category": null,
+    "logo_url": "Eurosport1.png"
+  },
+  {
+    "channel_id": 1295,
+    "channel_name": "B4U Kadak",
+    "category": null,
+    "logo_url": "B4U_Kadak.png"
+  },
+  {
+    "channel_id": 1296,
+    "channel_name": "B4U Bhojpuri",
+    "category": null,
+    "logo_url": "B4U_Bhojpuri.png"
+  },
+  {
+    "channel_id": 1315,
+    "channel_name": "HHDL",
+    "category": null,
+    "logo_url": "HHDL.png"
+  },
+  {
+    "channel_id": 1324,
+    "channel_name": "Colors Gujarati Cinema",
+    "category": null,
+    "logo_url": "ColorsGujaratiCinema2.png"
+  },
+  {
+    "channel_id": 1325,
+    "channel_name": "Colors Infinity SD",
+    "category": null,
+    "logo_url": "ColorsInfinity2.png"
+  },
+  {
+    "channel_id": 1326,
+    "channel_name": "Colors Marathi SD",
+    "category": null,
+    "logo_url": "ColorsMarathi1.png"
+  },
+  {
+    "channel_id": 1328,
+    "channel_name": "DD Arunprabha",
+    "category": null,
+    "logo_url": "DD_Arunprabha.png"
+  },
+  {
+    "channel_id": 1329,
+    "channel_name": "DD Gyandarshan",
+    "category": null,
+    "logo_url": "DD_Gyandarshan.png"
+  },
+  {
+    "channel_id": 1332,
+    "channel_name": "Nat Geo Wild HD",
+    "category": null,
+    "logo_url": "NatGeoWildHD1.png"
+  },
+  {
+    "channel_id": 1335,
+    "channel_name": "National Geographic HD",
+    "category": null,
+    "logo_url": "NationalGeographicHD1.png"
+  },
+  {
+    "channel_id": 1338,
+    "channel_name": "RT India",
+    "category": null,
+    "logo_url": "RT_TV.png"
+  },
+  {
+    "channel_id": 1340,
+    "channel_name": "Nick Malayalam",
+    "category": null,
+    "logo_url": "Nick_Malayalam.png"
+  },
+  {
+    "channel_id": 1341,
+    "channel_name": "Nick Bangla",
+    "category": null,
+    "logo_url": "Nick_Bangla.png"
+  },
+  {
+    "channel_id": 1342,
+    "channel_name": "Nick Marathi",
+    "category": null,
+    "logo_url": "Nick_Marathi.png"
+  },
+  {
+    "channel_id": 1344,
+    "channel_name": "Sonic Malayalam",
+    "category": null,
+    "logo_url": "SonicMalayalam2.png"
+  },
+  {
+    "channel_id": 1345,
+    "channel_name": "Sonic Bangla",
+    "category": null,
+    "logo_url": "SonicBangla2.png"
+  },
+  {
+    "channel_id": 1346,
+    "channel_name": "Sonic Marathi",
+    "category": null,
+    "logo_url": "SonicMarathi2.png"
+  },
+  {
+    "channel_id": 1368,
+    "channel_name": "Colors SD",
+    "category": null,
+    "logo_url": "Colors1.png"
+  },
+  {
+    "channel_id": 1369,
+    "channel_name": "Colors Bangla SD",
+    "category": null,
+    "logo_url": "ColorsBangla2.png"
+  },
+  {
+    "channel_id": 1370,
+    "channel_name": "Colors Kannada SD",
+    "category": null,
+    "logo_url": "ColorsKannada2.png"
+  },
+  {
+    "channel_id": 1371,
+    "channel_name": "Colors Tamil",
+    "category": null,
+    "logo_url": "ColorsTamil1.png"
+  },
+  {
+    "channel_id": 1373,
+    "channel_name": "Disney Channel",
+    "category": null,
+    "logo_url": "Disney_Channel.png"
+  },
+  {
+    "channel_id": 1374,
+    "channel_name": "Disney Junior",
+    "category": null,
+    "logo_url": "DisneyJunior2.png"
+  },
+  {
+    "channel_id": 1375,
+    "channel_name": "Disney International HD",
+    "category": null,
+    "logo_url": "Disney_International_HD.png"
+  },
+  {
+    "channel_id": 1388,
+    "channel_name": "Goodness",
+    "category": null,
+    "logo_url": "Goodness_TV.png"
+  },
+  {
+    "channel_id": 1391,
+    "channel_name": "Hungama",
+    "category": null,
+    "logo_url": "Hungama.png"
+  },
+  {
+    "channel_id": 1392,
+    "channel_name": "Super Hungama",
+    "category": null,
+    "logo_url": "Super_Hungama.png"
+  },
+  {
+    "channel_id": 1393,
+    "channel_name": "Sony Wah",
+    "category": null,
+    "logo_url": "SonyWAH.png"
+  },
+  {
+    "channel_id": 1394,
+    "channel_name": "Jai Maharashtra",
+    "category": null,
+    "logo_url": "Jai_Maharashtra.png"
+  },
+  {
+    "channel_id": 1396,
+    "channel_name": "Set SD",
+    "category": null,
+    "logo_url": "Sony_SD.png"
+  },
+  {
+    "channel_id": 1401,
+    "channel_name": "Romedy Now",
+    "category": null,
+    "logo_url": "Romedy_Now_HD.png"
+  },
+  {
+    "channel_id": 1403,
+    "channel_name": "Republic Bharat",
+    "category": null,
+    "logo_url": "Republic_Bharat.png"
+  },
+  {
+    "channel_id": 1405,
+    "channel_name": "NHK World Japan",
+    "category": null,
+    "logo_url": "NHK_World_Japan.png"
+  },
+  {
+    "channel_id": 1407,
+    "channel_name": "Sai Leela",
+    "category": null,
+    "logo_url": "Sai_Leela.png"
+  },
+  {
+    "channel_id": 1408,
+    "channel_name": "Reporter TV",
+    "category": null,
+    "logo_url": "Reporter_TV.png"
+  },
+  {
+    "channel_id": 1410,
+    "channel_name": "PM e Vidya 11",
+    "category": null,
+    "logo_url": "evidya_11.png"
+  },
+  {
+    "channel_id": 1411,
+    "channel_name": "SongDew TV",
+    "category": null,
+    "logo_url": "SongDew_TV.png"
+  },
+  {
+    "channel_id": 1414,
+    "channel_name": "Prati Shirdi Saibaba",
+    "category": null,
+    "logo_url": "Prati_Shirdi_Saibaba.png"
+  },
+  {
+    "channel_id": 1415,
+    "channel_name": "Ganga Darshan Varanasi",
+    "category": null,
+    "logo_url": "Ganga_Darshan_Varanasi.png"
+  },
+  {
+    "channel_id": 1417,
+    "channel_name": "SVBC2",
+    "category": null,
+    "logo_url": "SVBC2.png"
+  },
+  {
+    "channel_id": 1418,
+    "channel_name": "Ichhapuran Balaji Rajasthan",
+    "category": null,
+    "logo_url": "Ichhapuran_Balaji_Rajasthan.png"
+  },
+  {
+    "channel_id": 1426,
+    "channel_name": "Santvani",
+    "category": null,
+    "logo_url": "Santvani.png"
+  },
+  {
+    "channel_id": 1427,
+    "channel_name": "Nandighosha",
+    "category": null,
+    "logo_url": "Nandighosha.png"
+  },
+  {
+    "channel_id": 1429,
+    "channel_name": "KITE VICTERS",
+    "category": null,
+    "logo_url": "KITE_Victers.png"
+  },
+  {
+    "channel_id": 1440,
+    "channel_name": "Krishna Vani",
+    "category": null,
+    "logo_url": "Krishna_Vani.png"
+  },
+  {
+    "channel_id": 1450,
+    "channel_name": "Colors Cineplex Superhit",
+    "category": null,
+    "logo_url": "ColorsCineplexSuperhit.png"
+  },
+  {
+    "channel_id": 1452,
+    "channel_name": "Shemaroo MarathiBana",
+    "category": null,
+    "logo_url": "Shemaroo_MarathiBana.png"
+  },
+  {
+    "channel_id": 1453,
+    "channel_name": "Balle Balle TV",
+    "category": null,
+    "logo_url": "Balle_Balle_TV.png"
+  },
+  {
+    "channel_id": 1454,
+    "channel_name": "Shiksha TV",
+    "category": null,
+    "logo_url": "shikshatvhd.png"
+  },
+  {
+    "channel_id": 1455,
+    "channel_name": "Janapriyam",
+    "category": null,
+    "logo_url": "Janapriyam.png"
+  },
+  {
+    "channel_id": 1458,
+    "channel_name": "Gurkibani",
+    "category": null,
+    "logo_url": "Gurkebaani.png"
+  },
+  {
+    "channel_id": 1471,
+    "channel_name": "History TV18",
+    "category": null,
+    "logo_url": "History_TV18_SD.png"
+  },
+  {
+    "channel_id": 1475,
+    "channel_name": "TEST11 HD",
+    "category": null,
+    "logo_url": "TEST11_HD.png"
+  },
+  {
+    "channel_id": 1476,
+    "channel_name": "TEST12 HD",
+    "category": null,
+    "logo_url": "TEST12_HD.png"
+  },
+  {
+    "channel_id": 1477,
+    "channel_name": "Colors Cineplex HD",
+    "category": null,
+    "logo_url": "ColorsCineplexHD1.png"
+  },
+  {
+    "channel_id": 1481,
+    "channel_name": "Argus News",
+    "category": null,
+    "logo_url": "Argus_TV.png"
+  },
+  {
+    "channel_id": 1514,
+    "channel_name": "Kannur One",
+    "category": null,
+    "logo_url": "Kannur_one.png"
+  },
+  {
+    "channel_id": 1515,
+    "channel_name": "News J",
+    "category": null,
+    "logo_url": "News_J.png"
+  },
+  {
+    "channel_id": 1516,
+    "channel_name": "DD Yadagiri",
+    "category": null,
+    "logo_url": "DD_Yadagiri.png"
+  },
+  {
+    "channel_id": 1518,
+    "channel_name": "Moon TV",
+    "category": null,
+    "logo_url": "Moon_Tv.png"
+  },
+  {
+    "channel_id": 1525,
+    "channel_name": "TEST13 HD",
+    "category": null,
+    "logo_url": "TEST13_HD.png"
+  },
+  {
+    "channel_id": 1527,
+    "channel_name": "Haryanvi Hits",
+    "category": null,
+    "logo_url": "Haryanvi_Hits.png"
+  },
+  {
+    "channel_id": 1528,
+    "channel_name": "Network 10",
+    "category": null,
+    "logo_url": "Network_10.png"
+  },
+  {
+    "channel_id": 1532,
+    "channel_name": "PM e Vidya 12",
+    "category": null,
+    "logo_url": "evidya_12.png"
+  },
+  {
+    "channel_id": 1537,
+    "channel_name": "RadheKrishna TV",
+    "category": null,
+    "logo_url": "RadheKrishna_TV.png"
+  },
+  {
+    "channel_id": 1543,
+    "channel_name": "Subharti",
+    "category": null,
+    "logo_url": "Subharti.png"
+  },
+  {
+    "channel_id": 1545,
+    "channel_name": "Punjab School TV",
+    "category": null,
+    "logo_url": "Punjab_School_TV.png"
+  },
+  {
+    "channel_id": 1549,
+    "channel_name": "Dharm Granth TV",
+    "category": null,
+    "logo_url": "DharmaGranth_TV.png"
+  },
+  {
+    "channel_id": 1552,
+    "channel_name": "Malanadu TV",
+    "category": null,
+    "logo_url": "Malnadu_TV.png"
+  },
+  {
+    "channel_id": 1554,
+    "channel_name": "Sanatan TV",
+    "category": null,
+    "logo_url": "sanatan.png"
+  },
+  {
+    "channel_id": 1555,
+    "channel_name": "News First",
+    "category": null,
+    "logo_url": "News_First.png"
+  },
+  {
+    "channel_id": 1560,
+    "channel_name": "35mm",
+    "category": null,
+    "logo_url": "35mm.png"
+  },
+  {
+    "channel_id": 1561,
+    "channel_name": "Sristi TV",
+    "category": null,
+    "logo_url": "sristitv.png"
+  },
+  {
+    "channel_id": 1568,
+    "channel_name": "Atmadarshan TV",
+    "category": null,
+    "logo_url": "atmadarshantv.png"
+  },
+  {
+    "channel_id": 1598,
+    "channel_name": "FTV HD",
+    "category": null,
+    "logo_url": "FTV_HD.png"
+  },
+  {
+    "channel_id": 1605,
+    "channel_name": "Bangla Bhakti",
+    "category": null,
+    "logo_url": "Bangla_Bhakti.png"
+  },
+  {
+    "channel_id": 1607,
+    "channel_name": "Manav Dharam",
+    "category": null,
+    "logo_url": "Manav_Dharam.png"
+  },
+  {
+    "channel_id": 1632,
+    "channel_name": "Colors Kannada Cinema",
+    "category": null,
+    "logo_url": "ColorsKannadaCinema2.png"
+  },
+  {
+    "channel_id": 1633,
+    "channel_name": "Public Movies",
+    "category": null,
+    "logo_url": "Public_Movies.png"
+  },
+  {
+    "channel_id": 1634,
+    "channel_name": "Siri Kannada",
+    "category": null,
+    "logo_url": "Sirikannada.png"
+  },
+  {
+    "channel_id": 1635,
+    "channel_name": "News State MPCG ",
+    "category": null,
+    "logo_url": "News_State_MPCG.png"
+  },
+  {
+    "channel_id": 1643,
+    "channel_name": "Harvest TV 24x7",
+    "category": null,
+    "logo_url": "Harvest_TV_24x7.png"
+  },
+  {
+    "channel_id": 1644,
+    "channel_name": "Powervision TV",
+    "category": null,
+    "logo_url": "Powervision_TV.png"
+  },
+  {
+    "channel_id": 1647,
+    "channel_name": "MK Six",
+    "category": null,
+    "logo_url": "MK_Six.png"
+  },
+  {
+    "channel_id": 1655,
+    "channel_name": "Madha TV",
+    "category": null,
+    "logo_url": "Madha_TV.png"
+  },
+  {
+    "channel_id": 1657,
+    "channel_name": "Colors Bangla Cinema",
+    "category": null,
+    "logo_url": "ColorsBanglaCinema2.png"
+  },
+  {
+    "channel_id": 1662,
+    "channel_name": "Sun Surya Comedy",
+    "category": null,
+    "logo_url": "Surya_Comedy.png"
+  },
+  {
+    "channel_id": 1664,
+    "channel_name": "7S Music ",
+    "category": null,
+    "logo_url": "7SMusic.png"
+  },
+  {
+    "channel_id": 1665,
+    "channel_name": "ETV Cinema HD ",
+    "category": null,
+    "logo_url": "ETV_Cinema_HD.png"
+  },
+  {
+    "channel_id": 1666,
+    "channel_name": "Safari TV ",
+    "category": null,
+    "logo_url": "Safari_TV.png"
+  },
+  {
+    "channel_id": 1667,
+    "channel_name": "Rongeen TV",
+    "category": null,
+    "logo_url": "Rongeen_TV.png"
+  },
+  {
+    "channel_id": 1669,
+    "channel_name": "Sun Bangla",
+    "category": null,
+    "logo_url": "Sun_Bangla.png"
+  },
+  {
+    "channel_id": 1690,
+    "channel_name": "BVTV",
+    "category": null,
+    "logo_url": "BVTV.png"
+  },
+  {
+    "channel_id": 1692,
+    "channel_name": "Badakhabar",
+    "category": null,
+    "logo_url": "Badakhabar.png"
+  },
+  {
+    "channel_id": 1697,
+    "channel_name": "FM News",
+    "category": null,
+    "logo_url": "FM_News.png"
+  },
+  {
+    "channel_id": 1698,
+    "channel_name": "IND 24",
+    "category": null,
+    "logo_url": "IND_24.png"
+  },
+  {
+    "channel_id": 1699,
+    "channel_name": "ANN News",
+    "category": null,
+    "logo_url": "annnewssrt.png"
+  },
+  {
+    "channel_id": 1706,
+    "channel_name": "Shri Mangal Dev Grah Temple",
+    "category": null,
+    "logo_url": "Shri_Mangal_Dev_Grah_Temple.png"
+  },
+  {
+    "channel_id": 1728,
+    "channel_name": "Anaadi TV",
+    "category": null,
+    "logo_url": "Anaadi_TV.png"
+  },
+  {
+    "channel_id": 1733,
+    "channel_name": "ND 24",
+    "category": null,
+    "logo_url": "ND24.png"
+  },
+  {
+    "channel_id": 1735,
+    "channel_name": "TV9 Bangla",
+    "category": null,
+    "logo_url": "TV9_Bangla.png"
+  },
+  {
+    "channel_id": 1736,
+    "channel_name": "LUXE TV",
+    "category": null,
+    "logo_url": "Luxe_TV.png"
+  },
+  {
+    "channel_id": 1738,
+    "channel_name": "Hosanna TV",
+    "category": null,
+    "logo_url": "Hosanna_TV.png"
+  },
+  {
+    "channel_id": 1740,
+    "channel_name": "Purnima TV",
+    "category": null,
+    "logo_url": "Purnima_TV.png"
+  },
+  {
+    "channel_id": 1742,
+    "channel_name": "Sanskrit Ganga",
+    "category": null,
+    "logo_url": "Sanskrit_Ganga_TV.png"
+  },
+  {
+    "channel_id": 1743,
+    "channel_name": "Hornbill TV",
+    "category": null,
+    "logo_url": "Hornbill_TV.png"
+  },
+  {
+    "channel_id": 1747,
+    "channel_name": "India News Gujarat",
+    "category": null,
+    "logo_url": "India_News_Gujarat.png"
+  },
+  {
+    "channel_id": 1754,
+    "channel_name": "Sun Surya Movies",
+    "category": null,
+    "logo_url": "Surya_Movies.png"
+  },
+  {
+    "channel_id": 1757,
+    "channel_name": "NK TV Plus",
+    "category": null,
+    "logo_url": "NK_TV.png"
+  },
+  {
+    "channel_id": 1762,
+    "channel_name": "Channel Vision",
+    "category": null,
+    "logo_url": "channelvision.png"
+  },
+  {
+    "channel_id": 1763,
+    "channel_name": "Colors Cineplex Bollywood",
+    "category": null,
+    "logo_url": "ColorsCineplexBollywood1.png"
+  },
+  {
+    "channel_id": 1764,
+    "channel_name": "Dada Bhagwan Foundation",
+    "category": null,
+    "logo_url": "Dadabhagwan.png"
+  },
+  {
+    "channel_id": 1774,
+    "channel_name": "Sony Ten 4 Tamil",
+    "category": null,
+    "logo_url": "Ten_4_Tamil.png"
+  },
+  {
+    "channel_id": 1775,
+    "channel_name": "Sony Ten 4 Telugu",
+    "category": null,
+    "logo_url": "Ten_4_Telugu.png"
+  },
+  {
+    "channel_id": 1780,
+    "channel_name": "HooplaKidz TV",
+    "category": null,
+    "logo_url": "Hoopla_Kids_TV.png"
+  },
+  {
+    "channel_id": 1788,
+    "channel_name": "Yeshuaa TV",
+    "category": null,
+    "logo_url": "Yeshuaa.png"
+  },
+  {
+    "channel_id": 1789,
+    "channel_name": "Dada Bhagwan Foundation Gujarati",
+    "category": null,
+    "logo_url": "Dada_Bhagwan_Foundation_Gujarati.png"
+  },
+  {
+    "channel_id": 1794,
+    "channel_name": "Mangalmay Live",
+    "category": null,
+    "logo_url": "Mangalmaylive.png"
+  },
+  {
+    "channel_id": 1797,
+    "channel_name": "DA News Plus",
+    "category": null,
+    "logo_url": "DA_News_Plus.png"
+  },
+  {
+    "channel_id": 1798,
+    "channel_name": "Pasand",
+    "category": null,
+    "logo_url": "Pasand.png"
+  },
+  {
+    "channel_id": 1799,
+    "channel_name": "Studio Yuva",
+    "category": null,
+    "logo_url": "Studio_Yuva_Alpha.png"
+  },
+  {
+    "channel_id": 1817,
+    "channel_name": "NEWS 24 MPCG",
+    "category": null,
+    "logo_url": "news24mp.png"
+  },
+  {
+    "channel_id": 1826,
+    "channel_name": "Swaralasika Sangeetalaya",
+    "category": null,
+    "logo_url": "Swarlasika.png"
+  },
+  {
+    "channel_id": 1834,
+    "channel_name": "Green Chillies",
+    "category": null,
+    "logo_url": "GreenChillies.png"
+  },
+  {
+    "channel_id": 1847,
+    "channel_name": "Z10 TV",
+    "category": null,
+    "logo_url": "Harpal_TV.png"
+  },
+  {
+    "channel_id": 1850,
+    "channel_name": "SVBC",
+    "category": null,
+    "logo_url": "SVBC.png"
+  },
+  {
+    "channel_id": 1853,
+    "channel_name": "News11 Bharat",
+    "category": null,
+    "logo_url": "News11_Bharat.png"
+  },
+  {
+    "channel_id": 1854,
+    "channel_name": "STV Haryana News",
+    "category": null,
+    "logo_url": "STV_Haryana_News.png"
+  },
+  {
+    "channel_id": 1855,
+    "channel_name": "NL TV",
+    "category": null,
+    "logo_url": "NL_TV.png"
+  },
+  {
+    "channel_id": 1858,
+    "channel_name": "SVBC3",
+    "category": null,
+    "logo_url": "SVBC3.png"
+  },
+  {
+    "channel_id": 1859,
+    "channel_name": "SVBC4",
+    "category": null,
+    "logo_url": "SVBC4.png"
+  },
+  {
+    "channel_id": 1868,
+    "channel_name": "Punjab Plus",
+    "category": null,
+    "logo_url": "Punjab_Plus.png"
+  },
+  {
+    "channel_id": 1871,
+    "channel_name": "7X Music",
+    "category": null,
+    "logo_url": "7X_Music.png"
+  },
+  {
+    "channel_id": 1883,
+    "channel_name": "Pogo Telugu",
+    "category": null,
+    "logo_url": "Pogo_Telugu.png"
+  },
+  {
+    "channel_id": 1885,
+    "channel_name": "Kripa TV",
+    "category": null,
+    "logo_url": "Kripa_TV.png"
+  },
+  {
+    "channel_id": 1886,
+    "channel_name": "Sansad TV Rajya Sabha",
+    "category": null,
+    "logo_url": "Sansad_TV_RajyaSabha.png"
+  },
+  {
+    "channel_id": 1891,
+    "channel_name": "KTV Bangla",
+    "category": null,
+    "logo_url": "Tribe_TV.png"
+  },
+  {
+    "channel_id": 1896,
+    "channel_name": "News Flash",
+    "category": null,
+    "logo_url": "News_Flash.png"
+  },
+  {
+    "channel_id": 1901,
+    "channel_name": "Adhyatma TV",
+    "category": null,
+    "logo_url": "adhyatmatv.png"
+  },
+  {
+    "channel_id": 1906,
+    "channel_name": "Times Now Navbharat",
+    "category": null,
+    "logo_url": "Times_Now_Navbharat.png"
+  },
+  {
+    "channel_id": 1907,
+    "channel_name": "ET Now Swadesh",
+    "category": null,
+    "logo_url": "ET_Now_Swadesh.png"
+  },
+  {
+    "channel_id": 1925,
+    "channel_name": "MH1 Dil Se",
+    "category": null,
+    "logo_url": "MH1_DilSe.png"
+  },
+  {
+    "channel_id": 1954,
+    "channel_name": "News Tamil 24x7",
+    "category": null,
+    "logo_url": "News_Tamil_24x7.png"
+  },
+  {
+    "channel_id": 1955,
+    "channel_name": "Foodxp",
+    "category": null,
+    "logo_url": "Food_XP.png"
+  },
+  {
+    "channel_id": 1956,
+    "channel_name": "Sidharth TV",
+    "category": null,
+    "logo_url": "Sidharth_TV.png"
+  },
+  {
+    "channel_id": 1957,
+    "channel_name": "Sidharth Gold",
+    "category": null,
+    "logo_url": "Sidharth_Gold.png"
+  },
+  {
+    "channel_id": 1958,
+    "channel_name": "Sidharth Bhakti",
+    "category": null,
+    "logo_url": "Sidharth_Bhakti.png"
+  },
+  {
+    "channel_id": 1961,
+    "channel_name": "Shemaroo TV",
+    "category": null,
+    "logo_url": "Shemaroo_TV.png"
+  },
+  {
+    "channel_id": 1962,
+    "channel_name": "Amar Bangla TV",
+    "category": null,
+    "logo_url": "Amaar_Bangla.png"
+  },
+  {
+    "channel_id": 1967,
+    "channel_name": "PMC Hindi",
+    "category": null,
+    "logo_url": "PMC_Hindi.png"
+  },
+  {
+    "channel_id": 1973,
+    "channel_name": "ETV HD",
+    "category": null,
+    "logo_url": "ETV_HD.png"
+  },
+  {
+    "channel_id": 1974,
+    "channel_name": "Gujarat 1st 24x7",
+    "category": null,
+    "logo_url": "Gujarat_First_24x7.png"
+  },
+  {
+    "channel_id": 1975,
+    "channel_name": "PMC Telugu",
+    "category": null,
+    "logo_url": "PMC_Telugu.png"
+  },
+  {
+    "channel_id": 1999,
+    "channel_name": "Raftaar Media",
+    "category": null,
+    "logo_url": "Raftaar_Media.png"
+  },
+  {
+    "channel_id": 2002,
+    "channel_name": "Aadinath TV",
+    "category": null,
+    "logo_url": "Aadinath_TV.png"
+  },
+  {
+    "channel_id": 2003,
+    "channel_name": "3.0 TV",
+    "category": null,
+    "logo_url": "3_0_TV.png"
+  },
+  {
+    "channel_id": 2004,
+    "channel_name": "Shekinah TV",
+    "category": null,
+    "logo_url": "Shekinah.png"
+  },
+  {
+    "channel_id": 2017,
+    "channel_name": "Munsif TV",
+    "category": null,
+    "logo_url": "Munsif_TV.png"
+  },
+  {
+    "channel_id": 2021,
+    "channel_name": "HNN 24x7",
+    "category": null,
+    "logo_url": "HNN24x7.png"
+  },
+  {
+    "channel_id": 2022,
+    "channel_name": "Asom Live 24",
+    "category": null,
+    "logo_url": "Asom_Live_24.png"
+  },
+  {
+    "channel_id": 2028,
+    "channel_name": "Sadvidya TV",
+    "category": null,
+    "logo_url": "sadvidya.png"
+  },
+  {
+    "channel_id": 2029,
+    "channel_name": "Aaryaa Bhakti",
+    "category": null,
+    "logo_url": "Aaryaa_Bhakti.png"
+  },
+  {
+    "channel_id": 2031,
+    "channel_name": "Fashion India",
+    "category": null,
+    "logo_url": "Fashion_India.png"
+  },
+  {
+    "channel_id": 2064,
+    "channel_name": "Merchant Records",
+    "category": null,
+    "logo_url": "Merchant_Records.png"
+  },
+  {
+    "channel_id": 2077,
+    "channel_name": "Gangaur",
+    "category": null,
+    "logo_url": "Gangaur.png"
+  },
+  {
+    "channel_id": 2079,
+    "channel_name": "Bharat 24",
+    "category": null,
+    "logo_url": "Bharat_24.png"
+  },
+  {
+    "channel_id": 2081,
+    "channel_name": "TV27 News",
+    "category": null,
+    "logo_url": "TV27_News.png"
+  },
+  {
+    "channel_id": 2082,
+    "channel_name": "22Scope News",
+    "category": null,
+    "logo_url": "22Scope_News.png"
+  },
+  {
+    "channel_id": 2184,
+    "channel_name": "U Bangla",
+    "category": null,
+    "logo_url": "U_Bangla.png"
+  },
+  {
+    "channel_id": 2187,
+    "channel_name": "Swatantra News",
+    "category": null,
+    "logo_url": "Swatantra_News.png"
+  },
+  {
+    "channel_id": 2189,
+    "channel_name": "Aaryaa Cinema",
+    "category": null,
+    "logo_url": "Aaryaa_Cinema.png"
+  },
+  {
+    "channel_id": 2224,
+    "channel_name": "India News Punjab",
+    "category": null,
+    "logo_url": "India_News_Punjab.png"
+  },
+  {
+    "channel_id": 2225,
+    "channel_name": "TV24",
+    "category": null,
+    "logo_url": "TV24.png"
+  },
+  {
+    "channel_id": 2229,
+    "channel_name": "Bhojpuri Junction",
+    "category": null,
+    "logo_url": "Bhojpuri_Junction.png"
+  },
+  {
+    "channel_id": 2252,
+    "channel_name": "Desi Music Station",
+    "category": null,
+    "logo_url": "Desi_Music_Station.png"
+  },
+  {
+    "channel_id": 2258,
+    "channel_name": "Animax",
+    "category": null,
+    "logo_url": "Animax.png"
+  },
+  {
+    "channel_id": 2322,
+    "channel_name": "Divyalok TV",
+    "category": null,
+    "logo_url": "Divyalok_TV.png"
+  },
+  {
+    "channel_id": 2325,
+    "channel_name": "Punjabi Melodies",
+    "category": null,
+    "logo_url": "Punjabi_Melodies.png"
+  },
+  {
+    "channel_id": 2326,
+    "channel_name": "Firstpost",
+    "category": null,
+    "logo_url": "fipo_001.png"
+  },
+  {
+    "channel_id": 2327,
+    "channel_name": "Lionsgate Play",
+    "category": null,
+    "logo_url": "Lionsgate_Play.png"
+  },
+  {
+    "channel_id": 2328,
+    "channel_name": "CyberPeace TV",
+    "category": null,
+    "logo_url": "CyberPeace_TV.png"
+  },
+  {
+    "channel_id": 2353,
+    "channel_name": "Bharat Express",
+    "category": null,
+    "logo_url": "Bharat_Express.png"
+  },
+  {
+    "channel_id": 2424,
+    "channel_name": "Sun Marathi",
+    "category": null,
+    "logo_url": "Sun_Marathi.png"
+  },
+  {
+    "channel_id": 2434,
+    "channel_name": "M Nadu",
+    "category": null,
+    "logo_url": "mnadu.png"
+  },
+  {
+    "channel_id": 2435,
+    "channel_name": "Spondon",
+    "category": null,
+    "logo_url": "Spondon.png"
+  },
+  {
+    "channel_id": 2436,
+    "channel_name": "Prime 9 News",
+    "category": null,
+    "logo_url": "Prime_9_News.png"
+  },
+  {
+    "channel_id": 2437,
+    "channel_name": "Wild Earth",
+    "category": null,
+    "logo_url": "Wild_Earth.png"
+  },
+  {
+    "channel_id": 2686,
+    "channel_name": "Jyothishavartha",
+    "category": null,
+    "logo_url": "Jyothishavartha.png"
+  },
+  {
+    "channel_id": 2732,
+    "channel_name": "Vistara News",
+    "category": null,
+    "logo_url": "VistaraNews.png"
+  },
+  {
+    "channel_id": 2741,
+    "channel_name": "Shri Disha Bhakti",
+    "category": null,
+    "logo_url": "ShriDishaBhakti.png"
+  },
+  {
+    "channel_id": 2742,
+    "channel_name": "Zee Kannada News",
+    "category": null,
+    "logo_url": "ZeeKannadaNews1.png"
+  },
+  {
+    "channel_id": 2743,
+    "channel_name": "Power TV",
+    "category": null,
+    "logo_url": "Power_TV.png"
+  },
+  {
+    "channel_id": 2750,
+    "channel_name": "Saga Music",
+    "category": null,
+    "logo_url": "Saga_Music.png"
+  },
+  {
+    "channel_id": 2751,
+    "channel_name": "Saga Music Haryanvi",
+    "category": null,
+    "logo_url": "Saga_Music_Haryanvi.png"
+  },
+  {
+    "channel_id": 2752,
+    "channel_name": "Ghaint Punjab",
+    "category": null,
+    "logo_url": "Ghaint_Punjab.png"
+  },
+  {
+    "channel_id": 2753,
+    "channel_name": "YRF Music",
+    "category": null,
+    "logo_url": "YRF_Music.png"
+  },
+  {
+    "channel_id": 2754,
+    "channel_name": "Sikh Ratnavali",
+    "category": null,
+    "logo_url": "Sikh_Ratnavali.png"
+  },
+  {
+    "channel_id": 2759,
+    "channel_name": "DD North East",
+    "category": null,
+    "logo_url": "DD_North_East.png"
+  },
+  {
+    "channel_id": 2764,
+    "channel_name": "News State Bihar Jharkhand",
+    "category": null,
+    "logo_url": "NewsState_Bihar_JH.png"
+  },
+  {
+    "channel_id": 2765,
+    "channel_name": "BSTV",
+    "category": null,
+    "logo_url": "BSTV.png"
+  },
+  {
+    "channel_id": 2766,
+    "channel_name": "BRAVE TV",
+    "category": null,
+    "logo_url": "Brave_TV.png"
+  },
+  {
+    "channel_id": 2768,
+    "channel_name": "Jothi TV",
+    "category": null,
+    "logo_url": "Jothi_TV.png"
+  },
+  {
+    "channel_id": 2770,
+    "channel_name": "Har Khabar",
+    "category": null,
+    "logo_url": "Har_Khabar.png"
+  },
+  {
+    "channel_id": 2771,
+    "channel_name": "Sadhna News MP CG",
+    "category": null,
+    "logo_url": "Sadhna_News_MP_CG.png"
+  },
+  {
+    "channel_id": 2772,
+    "channel_name": "India Daily 24x7",
+    "category": null,
+    "logo_url": "India_Daily_24x7.png"
+  },
+  {
+    "channel_id": 2773,
+    "channel_name": "Aaj Ki Khabar",
+    "category": null,
+    "logo_url": "aajkikhabar.png"
+  },
+  {
+    "channel_id": 2774,
+    "channel_name": "Power Kids TV",
+    "category": null,
+    "logo_url": "PowerKidsTV1.png"
+  },
+  {
+    "channel_id": 2775,
+    "channel_name": "Grace TV",
+    "category": null,
+    "logo_url": "Grace_TV.png"
+  },
+  {
+    "channel_id": 2777,
+    "channel_name": "Asian News",
+    "category": null,
+    "logo_url": "Asian_News.png"
+  },
+  {
+    "channel_id": 2778,
+    "channel_name": "Tabbar Hits",
+    "category": null,
+    "logo_url": "Tabbar_Hits.png"
+  },
+  {
+    "channel_id": 2779,
+    "channel_name": "Red Bull TV",
+    "category": null,
+    "logo_url": "Red_Bull_TV.png"
+  },
+  {
+    "channel_id": 2780,
+    "channel_name": "R Bangla",
+    "category": null,
+    "logo_url": "R_Bangla.png"
+  },
+  {
+    "channel_id": 2782,
+    "channel_name": "ABC Australia",
+    "category": null,
+    "logo_url": "ABC_Australia.png"
+  },
+  {
+    "channel_id": 2783,
+    "channel_name": "Big TV",
+    "category": null,
+    "logo_url": "BigTV1.png"
+  },
+  {
+    "channel_id": 2784,
+    "channel_name": "ISKCON Bangalore",
+    "category": null,
+    "logo_url": "ISKCON_Bangalore.png"
+  },
+  {
+    "channel_id": 2854,
+    "channel_name": "KCM",
+    "category": null,
+    "logo_url": "KCM.png"
+  },
+  {
+    "channel_id": 2862,
+    "channel_name": "Mahaa News",
+    "category": null,
+    "logo_url": "Mahaa_News.png"
+  },
+  {
+    "channel_id": 2916,
+    "channel_name": "Daily Post News",
+    "category": null,
+    "logo_url": "Daily_Post_PHH.png"
+  },
+  {
+    "channel_id": 2917,
+    "channel_name": "Sadhna Gold",
+    "category": null,
+    "logo_url": "Sadhna_Gold.png"
+  },
+  {
+    "channel_id": 2918,
+    "channel_name": "WPN World Punjabi News",
+    "category": null,
+    "logo_url": "WPN_World_Punjabi_News.png"
+  },
+  {
+    "channel_id": 2932,
+    "channel_name": "99 TV",
+    "category": null,
+    "logo_url": "99TV.png"
+  },
+  {
+    "channel_id": 2933,
+    "channel_name": "NK TV Bangla",
+    "category": null,
+    "logo_url": "NKTV_Bangla.png"
+  },
+  {
+    "channel_id": 2934,
+    "channel_name": "Punjabi Hits",
+    "category": null,
+    "logo_url": "Punjabi_Hits.png"
+  },
+  {
+    "channel_id": 2935,
+    "channel_name": "Pudhari News",
+    "category": null,
+    "logo_url": "Pudhari_News.png"
+  },
+  {
+    "channel_id": 2936,
+    "channel_name": "Oye Music",
+    "category": null,
+    "logo_url": "Oye_Music.png"
+  },
+  {
+    "channel_id": 2947,
+    "channel_name": "Jeewan Bhakti",
+    "category": null,
+    "logo_url": "Jeewan_Bhakti.png"
+  },
+  {
+    "channel_id": 2954,
+    "channel_name": "TV45",
+    "category": null,
+    "logo_url": "tv45.png"
+  },
+  {
+    "channel_id": 2956,
+    "channel_name": "ETV Plus HD",
+    "category": null,
+    "logo_url": "ETV_Plus_HD.png"
+  },
+  {
+    "channel_id": 2957,
+    "channel_name": "Public First",
+    "category": null,
+    "logo_url": "Public_First.png"
+  },
+  {
+    "channel_id": 2958,
+    "channel_name": "Tamilan Television",
+    "category": null,
+    "logo_url": "Tamilan_Television.png"
+  },
+  {
+    "channel_id": 2962,
+    "channel_name": "NoFilterNeha",
+    "category": null,
+    "logo_url": "No_Filter_Neha.png"
+  },
+  {
+    "channel_id": 3004,
+    "channel_name": "Velicham Tv",
+    "category": null,
+    "logo_url": "Velicham_Tv.png"
+  },
+  {
+    "channel_id": 3005,
+    "channel_name": "Rupashi Bangla",
+    "category": null,
+    "logo_url": "Rupashi_Bangla.png"
+  },
+  {
+    "channel_id": 3006,
+    "channel_name": "Dhoom Music Bangla",
+    "category": null,
+    "logo_url": "Dhoom_Music_Bangla.png"
+  },
+  {
+    "channel_id": 3007,
+    "channel_name": "AMV",
+    "category": null,
+    "logo_url": "AMV.png"
+  },
+  {
+    "channel_id": 3008,
+    "channel_name": "Maya Tv",
+    "category": null,
+    "logo_url": "Maya_Tv.png"
+  },
+  {
+    "channel_id": 3011,
+    "channel_name": "Lancs TV HD",
+    "category": null,
+    "logo_url": "Lancs_TV_HD.png"
+  },
+  {
+    "channel_id": 3017,
+    "channel_name": "News Hour",
+    "category": null,
+    "logo_url": "News_Hour.png"
+  },
+  {
+    "channel_id": 3018,
+    "channel_name": "News 360",
+    "category": null,
+    "logo_url": "News_360.png"
+  },
+  {
+    "channel_id": 3022,
+    "channel_name": "Unique TV",
+    "category": null,
+    "logo_url": "Unique_Tv.png"
+  },
+  {
+    "channel_id": 3024,
+    "channel_name": "India TV Yoga Channel",
+    "category": null,
+    "logo_url": "IndiaTV_Yoga.png"
+  },
+  {
+    "channel_id": 3025,
+    "channel_name": "India TV Aap Ki Adalat",
+    "category": null,
+    "logo_url": "Aap_Ki_Adalat.png"
+  },
+  {
+    "channel_id": 3026,
+    "channel_name": "India TV Speed News",
+    "category": null,
+    "logo_url": "Speed_News.png"
+  },
+  {
+    "channel_id": 3028,
+    "channel_name": "BH OTT India Fest 2026",
+    "category": null,
+    "logo_url": "BHStyleIcon1.png"
+  },
+  {
+    "channel_id": 3029,
+    "channel_name": "Bollywood Masala",
+    "category": null,
+    "logo_url": "bollywoodmasala.png"
+  },
+  {
+    "channel_id": 3031,
+    "channel_name": "Zee Telugu News",
+    "category": null,
+    "logo_url": "ZeeTeluguNews1.png"
+  },
+  {
+    "channel_id": 3032,
+    "channel_name": "Pogo Kannada",
+    "category": null,
+    "logo_url": "Pogo_Kan.png"
+  },
+  {
+    "channel_id": 3033,
+    "channel_name": "Pogo Malayalam",
+    "category": null,
+    "logo_url": "Pogo_Mal.png"
+  },
+  {
+    "channel_id": 3034,
+    "channel_name": "Pogo Marathi",
+    "category": null,
+    "logo_url": "Pogo_Mar.png"
+  },
+  {
+    "channel_id": 3035,
+    "channel_name": "Cartoon Network Kannada",
+    "category": null,
+    "logo_url": "CNKannada.png"
+  },
+  {
+    "channel_id": 3036,
+    "channel_name": "Cartoon Network Malayalam",
+    "category": null,
+    "logo_url": "CNMalayalam1.png"
+  },
+  {
+    "channel_id": 3037,
+    "channel_name": "Kalyan TV",
+    "category": null,
+    "logo_url": "Kalyan_TV.png"
+  },
+  {
+    "channel_id": 3038,
+    "channel_name": "Amritwani TV",
+    "category": null,
+    "logo_url": "Amritwani_TV.png"
+  },
+  {
+    "channel_id": 3039,
+    "channel_name": "Garvi Gujarat",
+    "category": null,
+    "logo_url": "Garvi_Gujarat.png"
+  },
+  {
+    "channel_id": 3043,
+    "channel_name": "Prime Asia HD",
+    "category": null,
+    "logo_url": "Prime_Asia_HD.png"
+  },
+  {
+    "channel_id": 3045,
+    "channel_name": "Tamil Janam",
+    "category": null,
+    "logo_url": "TamilJanam.png"
+  },
+  {
+    "channel_id": 3048,
+    "channel_name": "BVG",
+    "category": null,
+    "logo_url": "BVG.png"
+  },
+  {
+    "channel_id": 3053,
+    "channel_name": "TNP News",
+    "category": null,
+    "logo_url": "TNPNews.png"
+  },
+  {
+    "channel_id": 3058,
+    "channel_name": "News Capital Gujarat",
+    "category": null,
+    "logo_url": "NewsCapital_Gujarat.png"
+  },
+  {
+    "channel_id": 3059,
+    "channel_name": "Thanthi One",
+    "category": null,
+    "logo_url": "Thanti_One.png"
+  },
+  {
+    "channel_id": 3067,
+    "channel_name": "India Superfast",
+    "category": null,
+    "logo_url": "IndiaSuperfast.png"
+  },
+  {
+    "channel_id": 3068,
+    "channel_name": "Bharat Update",
+    "category": null,
+    "logo_url": "Bharat_Update.png"
+  },
+  {
+    "channel_id": 3070,
+    "channel_name": "Vistaar News",
+    "category": null,
+    "logo_url": "Vistaar_News.png"
+  },
+  {
+    "channel_id": 3074,
+    "channel_name": "Shemaroo Filmy Gaane",
+    "category": null,
+    "logo_url": "smrfgn.png"
+  },
+  {
+    "channel_id": 3075,
+    "channel_name": "Shemaroo Bollywood",
+    "category": null,
+    "logo_url": "smrbol.png"
+  },
+  {
+    "channel_id": 3083,
+    "channel_name": "Sundrani TV",
+    "category": null,
+    "logo_url": "Sundrani_TV.png"
+  },
+  {
+    "channel_id": 3084,
+    "channel_name": "Taiwan Plus",
+    "category": null,
+    "logo_url": "Taiwan_Plus.png"
+  },
+  {
+    "channel_id": 3085,
+    "channel_name": "Sach Bedhadak",
+    "category": null,
+    "logo_url": "SachBedhadak.png"
+  },
+  {
+    "channel_id": 3086,
+    "channel_name": "NAXATRA SAMACHAR PLUS",
+    "category": null,
+    "logo_url": "NAXATRASAMACHARPLUS.png"
+  },
+  {
+    "channel_id": 3087,
+    "channel_name": "Sai TV Telugu",
+    "category": null,
+    "logo_url": "Sai_TV_Telugu.png"
+  },
+  {
+    "channel_id": 3088,
+    "channel_name": "Sun Neo HD",
+    "category": null,
+    "logo_url": "SUN_Neo.png"
+  },
+  {
+    "channel_id": 3089,
+    "channel_name": "Sangam TV",
+    "category": null,
+    "logo_url": "sangamtv.png"
+  },
+  {
+    "channel_id": 3095,
+    "channel_name": "NDTV Marathi",
+    "category": null,
+    "logo_url": "NDTV_Marathi.png"
+  },
+  {
+    "channel_id": 3096,
+    "channel_name": "Star Gold 2 HD",
+    "category": null,
+    "logo_url": "StarGold2HD1.png"
+  },
+  {
+    "channel_id": 3097,
+    "channel_name": "Star Gold Romance",
+    "category": null,
+    "logo_url": "StarGoldRomance1.png"
+  },
+  {
+    "channel_id": 3098,
+    "channel_name": "Star Gold Thrills",
+    "category": null,
+    "logo_url": "StarGoldThrills1.png"
+  },
+  {
+    "channel_id": 3100,
+    "channel_name": "Star Pravah Picture HD",
+    "category": null,
+    "logo_url": "StarPravahPictureHD1.png"
+  },
+  {
+    "channel_id": 3107,
+    "channel_name": "Bhakthi Siri ",
+    "category": null,
+    "logo_url": "bhakhtisiri.png"
+  },
+  {
+    "channel_id": 3108,
+    "channel_name": "Garvi Gujarat Gujarati",
+    "category": null,
+    "logo_url": "Garvi_Gujarat_Gujarati.png"
+  },
+  {
+    "channel_id": 3112,
+    "channel_name": "Sanmarg Tv",
+    "category": null,
+    "logo_url": "sanmargtv.png"
+  },
+  {
+    "channel_id": 3115,
+    "channel_name": "Jay Jagannath",
+    "category": null,
+    "logo_url": "Jay_Jagannath.png"
+  },
+  {
+    "channel_id": 3118,
+    "channel_name": "DD Swayam Prabha 23",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_23.png"
+  },
+  {
+    "channel_id": 3119,
+    "channel_name": "DD Swayam Prabha 24",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_24.png"
+  },
+  {
+    "channel_id": 3120,
+    "channel_name": "DD Swayam Prabha 25",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_25.png"
+  },
+  {
+    "channel_id": 3121,
+    "channel_name": "DD Swayam Prabha 26",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_26.png"
+  },
+  {
+    "channel_id": 3122,
+    "channel_name": "DD Swayam Prabha 27",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_27.png"
+  },
+  {
+    "channel_id": 3123,
+    "channel_name": "DD Swayam Prabha 28",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_28.png"
+  },
+  {
+    "channel_id": 3124,
+    "channel_name": "DD Swayam Prabha 29",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_29.png"
+  },
+  {
+    "channel_id": 3125,
+    "channel_name": "DD Swayam Prabha 30",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_30.png"
+  },
+  {
+    "channel_id": 3126,
+    "channel_name": "DD Swayam Prabha 31",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_31.png"
+  },
+  {
+    "channel_id": 3127,
+    "channel_name": "DD Swayam Prabha 32",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_32.png"
+  },
+  {
+    "channel_id": 3128,
+    "channel_name": "DD Swayam Prabha 33",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_33.png"
+  },
+  {
+    "channel_id": 3129,
+    "channel_name": "DD Swayam Prabha 34",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_34.png"
+  },
+  {
+    "channel_id": 3130,
+    "channel_name": "DD Swayam Prabha 35",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_35.png"
+  },
+  {
+    "channel_id": 3131,
+    "channel_name": "DD Swayam Prabha 36",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_36.png"
+  },
+  {
+    "channel_id": 3132,
+    "channel_name": "DD Swayam Prabha 37",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_37.png"
+  },
+  {
+    "channel_id": 3133,
+    "channel_name": "DD Swayam Prabha 38",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_38.png"
+  },
+  {
+    "channel_id": 3134,
+    "channel_name": "DD Swayam Prabha 39",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_39.png"
+  },
+  {
+    "channel_id": 3135,
+    "channel_name": "DD Swayam Prabha 40",
+    "category": null,
+    "logo_url": "DD_SWAYAM_PRABHA_40.png"
+  },
+  {
+    "channel_id": 3136,
+    "channel_name": "DD Sathee 1",
+    "category": null,
+    "logo_url": "DD_SATHEE_1.png"
+  },
+  {
+    "channel_id": 3137,
+    "channel_name": "DD Sathee 2",
+    "category": null,
+    "logo_url": "DD_SATHEE_2.png"
+  },
+  {
+    "channel_id": 3138,
+    "channel_name": "DD Sathee 3",
+    "category": null,
+    "logo_url": "DD_SATHEE_3.png"
+  },
+  {
+    "channel_id": 3139,
+    "channel_name": "DD Sathee 4",
+    "category": null,
+    "logo_url": "DD_SATHEE_4.png"
+  },
+  {
+    "channel_id": 3140,
+    "channel_name": "DD Sathee 5",
+    "category": null,
+    "logo_url": "DD_SATHEE_5.png"
+  },
+  {
+    "channel_id": 3141,
+    "channel_name": "DD Sathee 6",
+    "category": null,
+    "logo_url": "DD_SATHEE_6.png"
+  },
+  {
+    "channel_id": 3142,
+    "channel_name": "DD Sathee 7",
+    "category": null,
+    "logo_url": "DD_SATHEE_7.png"
+  },
+  {
+    "channel_id": 3143,
+    "channel_name": "Mahaa Max",
+    "category": null,
+    "logo_url": "Mahaa_Max.png"
+  },
+  {
+    "channel_id": 3145,
+    "channel_name": "DD Sathee 8",
+    "category": null,
+    "logo_url": "DD_SATHEE_8.png"
+  },
+  {
+    "channel_id": 3146,
+    "channel_name": "All Women's Sports Network",
+    "category": null,
+    "logo_url": "AWSN.png"
+  },
+  {
+    "channel_id": 3148,
+    "channel_name": "Live India News 24",
+    "category": null,
+    "logo_url": "Live_India_News_24.png"
+  },
+  {
+    "channel_id": 3152,
+    "channel_name": "News State Punjab Haryana Himachal",
+    "category": null,
+    "logo_url": "News_State_PB_HR_HM.png"
+  },
+  {
+    "channel_id": 3154,
+    "channel_name": "Bloomberg Originals",
+    "category": null,
+    "logo_url": "Bloomberg_Originals.png"
+  },
+  {
+    "channel_id": 3155,
+    "channel_name": "Bloomberg TV+",
+    "category": null,
+    "logo_url": "Bloomberg_TV.png"
+  },
+  {
+    "channel_id": 3162,
+    "channel_name": "Prabhu Vani Tv",
+    "category": null,
+    "logo_url": "Prabhu_Vani_Tv.png"
+  },
+  {
+    "channel_id": 3166,
+    "channel_name": "Live Times",
+    "category": null,
+    "logo_url": "Live_Times.png"
+  },
+  {
+    "channel_id": 3174,
+    "channel_name": "Malyalam Naaptol",
+    "category": null,
+    "logo_url": "Malyalam_Naaptol.png"
+  },
+  {
+    "channel_id": 3175,
+    "channel_name": "Tamil Naaptol",
+    "category": null,
+    "logo_url": "Tamil_Naaptol.png"
+  },
+  {
+    "channel_id": 3176,
+    "channel_name": "Telugu Naaptol",
+    "category": null,
+    "logo_url": "Telugu_Naaptol.png"
+  },
+  {
+    "channel_id": 3177,
+    "channel_name": "Adhya Bhakti",
+    "category": null,
+    "logo_url": "Adhya_Bhakti.png"
+  },
+  {
+    "channel_id": 3178,
+    "channel_name": "Ishwar Vani Tv",
+    "category": null,
+    "logo_url": "Ishwar_Vani_Tv.png"
+  },
+  {
+    "channel_id": 3182,
+    "channel_name": "Animal Planet HD Telugu",
+    "category": null,
+    "logo_url": "AnimalPlanetHDTel1.png"
+  },
+  {
+    "channel_id": 3183,
+    "channel_name": "Animal Planet Telugu",
+    "category": null,
+    "logo_url": "AnimalPlanetTel1.png"
+  },
+  {
+    "channel_id": 3184,
+    "channel_name": "News Malayalam",
+    "category": null,
+    "logo_url": "News_Malayalam.png"
+  },
+  {
+    "channel_id": 3187,
+    "channel_name": "Prabhu Sandesh",
+    "category": null,
+    "logo_url": "Prabhu_Sandesh.png"
+  },
+  {
+    "channel_id": 3201,
+    "channel_name": "Sana TV",
+    "category": null,
+    "logo_url": "sanatv.png"
+  },
+  {
+    "channel_id": 3204,
+    "channel_name": "Penta TV",
+    "category": null,
+    "logo_url": "Penta_TV.png"
+  },
+  {
+    "channel_id": 3213,
+    "channel_name": "Gusto TV",
+    "category": null,
+    "logo_url": "Gusto_TV.png"
+  },
+  {
+    "channel_id": 3214,
+    "channel_name": "Vertent Samachar Plus 24x7",
+    "category": null,
+    "logo_url": "Vertent_Samachar_Plus_24x7.png"
+  },
+  {
+    "channel_id": 3216,
+    "channel_name": "Krishi Pitaara",
+    "category": null,
+    "logo_url": "krishipitara.png"
+  },
+  {
+    "channel_id": 3217,
+    "channel_name": "NE News",
+    "category": null,
+    "logo_url": "NE_News.png"
+  },
+  {
+    "channel_id": 3221,
+    "channel_name": "Sri Naga Sai Mandir",
+    "category": null,
+    "logo_url": "Sri_Naga_Sai_Mandir.png"
+  },
+  {
+    "channel_id": 3223,
+    "channel_name": "Shark Tank India S5",
+    "category": null,
+    "logo_url": "SharkTankIndia.png"
+  },
+  {
+    "channel_id": 3231,
+    "channel_name": "Apex Entertainment",
+    "category": null,
+    "logo_url": "Apex_Entertainment.png"
+  },
+  {
+    "channel_id": 3232,
+    "channel_name": "Sadhguru Television Dolby",
+    "category": null,
+    "logo_url": "Sadhguru_Television_HD_Dolby.png"
+  },
+  {
+    "channel_id": 3237,
+    "channel_name": "Namma Bangalore",
+    "category": null,
+    "logo_url": "nammatv.png"
+  },
+  {
+    "channel_id": 3238,
+    "channel_name": "Yoga for Beginners",
+    "category": null,
+    "logo_url": "Yoga_for_Beginners.png"
+  },
+  {
+    "channel_id": 3239,
+    "channel_name": "Mahaa Bhakthi",
+    "category": null,
+    "logo_url": "Mahaa_Bhakthi.png"
+  },
+  {
+    "channel_id": 3240,
+    "channel_name": "News X World",
+    "category": null,
+    "logo_url": "News_X_World.png"
+  },
+  {
+    "channel_id": 3241,
+    "channel_name": "Nation 27",
+    "category": null,
+    "logo_url": "Nation27.png"
+  },
+  {
+    "channel_id": 3243,
+    "channel_name": "Pickleball Now",
+    "category": null,
+    "logo_url": "Pickleball_Now.png"
+  },
+  {
+    "channel_id": 3244,
+    "channel_name": "Sanatan Bharat",
+    "category": null,
+    "logo_url": "Sanatan_Bharat.png"
+  },
+  {
+    "channel_id": 3247,
+    "channel_name": "Manage Stress",
+    "category": null,
+    "logo_url": "Manage_Stress.png"
+  },
+  {
+    "channel_id": 3248,
+    "channel_name": "Weight Loss Yoga",
+    "category": null,
+    "logo_url": "Weight_Loss_Yoga.png"
+  },
+  {
+    "channel_id": 3249,
+    "channel_name": "Guided Meditation",
+    "category": null,
+    "logo_url": "Guided_Meditation.png"
+  },
+  {
+    "channel_id": 3250,
+    "channel_name": "Flexibility Yoga",
+    "category": null,
+    "logo_url": "Flexibility_Yoga.png"
+  },
+  {
+    "channel_id": 3251,
+    "channel_name": "Restful Sleep",
+    "category": null,
+    "logo_url": "Restful_Sleep.png"
+  },
+  {
+    "channel_id": 3252,
+    "channel_name": "Muscle Strength",
+    "category": null,
+    "logo_url": "Muscle_Strength.png"
+  },
+  {
+    "channel_id": 3259,
+    "channel_name": "Pocket Films",
+    "category": null,
+    "logo_url": "p_pktflm.png"
+  },
+  {
+    "channel_id": 3266,
+    "channel_name": "Vijay Super HD",
+    "category": null,
+    "logo_url": "VijaySuperHD1.png"
+  },
+  {
+    "channel_id": 3267,
+    "channel_name": "Star Kiran",
+    "category": null,
+    "logo_url": "StarKiran1.png"
+  },
+  {
+    "channel_id": 3269,
+    "channel_name": "Vijay Takkar",
+    "category": null,
+    "logo_url": "VijayTakkar1.png"
+  },
+  {
+    "channel_id": 3279,
+    "channel_name": "OM TV",
+    "category": null,
+    "logo_url": "OM_TV.png"
+  },
+  {
+    "channel_id": 3281,
+    "channel_name": "Mahua Play",
+    "category": null,
+    "logo_url": "mahuaplay.png"
+  },
+  {
+    "channel_id": 3284,
+    "channel_name": "Rozana Spokesman 24x7",
+    "category": null,
+    "logo_url": "Rozana_Spokesman.png"
+  },
+  {
+    "channel_id": 3285,
+    "channel_name": "Stingray Naturescape",
+    "category": null,
+    "logo_url": "naturescape-a003s-dhaka.png"
+  },
+  {
+    "channel_id": 3286,
+    "channel_name": "ZenLIFE by Stingray",
+    "category": null,
+    "logo_url": "zenlife-zen001-seoul.png"
+  },
+  {
+    "channel_id": 3287,
+    "channel_name": "Holidaycapes by Stingray",
+    "category": null,
+    "logo_url": "holidayscapes-hol001ads_hol001-tokyo.png"
+  },
+  {
+    "channel_id": 3288,
+    "channel_name": "Movie Music by Stingray",
+    "category": null,
+    "logo_url": "cmusic-cme004-dhaka.png"
+  },
+  {
+    "channel_id": 3289,
+    "channel_name": "Qello Concerts by Stingray",
+    "category": null,
+    "logo_url": "qello-qello001-dhaka.png"
+  },
+  {
+    "channel_id": 3290,
+    "channel_name": "Stingray Djazz",
+    "category": null,
+    "logo_url": "djazz-djaads-dhaka.png"
+  },
+  {
+    "channel_id": 3294,
+    "channel_name": "Anand TV",
+    "category": null,
+    "logo_url": "anandtv.png"
+  },
+  {
+    "channel_id": 3295,
+    "channel_name": "Mahotsav TV ",
+    "category": null,
+    "logo_url": "Mahotsav_TV.png"
+  },
+  {
+    "channel_id": 3297,
+    "channel_name": "Amar Digital TV",
+    "category": null,
+    "logo_url": "Amar_Digital_TV.png"
+  },
+  {
+    "channel_id": 3298,
+    "channel_name": "Mon TV Bangla",
+    "category": null,
+    "logo_url": "Mon_TV_Bangla.png"
+  },
+  {
+    "channel_id": 3300,
+    "channel_name": "R TV Bhakthi",
+    "category": null,
+    "logo_url": "R_TV_Bhakthi_3.png"
+  },
+  {
+    "channel_id": 3302,
+    "channel_name": "T SAT Nipuna",
+    "category": null,
+    "logo_url": "tsatnipuna.png"
+  },
+  {
+    "channel_id": 3304,
+    "channel_name": "T SAT Vidya",
+    "category": null,
+    "logo_url": "tsatvidya.png"
+  },
+  {
+    "channel_id": 3313,
+    "channel_name": "LOVEWORLD TV",
+    "category": null,
+    "logo_url": "Love_World.png"
+  },
+  {
+    "channel_id": 3314,
+    "channel_name": "Gujarat  Wild TV",
+    "category": null,
+    "logo_url": "Gujarat_Wild_TV.png"
+  },
+  {
+    "channel_id": 3319,
+    "channel_name": "ZB Music",
+    "category": null,
+    "logo_url": "zbmusic.png"
+  },
+  {
+    "channel_id": 3320,
+    "channel_name": "ZB Bhakti",
+    "category": null,
+    "logo_url": "zbbhakti.png"
+  },
+  {
+    "channel_id": 3322,
+    "channel_name": "ZB Cinema ",
+    "category": null,
+    "logo_url": "ZBCINEMA.png"
+  },
+  {
+    "channel_id": 3323,
+    "channel_name": "Stingray The Spa",
+    "category": null,
+    "logo_url": "ose-122ads-montreal.png"
+  },
+  {
+    "channel_id": 3324,
+    "channel_name": "Stingray Todays K-Pop",
+    "category": null,
+    "logo_url": "ose-317ads-montreal.png"
+  },
+  {
+    "channel_id": 3325,
+    "channel_name": "Stingray Easy Listening",
+    "category": null,
+    "logo_url": "ose-137ads-montreal.png"
+  },
+  {
+    "channel_id": 3327,
+    "channel_name": "Stingray 2000s",
+    "category": null,
+    "logo_url": "ose-232ads-montreal.png"
+  },
+  {
+    "channel_id": 3331,
+    "channel_name": "STV Bangla",
+    "category": null,
+    "logo_url": "sailendar.png"
+  },
+  {
+    "channel_id": 3336,
+    "channel_name": "NH BollyFlix",
+    "category": null,
+    "logo_url": "blyflx.png"
+  },
+  {
+    "channel_id": 3338,
+    "channel_name": "NH BollyGold",
+    "category": null,
+    "logo_url": "blygld.png"
+  },
+  {
+    "channel_id": 3343,
+    "channel_name": "NH BollyRaga",
+    "category": null,
+    "logo_url": "blyrag.png"
+  },
+  {
+    "channel_id": 3345,
+    "channel_name": "Superfine Films",
+    "category": null,
+    "logo_url": "p_supjio.png"
+  },
+  {
+    "channel_id": 3346,
+    "channel_name": "Yahoo Finance",
+    "category": null,
+    "logo_url": "Yahoo_Finance.png"
+  },
+  {
+    "channel_id": 3354,
+    "channel_name": "Fast1",
+    "category": null,
+    "logo_url": "Fast1.png"
+  },
+  {
+    "channel_id": 3356,
+    "channel_name": "Box HD",
+    "category": null,
+    "logo_url": "BoxHD1.png"
+  },
+  {
+    "channel_id": 3357,
+    "channel_name": "Dharsan TV",
+    "category": null,
+    "logo_url": "dharshantvtamil.png"
+  },
+  {
+    "channel_id": 3358,
+    "channel_name": "Bhagyam TV",
+    "category": null,
+    "logo_url": "aanadhamtvtamil.png"
+  },
+  {
+    "channel_id": 3359,
+    "channel_name": "Sana Plus",
+    "category": null,
+    "logo_url": "sanaplus.png"
+  },
+  {
+    "channel_id": 3360,
+    "channel_name": "Subin TV",
+    "category": null,
+    "logo_url": "subintvtamil.png"
+  },
+  {
+    "channel_id": 3361,
+    "channel_name": "Shri Shyam TV ",
+    "category": null,
+    "logo_url": "Shri_Shyam_TV.png"
+  },
+  {
+    "channel_id": 3368,
+    "channel_name": "News TV India",
+    "category": null,
+    "logo_url": "News_TV_India.png"
+  },
+  {
+    "channel_id": 3369,
+    "channel_name": "TV13 Gujarati",
+    "category": null,
+    "logo_url": "TV13_Gujarati.png"
+  },
+  {
+    "channel_id": 3370,
+    "channel_name": "Gospel TV",
+    "category": null,
+    "logo_url": "gospeltv.png"
+  },
+  {
+    "channel_id": 3372,
+    "channel_name": "Sony LIV Sports 1",
+    "category": null,
+    "logo_url": "SonyLIV_Sports_1.png"
+  },
+  {
+    "channel_id": 3382,
+    "channel_name": "EPIC TV",
+    "category": null,
+    "logo_url": "EPIC_TV.png"
+  },
+  {
+    "channel_id": 3383,
+    "channel_name": "Epic Bharat",
+    "category": null,
+    "logo_url": "Nazara.png"
+  },
+  {
+    "channel_id": 3384,
+    "channel_name": "EPIC Bhojpuri",
+    "category": null,
+    "logo_url": "Filamchi_Bhojpuri.png"
+  },
+  {
+    "channel_id": 3385,
+    "channel_name": "Epic Kids",
+    "category": null,
+    "logo_url": "Gubbare.png"
+  },
+  {
+    "channel_id": 3389,
+    "channel_name": "INWILD",
+    "category": null,
+    "logo_url": "Inwild.png"
+  },
+  {
+    "channel_id": 3392,
+    "channel_name": "INTRAVEL",
+    "category": null,
+    "logo_url": "Intravel.png"
+  },
+  {
+    "channel_id": 3393,
+    "channel_name": "NTC TV",
+    "category": null,
+    "logo_url": "ntvtamil.png"
+  },
+  {
+    "channel_id": 3394,
+    "channel_name": "Suriya TV",
+    "category": null,
+    "logo_url": "suryatvtamil.png"
+  },
+  {
+    "channel_id": 3395,
+    "channel_name": "Aaryaa TV",
+    "category": null,
+    "logo_url": "aryatvtamil.png"
+  },
+  {
+    "channel_id": 3396,
+    "channel_name": "Ultimate TV",
+    "category": null,
+    "logo_url": "utvtamil.png"
+  },
+  {
+    "channel_id": 3401,
+    "channel_name": "Swastik Stories",
+    "category": null,
+    "logo_url": "Swastik_Stories.png"
+  },
+  {
+    "channel_id": 3402,
+    "channel_name": "DocuBay",
+    "category": null,
+    "logo_url": "DocuBay.png"
+  },
+  {
+    "channel_id": 3409,
+    "channel_name": "Roja TV",
+    "category": null,
+    "logo_url": "rojatv.png"
+  },
+  {
+    "channel_id": 3417,
+    "channel_name": "Roja Movies",
+    "category": null,
+    "logo_url": "rojamovies.png"
+  },
+  {
+    "channel_id": 3425,
+    "channel_name": "Discovery Malayalam",
+    "category": null,
+    "logo_url": "DiscoveryMal1.png"
+  },
+  {
+    "channel_id": 3427,
+    "channel_name": "Sansad TV 1 HD",
+    "category": null,
+    "logo_url": "SansadTV1HD.png"
+  },
+  {
+    "channel_id": 3428,
+    "channel_name": "Discovery HD Bengali",
+    "category": null,
+    "logo_url": "DiscoveryHDBen1.png"
+  },
+  {
+    "channel_id": 3429,
+    "channel_name": "Discovery Kannada",
+    "category": null,
+    "logo_url": "DiscoveryKan1.png"
+  },
+  {
+    "channel_id": 3430,
+    "channel_name": "Discovery Tamil",
+    "category": null,
+    "logo_url": "DiscoveryTam1.png"
+  },
+  {
+    "channel_id": 3431,
+    "channel_name": "Discovery HD Malayalam",
+    "category": null,
+    "logo_url": "DiscoveryHDMal1.png"
+  },
+  {
+    "channel_id": 3432,
+    "channel_name": "Discovery HD Kannada",
+    "category": null,
+    "logo_url": "DiscoveryHDKan1.png"
+  },
+  {
+    "channel_id": 3433,
+    "channel_name": "Discovery Kids Kannada",
+    "category": null,
+    "logo_url": "DiscoveryKidsKan1.png"
+  },
+  {
+    "channel_id": 3434,
+    "channel_name": "Investigation Discovery HD Hindi",
+    "category": null,
+    "logo_url": "IDHDHindi1.png"
+  },
+  {
+    "channel_id": 3435,
+    "channel_name": "Investigation Discovery HD English",
+    "category": null,
+    "logo_url": "IDHDEnglish12.png"
+  },
+  {
+    "channel_id": 3436,
+    "channel_name": "Cartoon Network HD+ Hindi",
+    "category": null,
+    "logo_url": "CNHDHindi1.png"
+  },
+  {
+    "channel_id": 3440,
+    "channel_name": "TOI Global",
+    "category": null,
+    "logo_url": "npnhm84gz9.png"
+  },
+  {
+    "channel_id": 3444,
+    "channel_name": "Discovery HD Hindi",
+    "category": null,
+    "logo_url": "DiscoveryHDHin1.png"
+  },
+  {
+    "channel_id": 3445,
+    "channel_name": "Discovery HD Tamil",
+    "category": null,
+    "logo_url": "DiscoveryHDTam1.png"
+  },
+  {
+    "channel_id": 3446,
+    "channel_name": "Discovery HD Telugu",
+    "category": null,
+    "logo_url": "DiscoveryHDTel1.png"
+  },
+  {
+    "channel_id": 3447,
+    "channel_name": "Discovery Kids Telugu",
+    "category": null,
+    "logo_url": "DiscoveryKidsTel1.png"
+  },
+  {
+    "channel_id": 3448,
+    "channel_name": "Discovery Kids Malayalam",
+    "category": null,
+    "logo_url": "DiscoveryKidsMal1.png"
+  },
+  {
+    "channel_id": 3450,
+    "channel_name": "Animal Planet Tamil",
+    "category": null,
+    "logo_url": "AnimalPlanetTam1.png"
+  },
+  {
+    "channel_id": 3451,
+    "channel_name": "Animal Planet HD Hindi",
+    "category": null,
+    "logo_url": "AnimalPlanetHDHin1.png"
+  },
+  {
+    "channel_id": 3452,
+    "channel_name": "Investigation Discovery English",
+    "category": null,
+    "logo_url": "IDEnglish1.png"
+  },
+  {
+    "channel_id": 3453,
+    "channel_name": "Discovery Science Hindi",
+    "category": null,
+    "logo_url": "DiscoveryScienceHin.png"
+  },
+  {
+    "channel_id": 3454,
+    "channel_name": "Cartoon Network Marathi",
+    "category": null,
+    "logo_url": "CNMarathi1.png"
+  },
+  {
+    "channel_id": 3455,
+    "channel_name": "Cartoon Network HD+ Kannada",
+    "category": null,
+    "logo_url": "CNHDKannada1.png"
+  },
+  {
+    "channel_id": 3456,
+    "channel_name": "Cartoon Network HD+ Malayalam",
+    "category": null,
+    "logo_url": "CNHDMalayalam1.png"
+  },
+  {
+    "channel_id": 3457,
+    "channel_name": "Cartoon Network HD+ Marathi",
+    "category": null,
+    "logo_url": "CNHDMarathi1.png"
+  },
+  {
+    "channel_id": 3458,
+    "channel_name": "TLC HD Hindi",
+    "category": null,
+    "logo_url": "TLCHDHindi.png"
+  },
+  {
+    "channel_id": 3459,
+    "channel_name": "Swastik TV",
+    "category": null,
+    "logo_url": "swastiktv.png"
+  },
+  {
+    "channel_id": 3464,
+    "channel_name": "Guarantee News",
+    "category": null,
+    "logo_url": "GuaranteeNews.png"
+  },
+  {
+    "channel_id": 3467,
+    "channel_name": "Green Gold TV",
+    "category": null,
+    "logo_url": "greengold.png"
+  },
+  {
+    "channel_id": 3470,
+    "channel_name": "GTC Punjabi",
+    "category": null,
+    "logo_url": "GTCPunjabi.png"
+  },
+  {
+    "channel_id": 3471,
+    "channel_name": "Punjabi Shorts",
+    "category": null,
+    "logo_url": "PunjabiShorts.png"
+  },
+  {
+    "channel_id": 3478,
+    "channel_name": "Stingray Classic Rock",
+    "category": null,
+    "logo_url": "ose-101ads-montreal.png"
+  },
+  {
+    "channel_id": 3479,
+    "channel_name": "Stingray Greatest Hits",
+    "category": null,
+    "logo_url": "ose-155ads-montreal.png"
+  },
+  {
+    "channel_id": 3481,
+    "channel_name": "Stingray Cozy Cafe",
+    "category": null,
+    "logo_url": "cozycafe-400ads_cafe001-tokyo.png"
+  },
+  {
+    "channel_id": 3483,
+    "channel_name": "Amar Ujala",
+    "category": null,
+    "logo_url": "amarujala.png"
+  },
+  {
+    "channel_id": 3490,
+    "channel_name": "GTC News",
+    "category": null,
+    "logo_url": "GTCNews.png"
+  },
+  {
+    "channel_id": 3492,
+    "channel_name": "Alright TV",
+    "category": null,
+    "logo_url": "AlrightTV1.png"
+  },
+  {
+    "channel_id": 3493,
+    "channel_name": "Shree Sanatan TV",
+    "category": null,
+    "logo_url": "ShreeSanatan_TV.png"
+  },
+  {
+    "channel_id": 3497,
+    "channel_name": "Village TV",
+    "category": null,
+    "logo_url": "villagetvhd.png"
+  },
+  {
+    "channel_id": 3498,
+    "channel_name": "India Ahead",
+    "category": null,
+    "logo_url": "IndiaAhead.png"
+  },
+  {
+    "channel_id": 3502,
+    "channel_name": "Kadak",
+    "category": null,
+    "logo_url": "Kadak.png"
+  },
+  {
+    "channel_id": 3503,
+    "channel_name": "Manas Bhakti",
+    "category": null,
+    "logo_url": "ManasBhakti.png"
+  },
+  {
+    "channel_id": 3508,
+    "channel_name": "Valam TV Dayro",
+    "category": null,
+    "logo_url": "ValamTVDayro.png"
+  },
+  {
+    "channel_id": 3518,
+    "channel_name": "Cine Jomjomat",
+    "category": null,
+    "logo_url": "Cine_Jomjomat.png"
+  },
+  {
+    "channel_id": 3519,
+    "channel_name": "Shree Salangpur Dham",
+    "category": null,
+    "logo_url": "ShreeSalangpurDham.png"
+  },
+  {
+    "channel_id": 3524,
+    "channel_name": "Journy",
+    "category": null,
+    "logo_url": "amg02159c11.png"
+  },
+  {
+    "channel_id": 3533,
+    "channel_name": "Dice Media",
+    "category": null,
+    "logo_url": "dicmed.png"
+  },
+  {
+    "channel_id": 3534,
+    "channel_name": "FilterCopy",
+    "category": null,
+    "logo_url": "fltrcopy.png"
+  },
+  {
+    "channel_id": 3535,
+    "channel_name": "Mr. Bean",
+    "category": null,
+    "logo_url": "MrBean.png"
+  },
+  {
+    "channel_id": 3536,
+    "channel_name": "Anand Wari TV",
+    "category": null,
+    "logo_url": "anandwari.png"
+  },
+  {
+    "channel_id": 3537,
+    "channel_name": "Duck TV",
+    "category": null,
+    "logo_url": "DuckTV.png"
+  },
+  {
+    "channel_id": 3538,
+    "channel_name": "R Plus Gold",
+    "category": null,
+    "logo_url": "RPlusGold.png"
+  },
+  {
+    "channel_id": 3540,
+    "channel_name": "TV5 Voyage",
+    "category": null,
+    "logo_url": "tvfvo.png"
+  },
+  {
+    "channel_id": 3541,
+    "channel_name": "TV5 Info",
+    "category": null,
+    "logo_url": "tvfm.png"
+  },
+  {
+    "channel_id": 3542,
+    "channel_name": "TV5 Chefs",
+    "category": null,
+    "logo_url": "tv5ch.png"
+  },
+  {
+    "channel_id": 3543,
+    "channel_name": "Eros Universe Bollywood Cinema",
+    "category": null,
+    "logo_url": "blywcm.png"
+  },
+  {
+    "channel_id": 3544,
+    "channel_name": "Eros Universe Entertainment",
+    "category": null,
+    "logo_url": "ersent.png"
+  },
+  {
+    "channel_id": 3548,
+    "channel_name": "NKR TV",
+    "category": null,
+    "logo_url": "NKRTV.png"
+  },
+  {
+    "channel_id": 3550,
+    "channel_name": "Nijam TV",
+    "category": null,
+    "logo_url": "nijamtv.png"
+  },
+  {
+    "channel_id": 3553,
+    "channel_name": "Padel Time TV ",
+    "category": null,
+    "logo_url": "PadeltimeTV.png"
+  },
+  {
+    "channel_id": 3554,
+    "channel_name": "Vedant Ras",
+    "category": null,
+    "logo_url": "vedantras.png"
+  },
+  {
+    "channel_id": 3555,
+    "channel_name": "Knock TV",
+    "category": null,
+    "logo_url": "KnockTV.png"
+  },
+  {
+    "channel_id": 3558,
+    "channel_name": "ETV News",
+    "category": null,
+    "logo_url": "ETV_News.png"
+  },
+  {
+    "channel_id": 3559,
+    "channel_name": "ETV Beats",
+    "category": null,
+    "logo_url": "ETVBeats1.png"
+  },
+  {
+    "channel_id": 3560,
+    "channel_name": "ETV Josh",
+    "category": null,
+    "logo_url": "ETV_Josh.png"
+  },
+  {
+    "channel_id": 3561,
+    "channel_name": "ETV Comedy",
+    "category": null,
+    "logo_url": "ETV_Comedy.png"
+  },
+  {
+    "channel_id": 3562,
+    "channel_name": "Akhon Kolkata Plus",
+    "category": null,
+    "logo_url": "debjit.png"
+  },
+  {
+    "channel_id": 3563,
+    "channel_name": "Pure Pink",
+    "category": null,
+    "logo_url": "PurePink.png"
+  },
+  {
+    "channel_id": 3564,
+    "channel_name": "Rashtram",
+    "category": null,
+    "logo_url": "Rashtram.png"
+  },
+  {
+    "channel_id": 3565,
+    "channel_name": "Globeon Television",
+    "category": null,
+    "logo_url": "GlobeonTelevision.png"
+  },
+  {
+    "channel_id": 3566,
+    "channel_name": "Knock Bhakti",
+    "category": null,
+    "logo_url": "KnockBhakti.png"
+  },
+  {
+    "channel_id": 3567,
+    "channel_name": "Big TV 24x7",
+    "category": null,
+    "logo_url": "BigTV24x7.png"
+  },
+  {
+    "channel_id": 3568,
+    "channel_name": "Onkar News",
+    "category": null,
+    "logo_url": "onkarnews.png"
+  },
+  {
+    "channel_id": 3570,
+    "channel_name": "ANN Entertainment",
+    "category": null,
+    "logo_url": "ANNEntertainment.png"
+  },
+  {
+    "channel_id": 3571,
+    "channel_name": "Panjab TV",
+    "category": null,
+    "logo_url": "PanjabTV.png"
+  },
+  {
+    "channel_id": 3572,
+    "channel_name": "Focus Plus TV",
+    "category": null,
+    "logo_url": "FocusPlusTV.png"
+  },
+  {
+    "channel_id": 3579,
+    "channel_name": "Sampoorna News 24X7",
+    "category": null,
+    "logo_url": "SampoornaNews24X7.png"
+  },
+  {
+    "channel_id": 3584,
+    "channel_name": "News Capital Market",
+    "category": null,
+    "logo_url": "NewsCapitalMarket.png"
+  },
+  {
+    "channel_id": 3585,
+    "channel_name": "Sony Sports Ten 4 Kannada",
+    "category": null,
+    "logo_url": "SonyTen4Kan.png"
+  },
+  {
+    "channel_id": 3587,
+    "channel_name": "JOJO TV",
+    "category": null,
+    "logo_url": "jojotv.png"
+  },
+  {
+    "channel_id": 3589,
+    "channel_name": "Divya Bhajan",
+    "category": null,
+    "logo_url": "DivyaBhajan.png"
+  },
+  {
+    "channel_id": 3591,
+    "channel_name": "Pitaara Comedy",
+    "category": null,
+    "logo_url": "PitaaraComedy.png"
+  },
+  {
+    "channel_id": 3592,
+    "channel_name": "Vietnam Today",
+    "category": null,
+    "logo_url": "VietnamToday.png"
+  },
+  {
+    "channel_id": 3594,
+    "channel_name": "TeluguOne",
+    "category": null,
+    "logo_url": "teluguone.png"
+  },
+  {
+    "channel_id": 3595,
+    "channel_name": "Khabhar Bharat 360",
+    "category": null,
+    "logo_url": "KhabharBharat360.png"
+  },
+  {
+    "channel_id": 3601,
+    "channel_name": "Icarus Sports",
+    "category": null,
+    "logo_url": "IcarusSports.png"
+  },
+  {
+    "channel_id": 3602,
+    "channel_name": "Sonar bangla",
+    "category": null,
+    "logo_url": "sonarbangla.png"
+  },
+  {
+    "channel_id": 3603,
+    "channel_name": "Namma TV",
+    "category": null,
+    "logo_url": "namma_jio.png"
+  },
+  {
+    "channel_id": 3604,
+    "channel_name": "ID Times",
+    "category": null,
+    "logo_url": "IDTIMES.png"
+  },
+  {
+    "channel_id": 3605,
+    "channel_name": "ID TV",
+    "category": null,
+    "logo_url": "IDTV.png"
+  },
+  {
+    "channel_id": 3607,
+    "channel_name": "News Leader",
+    "category": null,
+    "logo_url": "newsleader.png"
+  },
+  {
+    "channel_id": 3608,
+    "channel_name": "Tv7 Bharat",
+    "category": null,
+    "logo_url": "tv7bharat.png"
+  },
+  {
+    "channel_id": 3609,
+    "channel_name": "Tv7 National",
+    "category": null,
+    "logo_url": "tv7national.png"
+  },
+  {
+    "channel_id": 3610,
+    "channel_name": "Dhool TV",
+    "category": null,
+    "logo_url": "DhoolTV.png"
+  },
+  {
+    "channel_id": 3611,
+    "channel_name": "Hello Meghalaya",
+    "category": null,
+    "logo_url": "hellomeghalayatv.png"
+  },
+  {
+    "channel_id": 3617,
+    "channel_name": "Jallosh",
+    "category": null,
+    "logo_url": "Jallosh.png"
+  },
+  {
+    "channel_id": 3618,
+    "channel_name": "NDTV MPCG",
+    "category": null,
+    "logo_url": "NDTVMPCG.png"
+  },
+  {
+    "channel_id": 3619,
+    "channel_name": "NDTV Rajasthan",
+    "category": null,
+    "logo_url": "NDTVRajasthan1.png"
+  },
+  {
+    "channel_id": 3622,
+    "channel_name": "Sony Vizha",
+    "category": null,
+    "logo_url": "SonyVizha.png"
+  },
+  {
+    "channel_id": 3623,
+    "channel_name": "Mantra TV",
+    "category": null,
+    "logo_url": "MantraTV.png"
+  },
+  {
+    "channel_id": 3625,
+    "channel_name": "R Business",
+    "category": null,
+    "logo_url": "RBusiness.png"
+  },
+  {
+    "channel_id": 3626,
+    "channel_name": "Globetrotter",
+    "category": null,
+    "logo_url": "Globetrotter.png"
+  },
+  {
+    "channel_id": 3627,
+    "channel_name": "Wild Stuff",
+    "category": null,
+    "logo_url": "WildStuff.png"
+  },
+  {
+    "channel_id": 3628,
+    "channel_name": "Samurai vs Ninja",
+    "category": null,
+    "logo_url": "SamuraiVsNinja.png"
+  },
+  {
+    "channel_id": 3629,
+    "channel_name": "Venus Movies",
+    "category": null,
+    "logo_url": "VenusMovies2.png"
+  },
+  {
+    "channel_id": 3630,
+    "channel_name": "ABP Nadu",
+    "category": null,
+    "logo_url": "ABPNadu.png"
+  },
+  {
+    "channel_id": 3631,
+    "channel_name": "The Bonus",
+    "category": null,
+    "logo_url": "thebonus.png"
+  },
+  {
+    "channel_id": 3632,
+    "channel_name": "News World",
+    "category": null,
+    "logo_url": "newsworld.png"
+  },
+  {
+    "channel_id": 3635,
+    "channel_name": "Tarang Utsav",
+    "category": null,
+    "logo_url": "tarangplus.png"
+  },
+  {
+    "channel_id": 3637,
+    "channel_name": "CTV Channel",
+    "category": null,
+    "logo_url": "ctv.png"
+  }
+]
