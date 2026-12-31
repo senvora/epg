@@ -1,0 +1,413 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Aajtak/AT-400x200-white-bg.png",110 AajTak
+https://amg00644-tvtoday-amg00644c3-lg-in-3510.playouts.now.amagi.tv/playlist/amg00644-tvtodaynetworkltdfast-aajtak-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaTV/ITVLIVE/ITVlogo200x400.png",111 IndiaTv News
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvlive-lg-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/News18_India_400x200.png",112 News18 India
+https://amg00866-amg00866c1-lg-in-3521.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18india-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/TV9Bharat.png",113 TV9 Bharatvarsh
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9bharatvarsh-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/Rbharat/rbharatLogo400.png",114 RepublicBharat
+https://amg01218-amg01218c2-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c2-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ABP/NEWS/200x400.png",115 ABP News
+https://amg01043-abpnewsnetwork-amg01043c1-lg-in-2040.playouts.now.amagi.tv/playlist/amg01043-abpnewsnetwork-abpnews-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/NDTV_INDIA.png",116 NDTVIndia
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtvindia-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news24/logo/News24_Main_400x200.png",117 News24
+https://vglivessai.akamaized.net/ptnr-lg/title-News_24/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/206bea0c-f649-4ae6-9eeb-e6f782d4c0da/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ZEE/ZeeNews/200x-400px-landscape-zee-news.jpg",118 Zee News
+https://amg02481-amg02481c3-lg-in-5171.playouts.now.amagi.tv/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-zeenews-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/News_Nation_Logo_400X200.png",119 News Nation
+https://amg24335-amg24335c1-amgplt0173.playout.now3.amagi.tv/playlist/amg24335-amg24335c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/timesgroup/timesnow_400x200.png",120 Times Now Navbharat
+https://amg00790-amg00790c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/GNT/GNT-400x200-white-bg.png",121 Good News Today
+https://amg00644-tvtoday-amg00644c2-lg-in-3508.playouts.now.amagi.tv/playlist/amg00644-tvtodaynetworkltdfast-goodnewstoday-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/bharat-24/logo/Bharat_24_logo_400x200.png",123 BHARAT 24
+https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/india-daily-24x7/logo/India daily_logo_400x200.png",124 INDIA DAILY 24x7
+https://vglivessai.akamaized.net/ptnr-lg/title-India_Daily_24*7/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/594fc7fe-7762-4362-aba6-f3958757b8c5/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaTV/SpeedNews/SpeedNewslogo200x400.png",125 IndiaTVSpeedNews
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatv-speed-internalapp-ono/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/live-times/logo/Live_Times.png",131 Live Times
+https://ltmedia-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9adb0756-d08a-438f-bf4b-c73d1e0345da/master_1.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/CNBC_AWAAZ_Logo_LG_400x200 .jpg",133 CNBC Awaaz
+https://amg00866-amg00866c2-lg-in-3525.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-cnbcawaaz-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ZEE/ZeeBusiness/200-x-400-px-landscape-zee-biz.jpg",134 Zee Business
+https://amg02481-amg02481c2-lg-in-5172.playouts.now.amagi.tv/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-zeebusiness-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/News18_MPCG_400x200.png",138 News18 MP Chhattisgarh
+https://amg00866-amg00866c3-lg-in-3518.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18mpchhattisgarh-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news24-mp/logo/News 24 MP_Main_400x200.png",139 News24 MP CG
+https://vglivessai.akamaized.net/ptnr-lg/title-News_24_MP/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/57dea533-20c6-4dde-b6bc-85c682bf1161/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/NewsNation/NewsStateMadhyaPradeshChhattisgarh/Logomp400_200.png",140 News State Madhya Pradesh/Chhattisgarh
+https://amg24335-amg24335c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg24335-amg24335c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeempcg/Zee_MPCG_400x200.png",141 Zee Madhya pradesh Chhattisgarh
+https://amg02481-amg02481c13-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c13-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/News18_UPUK_400x200.png",144 News18 UP Uttarakhand
+https://amg00866-amg00866c4-lg-in-3519.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18uputtarakhand-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/NewsNation/NewsStateUttarPradeshUttarakhand/Logo400_200.png",145 News State Uttar Pradesh/Uttarakhand
+https://amg24335-amg24335c2-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg24335-amg24335c2-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeeupuk/Zee_UPUK_400x200.png",146 Zee Uttar Pradesh Uttarakhand
+https://amg02481-amg02481c14-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c14-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18biharjh/Lglogos/400x200.jpg",149 News18 Bihar Jharkhand
+https://amg02674-amg02674c15-lg-in-9466.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-news18biharjharkhandnew-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/NewsNation/NewsStateBiharJharkhand/Logobhjh400_200.png",150 News State Bihar/Jharkhand
+https://amg24335-amg24335c4-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg24335-amg24335c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/indiadotcom/zeebihar/zeebihar400x200.png",151 ZEE Bihar Jharkhand
+https://amg02481-amg02481c8-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c8-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/NewsNation/NewsStatePunjabHaryana/Logo400_200.png",154 News State Punjab/Haryana
+https://amg24335-amg24335c5-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg24335-amg24335c5-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18punjab/Logopunjab400x200.png",155 News18 Punjab
+https://amg02674-amg02674c14-lg-in-11003.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-nw18punjabhrhp-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ptc-news/logo/400x200.jpg",156 PTC News
+https://gnext-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6456a1a5-c72b-4d18-af83-90ee27e0fd82/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/gtc-news/logo/GTC News-400x200.png",157 GTC News
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/808b2177-e1c3-4cdf-ad4f-3adcd2a62860/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/indiadotcom/zdelhincr/dnhlogo400.png",159 ZEE Delhi NCR
+https://amg02481-amg02481c16-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c16-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18jklh/News18_Delhi_NCR_JK.png",160 NEWS18 Delhi NCR-Jammu Kashmir
+https://amg02674-amg02674c20-lg-in-11008.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-news18jklh-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/republictv/LG/republictvlogo400.png",162 RepublicTV
+https://amg01218-amg01218c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaToday/ITTV-400x200.png",163 India Today
+https://amg00644-tvtoday-amg00644c1-lg-in-3506.playouts.now.amagi.tv/playlist/amg00644-tvtodaynetworkltdfast-indiatoday-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/NW18/CNN/CNN_News18_400x200.jpg",164 CNN News18
+https://amg00866-amg00866c5-lg-in-3520.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-cnnnews18-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/NDTV_INDIA.png",165 NDTV
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtv24x7-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ZEE/WION/200x-400-px-landscape-wion.jpg",166 Zee Wion
+https://amg02481-amg02481c1-lg-in-5173.playouts.now.amagi.tv/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-wion-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/NN_400x200-px-updated.jpg",167 News9 Live
+https://amg01106-tv9-amg01106c3-lg-in-2095.playouts.now.amagi.tv/playlist/amg01106-tv9fast-news9-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/news18/firstpost_400x200.png",168 FirstPost
+https://amg00866-amg00866c34-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00866-amg00866c34-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/russia-today/logo/RT India Logo_400x200.png",170 Russia Today
+https://rt-india.rttv.com/live/rtindiasam/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/2423/lg/90fcef/LG-Logo-PNG-100x100_v1.png",171 Bloomberg TV APAC
+https://3d497bc5.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctaW5fQmxvb21iZXJnVFZBUEFDR2VuZXJpY19ITFM/index.m3u8
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/1768/lg/23c79d/LG-Logo-PNG-100x100_v2.png",172 Bloomberg Originals
+https://94bf225b.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctaW5fQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Euronews/euronews_logo_resized_400x200_updated.png",173 Euro News
+https://amg00882-amg00882c2-lg-in-5560.playouts.now.amagi.tv/playlist/amg00882-euronewsfast-euronewseng-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/CNBC-TV18_Logo_LG_400x200 .jpg",174 CNBC TV18
+https://amg00866-amg00866c9-lg-in-4409.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-cnbctv18-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/profit-logo-black.jpg",175 NDTV Profit
+https://amg01605-ndtv-amg01605c3-lg-in-2754.playouts.now.amagi.tv/playlist/amg01605-ndtv-ndtvprofit-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/rbusiness%20/Logo_rbusiness_grayscale.png",176 R Business
+https://amg01218-amg01218c8-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c8-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/Bangla_400x200-px-updated.jpg",178 TV9 Bangla
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9bangla-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ABP/ANANDA/Ananda.png",179 ABP Ananda
+https://amg01043-abpnewsnetwork-amg01043c2-lg-in-2042.playouts.now.amagi.tv/playlist/amg01043-abpnewsnetwork-abpananda-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/News18_Bangla.png",180 News18 Bangla
+https://amg00866-amg00866c8-lg-in-3524.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18bangla-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/Rbangla/rbangla400.png",181 Republic Bangla
+https://amg01218-amg01218c5-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c5-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/indiadotcom/zee24ghanta/24Ghanta-whitebg.jpg",182 Zee 24 Ghanta
+https://amg02481-amg02481c5-lg-in-10316.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-zee24ghanta-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/kolkata-tv/logo/Kolkata_TV_400X200_12th_December_2025.png",185 Kolkata TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Kolkatatv_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5da1db54-b517-432b-b0ee-605dadcda939/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18lokmat/Lglogos/News18_Marathi400x200.png",188 News18 Marathi
+https://amg02674-amg02674c18-lg-in-9473.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-news18lokmat-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/Marathi_400x200-px-update.jpg",189 TV9 Marathi
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9marathi-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ABP/MAJA/Majha.png",190 ABP Majha
+https://amg01043-abpnewsnetwork-amg01043c3-lg-in-2043.playouts.now.amagi.tv/playlist/amg01043-abpnewsnetwork-abpmajha-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/NDTVMarathi/NDTV-Marathi-dark.jpg",191 NDTV Marathi
+https://amg01605-amg01605c1-amgplt0173.playout.now3.amagi.tv/playlist/amg01605-amg01605c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ZEE/Zee24Taas/zee-Marathi.png",192 Zee 24 Taas
+https://amg02481-amg02481c4-lg-in-5174.playouts.now.amagi.tv/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-zee24taas-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SaamTV/LG/SaamTVLogo_400x200.jpg",194 SaamTv
+https://amg26011-amg26011c1-amgplt0173.playout.now3.amagi.tv/playlist/amg26011-amg26011c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/otv/otv_logo_400_200.png",197 Odisha TV
+https://amg01113-amg01113c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01113-amg01113c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/argus-news/logo/Argus_News_400x200.png",200 Argus News
+https://vglivessai.akamaized.net/ptnr-lg/title-Argus_News_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4ee9bdb7-d947-4990-932d-8d54990094e8/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/indiadotcom/zee24kalak/lg/Logozee24kalak.png",202 Zee 24 Kalak
+https://amg02481-amg02481c6-lg-in-10317.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-zee24kalak-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/Gujarati_400x200-px-Updated.jpg",203 TV9 Gujarati
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9gujrati-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ABP/ASMITA/Asmita.png",204 ABP Asmita
+https://amg01043-abpnewsnetwork-amg01043c5-lg-in-2041.playouts.now.amagi.tv/playlist/amg01043-abpnewsnetwork-abpasmita-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/Images/News18_Gujarati_400x200.png",205 News18 Gujarati
+https://amg00866-amg00866c7-lg-in-3523.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18gujarati-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/gujarat-first/logo/Gujarat-first-Logo_400x200.png",209 Gujarat First
+https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/sandesh-news/logo/Sandesh_News_400X200_12th_December_2025.png",210 Sandesh News
+https://vglivessai.akamaized.net/ptnr-lg/title-Sandesh_News_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4214cc6a-58ae-4f09-ad6c-60fc9292313d/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/NW18/News18Tamil/News18_TamilNadu_Logo_resized_400x200.png",212 News18 Tamil Nadu
+https://amg00866-amg00866c6-lg-in-3522.playouts.now.amagi.tv/playlist/amg00866-tv18broadcastlimitedfast-news18tamilnadu-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-tamil-24x7/logo/News_Tamil_logo_400x200.png",216 NEWS TAMIL 24x7
+https://vglivessai.akamaized.net/ptnr-lg/title-NewsTamil_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6b4230cd-0a95-4f83-bf79-4dd2eb13bd41/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Malai_Murasu/Logo-400x200_Updated.jpg",217 Malaimurasu Seithikal
+https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/Telugu400x200-px-updated.jpg",220 TV9 Telugu
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9telugu-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/etvimages/ETVNews/Lglogos/ETVNEWS_200x400.png",221 ETV News
+https://amg00871-amg00871c4-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeetelugu/zeetelugu400.png",222 Zee Telugu
+https://amg02481-amg02481c9-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/sakshi-tv/logo/Sakshi-tv-Logo_400x200.png",226 Sakshi TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Sakshi_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/54b361ab-0178-4d04-9f44-27005870baa1/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/abn-andhrajyothy/logo/ABN_Andhrajyothy_400X200_12th_December _2025.png",227 ABN Andhrajyothy
+https://vglivessai.akamaized.net/ptnr-lg/title-ABN_Andhrajyothi_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7f33b29c-cfd9-43bb-9f8d-e3f4aa3e82ad/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/big-tv/logo/Big Tv Logo 400x200.png",228 Big TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Big_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a94a6b78-b832-4ff3-8d1b-c6e7924fb6de/index.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TV9/Kannada-updated_400x200-px.jpg",230 TV9 Kannada
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01106-associatedbroad-tv9kannada-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/rkannada/lg/rkanlogo400.png",231 Republic Kannada
+https://amg01218-amg01218c4-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18kannada/Lg-images/400x200.jpg",232 News18 Kannada
+https://amg02674-amg02674c17-lg-in-9471.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-news18kannadanew-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/suvarna-news/logo/400x200.png",233 Suvarna-News
+https://asianetnews.vgcdn.net/ptnr-lg/title-Suvarna_News-LGIndia/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fd1eaf3d-6ff3-4f96-8dfc-a9b9cfbe36ab/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeekannada/zeekannada400.png",234 Zee Kannada
+https://amg02481-amg02481c10-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c10-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/network18/news18kerela/Lglogos/400x200.jpg",240 News18 Kerala
+https://amg02674-amg02674c16-lg-in-9468.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02674-network18fast-news18keralanew-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/asianet-news/logo/400x200.png",241 Asianet-News
+https://asianetnews.vgcdn.net/ptnr-lg/title-Asianet_News-LGIndia/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/83e2cbbe-21b5-4a8b-a52e-553a9c77663a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-malayalam/logo/News_Malayalam_400x200.png",243 News Malayalam
+https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Zee_Dil_Se.png",251 Zee Dil Se
+https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-bharat/logo/EPIC_BHARAT.png",252 Epic Bharat
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f9bd24bf-7383-424f-bbb1-219863c3b908/master.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/ruskmedia/alright_logo_white.png",254 Alright TV
+https://amg28136-amg28136c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg28136-amg28136c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcomedynation.png",260 Zee Comedy Nation
+https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/laughter-shots/logo/Laughter_Shots_Logo_400x200.png",262 Laughter Shots
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5be888da-9d5b-4e52-ab98-9a857df2f81a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/COMEDY-TADKA/logo/Comedytadka-400x200.png",266 COMEDYTADKA
+https://vglivessai.akamaized.net/ptnr-lg/title-COMEDY_TADKA-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/79a85c7e-a12a-4739-a575-66b4684f91fa/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-crimes/logo/400x200.jpg",267 Epic Crimes
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/74693526-3ad6-4e01-bef6-7a432d25c373/master.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/tvtn/CrimeTak_400x200.png",272 Crime Tak
+https://amg00644-amg00644c9-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00644-amg00644c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zhornights.png",274 Zee Horror Nights
+https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/aetn/lg/H-LOGO-BLACK400x200px.jpg",279 History TV18
+https://amg30820-amg30820c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30820-amg30820c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-tv/logo/EPIC_TV.png",280 Epic TV
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bb11b81c-3aa5-4425-8b1c-65d76241f731/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/nh-namo/logo/NH_Namo_Logo_400x200.png",283 NH Namo
+https://vglivessai.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c5e8ee47-52d3-4629-9d93-99e1d4c8df46/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/swastik/lg/Swastik_Black_400_200.jpg",285 Swastik Stories
+https://amg14122-amg14122c1-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14122-amg14122c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3s2p39m306u7r.cloudfront.net/tvtn/Lg-images/LT%20400x200.png",290 Lallantop
+https://amg00644-amg00644c4-amgplt0173.playout.now3.amagi.tv/playlist/amg00644-amg00644c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaTV/AKA/AKAlogo200x400.png",292 IndiaTVAapkiadalat
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvaapkiadalat-lg-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/E24/logo/E24 400x200.png",296 E24
+https://vglivessai.akamaized.net/ptnr-lg/title-E24/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5f606700-95e1-427f-aa03-2a9f3ed40f18/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ptc-punjabi/logo/PTC Punjabi-400x200.png",307 PTC Punjabi
+https://gnext-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/81784415-06de-41e8-9b84-11090826810e/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/pitaara-comedy/logo/pitaara comedy_400x200.png",309 Pitaara Comedy
+https://vglivessai.akamaized.net/ptnr-lg/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/gtc-punjabi/logo/GTC Punjabi-400x200.png",310 GTC Punjabi
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2b4e261b-e94a-47f5-8756-4f49b1e66c25/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/punjabi-shorts/logo/Punjabi Short_400x200.png",311 Punjabi Shorts
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5ab777f-e69b-4f60-a8a5-6883ed33dd3e/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/rplus-gold/logo/Rplus_Gold_400x200.png",316 Rplus Gold
+https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/jojo-tv/logo/CHANNEL_LOGO_400x200.png",321 JOJO-TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Jojotv_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b35c1c55-2bd7-46d1-8fe2-f4494b03cc2c/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/tarang-tv/logo/TarangTv_logo-400x200.png",324 Tarang TV
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffca131c-30f8-40d7-b606-d14177772be1/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/etvimages/ETVJosh/LG/ETVJOSH_200x400.png",335 ETV Josh
+https://amg00871-amg00871c2-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c2-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/etvimages/ETVComedy/ETV%20COMEDY_200x400.png",336 ETV Comedy
+https://amg00871-amg00871c1-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/teluguone/logo/T-one-Logo_400x200.png",338 Teluguone
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2db1c0d1-400e-4bf7-9ba9-f34f5a3fdeaf/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/mahaa-maxx/logo/mahamaxx-logo_400x200.png",339 Mahaa Maxx
+https://vglivessai.akamaized.net/ptnr-lg/title-Mahaa_Maxx/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/98353709-3bdb-4f17-b63c-8ceb532385f9/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/nkr-tv/logo/NKR_TV_400x200.png",344 NKR TV
+https://vglivessai.akamaized.net/ptnr-lg/title-NKR_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3e4833d1-e98f-4fc4-8868-6d31dc2ea843/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/aetn/lg/H-LOGOWHITE400x200-px.jpg",353 History TV18
+https://amg30820-amg30820c4-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30820-amg30820c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/docubay /logo/Docubay.png",354 Docubay
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b3496fe0-42c8-482e-ada1-7373a7b3675d/master.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Videosolutions/Wedotv_Legacy/LEGACY_LOGO_400X200.png",355 Wedotv Legacy
+https://amg00735-amg00735c80-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00735-amg00735c80-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Videosolutions/LG_MENA/wedotvBigStories_Logo_Colour_OnBlack.jpg",356 Wedo Big Stories - No Subs
+https://amg00735-amg00735c40-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00735-amg00735c40-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Ghosthunters/GhostHunters_LGLaunch_Guide_Logo_White_800x200.png",358 Ghost Hunters
+https://amg00353-amg00353c18-lg-in-5238.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://db6iftd8li11q.cloudfront.net/ExtremeJobs_400x200_white_on_black_logo.png",360 Extreme Jobs
+https://amg00353-amg00353c39-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00353-amg00353c39-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/WickedTuna_Logo_400x200.png",361 Wicked Tuna
+https://amg00353-amg00353c25-lg-in-5236.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-wickedtunaall-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/JUST-FOR-LAUGHS-DASH/logo/400x200.jpg",366 JUSTFORLAUGH
+https://vglivessai.akamaized.net/ptnr-lg/title-JUSTFORLAUGH-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5d890b77-4d1c-4600-80e1-593d31b935db/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/kcm/animax_400x200.png",368 Animax
+https://amg02159-amg02159c15-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02159-amg02159c15-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Arirang-images/Arirang_logo_400x200_wh.png",374 Arirang
+https://amg02040-lguplus-amg02040c12-lg-in-9610.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02040-lguplus-arirang-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/ErosBollywoodCinema_Channel%20Logo.png",379 Eros Universe Bollywood Cinema
+https://amg00713-amg00713c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00713-amg00713c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Eros_Universe_Entertainment_ ChannelLogo.png",380 Eros Universe Entertainment
+https://amg00713-amg00713c2-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00713-amg00713c2-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/nh-bollyflix/logo/400x200.jpg",381 NH BollyFlix
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/459149a6-8cfb-432c-ba77-7142910f4e60/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/all-time-movies/logo/400x200.jpg",383 All Time Movies
+https://vglivessai.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/02a424f7-9a5e-4f60-b728-1f72a6e1a7d6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/lg-nh-bollygold/logo/NHBollygold_400x200.png",389 NH Bolly Gold
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/29173b6f-0a52-4de6-8f48-f4872944f879/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcinecla.png",390 Zee Cine Classic
+https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png",397 Zee South Flix
+https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/hollywood-bharat/logo/Hollywood Bharat_400X200.png",401 Hollywood Bharat
+https://onetake-lg.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/db3f408c-9464-4af2-b3c2-fe14783c4ce6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-bhojpuri/logo/400x200.jpg",414 Epic Bhojpuri
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/31b9dfdc-a201-4584-801e-2475a635fc45/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ptc-punjabi-gold/logo/PTC Punjabi Gold-400x200.png",418 PTC Punjabi Gold
+https://gnext-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bb1c590f-ea0c-45d8-ac77-75f0250097c9/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/pitaara/logo/pitaara_400x200.png",419 Pitaara
+https://vglivessai.akamaized.net/ptnr-lg/title-PitaaraTV_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/36a2c703-80b0-44c3-b615-c6d830f42d42/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/klikk/Lglogos/cine%20jomjomat_400X200.png",424 Cine Jomjomat
+https://amg13779-amg13779c1-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/everest/output_400x200.png",430 Jallosh
+https://amg30584-amg30584c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30584-amg30584c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/tamilgold/logo/NH-Tamilgold_400x200.png",436 NH Tamil Gold
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/403570bf-026d-452e-8f0e-5998b2e91cb1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/THALAA-TV-TAM/logo/Thalaatv-400x200.png",439 THALAA-TV
+https://vglivessai.akamaized.net/ptnr-lg/title-THALAA_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/97b07f99-8cd9-47d2-b572-4779795c22c2/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/TOLLY-TV-TEL/logo/Tollytv-400x200.png",445 TOLLY-TV
+https://vglivessai.akamaized.net/ptnr-lg/title-TOLLY_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1964e8fb-32c0-4d1e-bcc7-3d7ffaf75b21/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg",447 Mango Mobile TV
+https://amg01911-mangotv-amg01911c1-lg-in-1340.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Wedo/wedotvMovies_Logo_Colour_OnWhite.png",460 WedoMovies ASIA
+https://amg00735-amg00735c46-lg-in-11527.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg00735-videosolutionsagfast-wedomoviesasia-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/BEST-THRILLER-TV-ENG-SUB/logo/400x200.jpg",463 BEST-THRILLER
+https://vglivessai.akamaized.net/ptnr-lg/title-BEST_THRILLER-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/672c7fc8-d799-42e8-ad9e-7e578e8f762a/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/HORROR-TV-ENG-DASH/logo/Horror-tv-400x200.png",464 HORROR TV
+https://vglivessai.akamaized.net/ptnr-lg/title-HORROR-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2fa1e206-2bdc-47cd-8ae9-77f5b042d80b/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/BEST-ACTION-TV-ENG-SUB/logo/400x200.jpg",468 Best Action TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Best_Action_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/dc296642-0354-4dd1-b3bb-b4af461d85a4/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/KUNG-FU-ENG-DASH/logo/400x200.jpg",469 Kung Fu Action
+https://vglivessai.akamaized.net/ptnr-lg/title-Kung_Action-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4897f48-decd-4f91-b38e-583606027b55/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/COWBOY-MOVIE-CHANNEL-ENG-DASH/logo/Cowboymoviechannel-400x200.png",478 COWBOYMOVIE-CHANNEL
+https://vglivessai.akamaized.net/ptnr-lg/title-COWBOYMOVIE-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/73fd4016-c14e-4692-a85a-a26fbd4c22fd/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Brat/brattv_logo_resized_400x200.png",479 Brat TV
+https://amg00350-bratstudio-amg00350c1-lg-in-2365.playouts.now.amagi.tv/playlist/amg00350-bratstudiofast-brat-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/YRF_MUSIC/YRF-Music-Channel-Logo_200x400.jpg",483 YRF Music
+https://amg00223-unisys-amg00223c2-lg-in-2045.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-yfrmusic-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/nh-bollyraga/logo/NHBollyRaga_400x200.png",484 NH BollyRaga
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a90d247a-1b51-48c7-aaa7-f94e0cee05cc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XM/9xm_logo_resized_white_400x200.png",487 9XM
+https://amg01281-amg01281c4-amgplt0173.playout.now3.amagi.tv/playlist/amg01281-amg01281c4-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-music/logo/400x200.jpg",488 Epic Music
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a7d66c7e-f175-46f4-aaa1-610102ac8d8e/master.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XJALWA/9xjalwa400x200_logo.jpg",489 9XJALWA
+https://amg01281-amg01281c3-amgplt0173.playout.now3.amagi.tv/playlist/amg01281-amg01281c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ptc-music/logo/PTC Music_400x200.png",501 PTC Music
+https://gnext-lg.akamaized.net/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3992185a-2b2f-4e5b-86f9-6f123645bb5c/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XTashan/9xtashan400x200_logo.jpg",502 9XTashan
+https://amg01281-amg01281c2-amgplt0173.playout.now3.amagi.tv/playlist/amg01281-amg01281c2-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Ghaintpunjab/logo_400x200.png",504 Ghaint Punjab
+https://amg00223-unisys-amg00223c3-lg-in-2050.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-ghaintpunjab-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SagaMusic/saga_music_logo_resized_black_400x200.png",506 Saga-Music
+https://amg00223-unisys-amg00223c5-lg-in-2048.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-sagamusic-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SagaMusic/saga_haryanvi_logo_resized_black_400x200.png",509 Saga Music Haryanvi
+https://amg00223-unisys-amg00223c4-lg-in-2049.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-sagamusicharyanvi-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XJhakkas/9xjahakas400x200_logo.jpg",512 9XJhakkas
+https://amg01281-amg01281c1-amgplt0173.playout.now3.amagi.tv/playlist/amg01281-amg01281c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/etvimages/etvbeats/LG/Logowithtransparentbackground400%C3%97200.png",520 ETV Beats
+https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://accio.its-newid.net/channel/newid_040/lg_channels/img/channel_logo/default/channel_logo.png",533 @K-MUSIC
+https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-logo="http://accio.its-newid.net/channel/newid_382/lg_channels/img/channel_logo/default/channel_logo.png",534 SMTOWN
+https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-logo="http://accio.its-newid.net/channel/newid_263/lg_channels/img/channel_logo/default/channel_logo.png",537 K-ASMR
+https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-logo="http://accio.its-newid.net/channel/newid_246/lg_channels/img/channel_logo/default/channel_logo.png",538 essential;
+https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/soulful/logo/Soulful_400X200.png",539 Soulful
+https://onetake-lg.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c2ad4a29-5e78-45e7-9197-b6a57a4a5dbc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Videosolutions/Wedotv_get_factual/Logo_400x200_GetFactual.png",550 Wedotv Get Factual
+https://amg00735-amg00735c77-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00735-amg00735c77-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Wildearth-white-400x200px.png",551 Wildearth
+https://amg01290-amg01290c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01290-amg01290c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/outside/outside_Logo_400x200.png",553 Outside
+https://amg00354-amg00354c7-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00354-amg00354c7-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/INWONDER/InWonder_resized_400x200.png",554 INWONDER
+https://amg00861-terncloud-amg00861c9-lg-in-2363.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-inwonderhd-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/DOCUVISION-ENG-DASH/logo/400x200.jpg",555 DOCUVISION
+https://vglivessai.akamaized.net/ptnr-lg/title-DOCUVISION-LGInda/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f079bd9e-e20d-4faa-994e-87df6236c7f0/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/SPACE-SERIES-DASH/logo/400x200.jpg",557 Space Series
+https://vglivessai.akamaized.net/ptnr-lg/title-Space_Series-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/72d23019-08da-468c-9914-1f3f68913120/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/AUTOMOTIONS-ENG-DASH/logo/400x200.jpg",558 AUTOMOTIONS
+https://vglivessai.akamaized.net/ptnr-lg/title-AUTOMOTIONS-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2249fc5e-e639-4c40-8ee2-7dc5950325d7/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaTV/ITVYOGA/ITVYogalogo200x400.png",564 IndiaTV Yoga
+https://amg01550-indiatv-amg01550c2-lg-in-5515.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvyoga-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/tvtn/astrottak400.png",565 Astro Tak
+https://amg00644-amg00644c8-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00644-amg00644c8-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/cook-and-bake/logo/Cook & Bake-400X200.png",567 Cook and Bake
+https://onetake-lg.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d43e1fcb-f787-4054-bd88-67539243ad79/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/2307/lg/d52c5f/LG-Logo-PNG-100x100_v2.png",574 TrendON
+https://7c5a7294.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctaW5fVHJlbmRPTkludGVybmF0aW9uYWxfSExT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ESCAPE-TV-ENG-DASH/logo/400x200.jpg",576 ESCAPE-TV-ENG
+https://vglivessai.akamaized.net/ptnr-lg/title-Escape_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a4847583-0173-4687-ac66-5638d3f9240b/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/4K-TRAVEL-TV-ENG-DASH/logo/4Ktravel-400x200.png",577 4K TRAVEL
+https://vglivessai.akamaized.net/ptnr-lg/title-4K_TRAVEL-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bed23fc8-79b8-480d-9ea1-cc54b48d5baa/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/HERITAGE-ENG/logo/Heritage-400x200.png",578 HERITAGE
+https://vglivessai.akamaized.net/ptnr-lg/title-HERITAGE-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9c2cd443-a0f8-4cd1-846b-298f031eed47/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SHGL/200x400_Logo.png",579 Smart Healthy Green Living
+https://amg16109-shgliving-amg16109c1-lg-in-2094.playouts.now.amagi.tv/playlist/amg16109-shglivingnetwork-smarthealthygreenliving-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/kcm/journy_400x200.png",580 Journy
+https://amg02159-amg02159c16-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02159-amg02159c16-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/gustotv_logo.png",581 Gusto TV
+https://amg01077-amg01077c6-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01077-amg01077c6-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/IRONBOAR_LG-UK_400x200.png",584 IRONBOAR
+https://amg00861-terncloud-amg00861c8-lg-in-2384.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-infastlifestylehd-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://accio.its-newid.net/rt_channel/newid_rt099/lg_channels/img/channel_logo/default/channel_logo.png",585 Unleashed by DOGTV
+https://ads.its-newid.net/api/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-kids/logo/400x200.jpg",589 Epic Kids
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/53d859e3-0ef3-47d4-ac80-01db467b7676/master.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/hooray-rhymes/logo/Hooray-rhymes_Logo_400x200.png",590 Hooray Rhymes
+https://yupptv-onetakemedia.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d7cbb708-120f-4405-a010-142b4f90ff55/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/CARTOON-CLASSICS-ENG-DASH/logo/400x200.jpg",597 CARTOON-TV
+https://vglivessai.akamaized.net/ptnr-lg/title-Cartoon_classics-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d37fc389-b528-415c-9015-b6f788857df0/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/5minutecraft/5min_Craft_resized_400x200.png",598 5-minute Crafts
+https://amg02051-soulpublishing-amg02051c7-lg-in-1018.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsenglish-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/123go/123go_logo_resized_400x200.png",599 123 GO!
+https://amg02051-soulpublishing-amg02051c17-lg-in-1190.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123goenglish-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/KIDDO-ENG-DASH/logo/Kiddo_400x200.png",600 KIDDO+
+https://vglivessai.akamaized.net/ptnr-lg/title-Kiddo_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a36c944f-2025-4d87-ba92-4b747530bc16/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://kic-ngfts.lge.com/fts/gftsDownload.lge?biz_code=CDP&func_code=METADATA_FILE&file_path=/cdp/channel_logo/AMG/channel_600x200_5483.png",602 TeenVee
+https://amg02051-soulpublishing-amg02051c5-lg-in-1846.playouts.now.amagi.tv/playlist/amg02051-admecyltd-teenveeenglish-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/divya/logo/divya_logo_400x200.png",608 Divya
+https://vglivessai.akamaized.net/ptnr-lg/title-Divya_TV_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ed18b2e1-80b8-4f13-a763-bc28a0674e30/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/bhakti-play/logo/Bhakti_Play_Logo_400X200.png",609 BHAKTI PLAY
+https://yupptv-onetakemedia.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/285cc20b-4d2e-463e-a835-be5d8f2d27fa/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/divya-bhajan/logo/divya bhajan_logo_400x200.png",610 Divya Bhajan
+https://vglivessai.akamaized.net/ptnr-lg/title-Divya_Bhajan_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6ab55dbd-de45-4239-80ea-8eacc13066b6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SikhRatnavali/LG/Logo400x200.jpg",615 Sikh Ratnavali
+https://amg00223-amg00223c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00223-amg00223c6-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/timesgroup/Pickleball400x200.png",625 Pickleball Now
+https://amg00790-amg00790c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c3-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/FIGHT-TV-ENG-DASH/logo/400x200.jpg",626 FIGHT-TV
+https://vglivessai.akamaized.net/ptnr-lg/title-FIGHT_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2cd2cc81-d9b3-41e4-9f28-534015883839/manifest.m3u8
+#EXTINF:-1 tvg-logo="http://img.platform.wurl.dev/channel/2414/lg/3ebf08/LG-Logo-PNG-100x100_v1.png",627 Black Combat
+https://cb58b267.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctaW5fQmxhY2tDb21iYXRfRU5fSExT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Videosolutions/Wedosportsasia/SPORTS_LOGO_200x400.png",630 Wedo Sports ASIA
+https://amg00735-amg00735c27-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00735-amg00735c27-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/LG_top_barca1.png",631 Top Barca English
+https://amg17560-amg17560c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg17560-amg17560c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/CRICKET-GOLD-USA/logo/400x200.jpg",633 CRICKET-GOLD-USA
+https://vglivessai.akamaized.net/ptnr-lg/title-CricketGold-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2d588e31-21da-4f74-9fc8-a1313ce2b053/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/shift_tv/shift_tv_logo_400x200px.png",634 SHIFT TV
+https://amg36402-amg36402c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg36402-amg36402c1-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Videosolutions/Wedotv_CARS/CARS_LOGO_400X200.png",635 Wedotv CARS
+https://amg00735-amg00735c78-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00735-amg00735c78-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/MTRSPT1_400x200-LG.png",637 MTRSPT1
+https://amg02873-kravemedia-amg02873c1-lg-in-1990.playouts.now.amagi.tv/playlist/amg02873-kravemediafast-mtrspt1-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/GOLF-NETWORK/logo/400x200.jpg",638 GOLF NETWORK
+https://vglivessai.akamaized.net/ptnr-lg/title-Golf_Network/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5b691aa7-001d-4446-8455-f8f54d61750e/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/sgridLogo400.png",639 SportsGrid Network
+https://amg00315-amg00315c2-lg-in-11604.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg00315-sportsgridfast-sportsgridcanadasubfeed-lgin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://d2aqhkzukipl76.cloudfront.net/ace-mrss-epg/logo/400x200.jpg",640 ACE TV
+https://vglivessai.akamaized.net/ptnr-lg/title-AceTV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d8b14bf1-fa2e-4a66-bc4f-d4ccb0bbf6c6/master.m3u8
