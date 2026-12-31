@@ -58,7 +58,7 @@ const TASKS = [
 
   {
   name: "LG TV Playlist",
-  script: "lgtv.js",
+  file: "lgtv.js",
   enabled: true,
   intervalHours: 4,
   timeoutMs: 20 * 60 * 1000
