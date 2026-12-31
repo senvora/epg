@@ -1,0 +1,24 @@
+#EXTM3U
+
+#EXTINF:-1 vod="1" type="movie" content-type="movie" tvg-tmdb="1058629" tvg-logo="https://images.justwatch.com/poster/355069932/s332/season-5.avif" group-title="Comedy",Mohon Doa Restu (2023)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36&Referer=https://www.dailymotion.com/
+https://vod3.cf.dmcdn.net/sec2(oMkJ-ZsMnegqJkiCzKcjlGZeyEMGrbN3uWipzs5DS-h9UejQ-_Mxwhl63cDTAxN7Le9ONqH-L4M4ybL3Ibee25tWvjDA2vsS5dhUCOg9ph-nRapB30XhBSOOMRP03TPRSeHJ0nk2Kqb0E6w5dTqTaKHwYZR58ommuNou05k-4_HpXRJ2B1Wvv35oS-dPcUcj5uCMLkxrHoAV5aHAAS3hKg)/video/fmp4/589246510/h264_aac/1/manifest.m3u8#cell=cf3
+
+#EXTINF:-1 vod="1" type="movie" content-type="movie" tvg-tmdb="1262471" tvg-logo="https://image.tmdb.org/t/p/original/zVZIcXVMFdbzTTHOThrZX7o2DO7.jpg" group-title="Drama",Laura (2024)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36&Referer=https://www.dailymotion.com/
+https://vod3.cf.dmcdn.net/sec2(QfzT13VLQ7j4rg7UZqki8hZX_cB1x4_CFslZ-PH8HH9NmssVavZdFJFaJn7yLvsDytKsx_o0Nkj2cKeDqAZr1H52AGXxo2cFRem8Ut4wUSr4Zw24Ii6OW6BIBwO4D0L9yZqGB7q9ttpvGsxLq0bXyhvJ5lbdDNBc7837IcIGxac)/video/879/027/569720978_mp4_h264_aac_2.m3u8#cell=cf3
+#EXTINF:-1 vod="1" type="series" content-type="series" tvg-tmdb="" tvg-description="Sinema Hits kedatangan Alexander Matius selaku Director Program dari JAFF21 untuk mengulik lebih dalam dunia kurasi film di salah satu festival film bergengsi di Indonesia. Mulai dari beratnya proses seleksi perfilmnya Indonesia sampai Asia. JAFF21 juga membuka JAFF Market sebagai wadah yang mempertemukan para pelaku industri perfilman untuk membuka peluang kolaborasi dan memperluas jaringan. Penasaran dengan keseruan dan peluang baru di JAFF21? Simak obrolan lengkapnya hanya di Sinema Hits!" director="Rafta Hardiansyah" cast="Diaz Danar, dan  Alexander Matius" serie-title="Sinema Hits" tvg-season="01" tvg-episode="01" tvg-logo="https://picture.dens.tv/poster/files/port/Main-Thumbnail-Sinemahits-Potrait-Eps-21.jpg" group-title="Sinema Hits",S01E01 - Banyak Film Besar Belum Tayang Di Bioskop Tapi Tayang Duluan Di JAFF? Ko Bisa?!
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F155.0.0.0%20Safari%2F537.36&Origin=https%3A%2F%2Fwww.dens.tv&Referer=https%3A%2F%2Fwww.dens.tv%2F
+https://op-svod.dens.tv/04/MVSNH00021/index5.m3u8?app_type=web&userid=wnctpm5uf2j&movieid=10224
+
+#EXTINF:-1 vod="1" type="series" content-type="series" tvg-tmdb="" tvg-description="Aci Resti bersama dengan Fajar Nugra harus membantu Endi Arfian menemukan sosok keluarga yang selama ini dicarinya! Di sisi lain, gara-gara melanggar satu aturan, mereka malah terjebak dalam festival yang engga biasa. Bukannya pulang, justru ada banyak kejadian di luar nalar yang menunggu. Ada apa sebenarnya di balik semua kejadian ini? Kupas keseruan film Hungry Ghost Festival bersama Aci Resti, Sarah Beatrix, dan Jenny Zhang hanya di Sinema Hits!" director="Rafta Hardiansyah" cast="Diaz Danar, Aci Resti, Sarah Beatrix, dan Jenny Zhang" serie-title="Sinema Hits" tvg-season="01" tvg-episode="02" tvg-logo="https://picture.dens.tv/poster/files/port/Main-Thumbnail-Sinemahits-Potrait-Eps-20.jpg" group-title="Sinema Hits",S01E02 - Aci Resti Bantu Endi Arfian Cari Keluarga Aslinya Sampai Ke Semarang?!
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F155.0.0.0%20Safari%2F537.36&Origin=https%3A%2F%2Fwww.dens.tv&Referer=https%3A%2F%2Fwww.dens.tv%2F
+https://op-svod.dens.tv/04/MVSNH00020/index5.m3u8?app_type=web&userid=wnctpm5uf2j&movieid=10220

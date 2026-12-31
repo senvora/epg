@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="airtelxstream.in" site_id="DISTROTV_LIVETVCHANNEL_4595" lang="en" xmltv_id="DISTROTV_LIVETVCHANNEL_4595">FEVA MUSIC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_A1_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_A1_NEWS">Khabar Bharat 360</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AAJ_KI_KHABAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AAJ_KI_KHABAR">AAJ KI KHABAR</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AASTHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AASTHA">AASTHA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABN_TELUGU_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ABN_TELUGU_NEWS">ABN Telugu News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ACTION_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ACTION_CINEMA">Action Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ASTROVAANI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ASTROVAANI">Airtel Astrovaani</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_BANGLA_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_BANGLA_CINEMA">Airtel Bangla Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_BENGAL_INFO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_BENGAL_INFO">Airtel Bengal info</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_BHAKTI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_BHAKTI">Airtel Bhakti</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_BHOJPURI_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_BHOJPURI_CINEMA">Airtel 90s Bollywood</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_BOLLYWOOD_HUNGAMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_BOLLYWOOD_HUNGAMA">Airtel Bollywood Hungama</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_CN_CLASSICS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_CN_CLASSICS">Airtel CN Classics</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_COMEDY_MASALA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_COMEDY_MASALA">Airtel Comedy Masala</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_CUSTOMER_CARE_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_CUSTOMER_CARE_2">Airtel Customer Care 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_6" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_6">Airtel Divya Darshan 671</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_42" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_42">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_43" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_43">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_44" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_44">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_45" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_45">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_46" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_46">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_47" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_47">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_48" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_DIVYA_DARSHAN_48">Airtel Divya Darshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ENTERTAINMENT_HOME_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ENTERTAINMENT_HOME_1">Airtel Entertainment Home 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ENTERTAINMENT_HOME_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ENTERTAINMENT_HOME_2">Airtel Telugu Info 4</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_FITNESS_STUDIO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_FITNESS_STUDIO">Airtel Fitness Studio</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUN_ZONE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUN_ZONE">Airtel Fun Zone</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUNSCHOOL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUNSCHOOL">Airtel FunSchool</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUNSCHOOL2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_FUNSCHOOL2">Airtel FunSchool2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_HD_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_HD_HOME">Airtel HD Home</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_DIARIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_DIARIES">Airtel Hollywood Diaries</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_DIARIES_REPLICA_OF_LCNSYMHYP242" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_DIARIES_REPLICA_OF_LCNSYMHYP242">Airtel Hollywood Diaries Replica of LCN-242</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_MASALA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOLLYWOOD_MASALA">Airtel Hollywood Masala</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOME_STARS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_HOME_STARS">Airtel HOME STARS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ILTIJA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ILTIJA">Airtel Iltija</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_INFO_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_INFO_HOME">Airtel Info Home</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_INFO_HOME_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_INFO_HOME_2">Airtel Info Home 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_1">Airtel Kannada info 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_2">Airtel Kannada info 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_3" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_3">Airtel Kannada Info 3</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_4" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_4">Airtel Tamil Info 3</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_5" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_5">Airtel Kannada Info 5</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_6" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFO_6">Airtel Tamil Info 4</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFOTAINMENT_4" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KANNADA_INFOTAINMENT_4">Airtel Kannada Infotainment 4</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KIDS_JUNIOR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KIDS_JUNIOR">AIRTEL KIDS JUNIOR</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_KOREAN_TVSYMPLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_KOREAN_TVSYMPLUS">Airtel Korean TV+</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAJAMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAJAMA">Airtel Majama</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK">Airtel Make Your Pack</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK_7SYMHYP998" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK_7SYMHYP998">Airtel Make Your Pack 7-998</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK_11SYMHYP998" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MAKE_YOUR_PACK_11SYMHYP998">Airtel Telugu Info 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MALAYALAM_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MALAYALAM_INFO_1">Airtel Home 844</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_INFO_1">Airtel Marathi Info 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_INFO_4" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_INFO_4">Airtel Marathi Info 4</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_MASALA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MARATHI_MASALA">Airtel Marathi Masala</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MINIPLEX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MINIPLEX">Airtel Miniplex</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MINIPLEX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MINIPLEX_HD">Airtel Miniplex HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME">Airtel Movies Home</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME_1">Airtel Movies Home 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MOVIES_HOME_2">Airtel Movies Home 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MUSIC_2_REPLICA_OF_LCNSYMHYP479" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MUSIC_2_REPLICA_OF_LCNSYMHYP479">Airtel Music Replica of LCN-479</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_MUSIC_REPLICA_OF_LCNSYMHYP479" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_MUSIC_REPLICA_OF_LCNSYMHYP479">Airtel Music Replica of LCN-479</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_NESA_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_NESA_INFO_1">Airtel NESA Info 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_NEWS_HOME_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_NEWS_HOME_1">Airtel News Home 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_NEWS_HOME_4" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_NEWS_HOME_4">Airtel News Home 4</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_OFFERS_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_OFFERS_1">Airtel HD Home 99</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ORIYA_INFO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ORIYA_INFO">Airtel oriya info</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_PLAYLIST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_PLAYLIST">Airtel Playlist</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_PLAYLIST_REPLICA_OF_LCNSYMHYP479" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_PLAYLIST_REPLICA_OF_LCNSYMHYP479">Airtel Playlist Replica of LCN-479</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_PUNJABI_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_PUNJABI_CINEMA">Airtel Punjabi Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_RAHASYAMAYA_KAHANIYA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_RAHASYAMAYA_KAHANIYA">Airtel Rahasyamaya Kahaniya</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SADABAHAR_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SADABAHAR_CINEMA">Airtel Sadabahar Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SD_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SD_HOME">Airtel SD Home</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SD_HOME_93" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SD_HOME_93">Airtel SD Home 93</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SHORTS_TV_PLAY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SHORTS_TV_PLAY">Airtel Shorts TV Play</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SHORTS_TV_PLAY_REPLICA_OF_LCNSYMHYP241" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SHORTS_TV_PLAY_REPLICA_OF_LCNSYMHYP241">Airtel Shorts TV Play Replica of LCN-241</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA">Airtel South Masala</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA_1_REPLICA_OF_LCN_199" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA_1_REPLICA_OF_LCN_199">Airtel South Masala 2 Replica of LCN 199</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA_2_REPLICA_OF_LCN_199" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SOUTH_MASALA_2_REPLICA_OF_LCN_199">Airtel South Masala 1 Replica of LCN 199</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SPECIAL_OFFERS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SPECIAL_OFFERS">Airtel Special Offers</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME">AIRTEL STAR PROMO HOME</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME_2">Airtel Star Promo Home 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME_3" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_STAR_PROMO_HOME_3">Airtel Tamil Entertainment HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_SUNEHRE_PAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_SUNEHRE_PAL">Airtel Sunehre Pal</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_CINEMA">Airtel Tamil Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_INFO_1">Airtel Tamil Info 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_INFO_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TAMIL_INFO_2">Airtel Tamil Info 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_BLOCKBUSTERS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_BLOCKBUSTERS">Airtel Telugu Blockbusters</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_CINEMA">Airtel Telugu Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_INFO_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TELUGU_INFO_1">Airtel Telugu Info 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_TN_HOME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_TN_HOME">Airtel TN Home</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_WELLNESS_STUDIO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_WELLNESS_STUDIO">Airtel Wellness Studio</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AIRTEL_ZINDAGI_SPECIAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AIRTEL_ZINDAGI_SPECIAL">Airtel Zindagi Special</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ANIMAL_PLANET_WORLD_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ANIMAL_PLANET_WORLD_HD">Animal Planet HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ANIME_BOOTH_BY_AIRTEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ANIME_BOOTH_BY_AIRTEL">Anime Booth by Airtel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIAN_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIAN_NEWS">ASIAN NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BIG_TV_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BIG_TV_24X7">BIG TV 24X7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BIG_TV_LIVE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BIG_TV_LIVE">Big TV Live</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CUSTOMER_CARE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CUSTOMER_CARE">Customer Care</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DA_NEWS_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DA_NEWS_PLUS">DA NEWS PLUS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DAILY_POST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DAILY_POST">SKYAMA DAILY POST NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DANGAL_TEST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DANGAL_TEST">RJ PM Evidya 149</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_HD_WORLD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISCOVERY_HD_WORLD">Discovery HD World</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_EUROSPORT_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_EUROSPORT_HD">Eurosport HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN">First India News Rajasthan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FM_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FM_NEWS">FM NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GANGAUR_TELEVISION" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GANGAUR_TELEVISION">GANGAUR TELEVISION</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOLDMINES_BOLLYWOOD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOLDMINES_BOLLYWOOD">Goldmines Bollywood</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GTC_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GTC_NEWS">GTC NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GTCSYMUNDERSCOREPUNJABI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GTCSYMUNDERSCOREPUNJABI">GTC PUNJABI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_I_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_I_NEWS">I NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ID_TIMES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ID_TIMES">ID Times</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS">INDIA NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS_HARYANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS_HARYANA">INDIA NEWS HARYANA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS_UPUK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_NEWS_UPUK">INDIA NEWS UPUK</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY_HD">Investigation Discovery HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAY_JAGANNATH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAY_JAGANNATH">Jay JAGANNATH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JINVANI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JINVANI_TV">Jinvani TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_LAKSHYA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_LAKSHYA_TV">Lakshya TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_LIVE_TIMES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_LIVE_TIMES">LIVE TIMES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NB_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NB_NEWS">ASOM Live 24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_LEADER" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_LEADER">News Leader</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_NATION" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_NATION">News Nation</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_PB_HP_HR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_PB_HP_HR">NEWS STATE PUNJAB HIMACHAL HARYANA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NTV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NTV">NTV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_OM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_OM_TV">Om TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_POLIMER_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_POLIMER_NEWS">POLIMER NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_POLIMER_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_POLIMER_TV">POLIMER TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRAG_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRAG_NEWS">Prag News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRATHANA_LIFE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRATHANA_LIFE">Prarthana Life</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RENGONI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RENGONI_TV">Rengoni TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ROZANA_SPOKSMAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ROZANA_SPOKSMAN">ROZANA SPOKESMAN</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SACH_BEDHADAK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SACH_BEDHADAK">Sach Bedhadak</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SADHNA_PRIME_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SADHNA_PRIME_NEWS">Sadhna Prime News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANDESH_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANDESH_NEWS">Sandesh News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANSAD_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANSAD_TV">Sansad TV - 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_RAJYA_SABHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_RAJYA_SABHA">Sansad TV - 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SATSANG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SATSANG">Satsang</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SIDHARTH_BHAKTI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SIDHARTH_BHAKTI">SIDHARTH UTSAV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SIDHARTH_GOLD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SIDHARTH_GOLD">SIDHARTH GOLD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SIDHARTH_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SIDHARTH_TV">SIDHARTH TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_MAX_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_MAX_1">SONY MAX 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4_KANNADA">SONY SPORTS TEN 4 KANNADA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_VIZHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_VIZHA">Sony Vizha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SRI_JAGANNATH_DHAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SRI_JAGANNATH_DHAM">SRI JAGANNATH DHAM</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SRI_SANKARA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SRI_SANKARA">Sri Sankara</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_4K" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_4K">Star 4K</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_T_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_T_NEWS">T NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TLC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TLC">TLC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TLC_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TLC_HD">TLC HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TNP_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TNP_NEWS">TNP NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV5_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV5_KANNADA">TV 5 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV13_GUJARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV13_GUJARATI">TV13 GUJARATI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV24">TV 24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV_27_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV_27_NEWS">TV 27 NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VERTANT_SAMACHAR_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VERTANT_SAMACHAR_PLUS">VERTANT SAMACHAR PLUS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_WELCOME_CHANNEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_WELCOME_CHANNEL">Welcome Channel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_WPN_WORLD_PUNJABI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_WPN_WORLD_PUNJABI">WPN WORLD PUNJABI</channel>
+  <channel site="airtelxstream.in" site_id="MWTV_LIVETVCHANNEL_R_BUSINESS" lang="en" xmltv_id="MWTV_LIVETVCHANNEL_R_BUSINESS">R Business</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_2" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_2">Cineshorts Premiere</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_4" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_4">Pocket Films</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_7" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_7">Runn Action</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_10" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_10">Runn Short Films</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_11" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_11">Runn Thrillers</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_29" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_29">Superfine Hindi</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_31" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_31">News Nation</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_36" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_36">News State UP/UK</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_39" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_39">NH BollyGold</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_40" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_40">NH BollyFlix</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_41" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_41">NH BollyRaga</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_70" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_70">Superfine Tamil</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_94" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_94">Green Gold TV</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_108" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_108">Dice Media</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_109" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_109">Filter Copy</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_119" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_119">Amuzi Sports</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_120" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_120">News State Bihar/JH</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_121" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_121">News State MP/CG</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_122" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_122">News State Punjab/HR</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_123" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_123">Eros Universe Bollywood Cinema</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_124" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_124">Eros Universe Entertainment</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_125" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_125">Mahua Khabar</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_126" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_126">Mahua Play</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_128" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_128">All Time Movies</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_137" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_137">Superfine Telugu</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_179" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_179">NH Tamil Gold</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_190" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_190">ROJA MOVIES</channel>
+  <channel site="airtelxstream.in" site_id="RUNNTV_LIVECHANNEL_192" lang="en" xmltv_id="RUNNTV_LIVECHANNEL_192">ROJA TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_13" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_13">swift short films</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_31" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_31">TV9 Bangla</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_32" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_32">TV9 Gujarati</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_33" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_33">TV9 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_34" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_34">TV9 Marathi</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_35" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_35">TV9 Telugu</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_36" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_36">Bharatvarsh</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_38" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_38">News9Live</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_46" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_46">Hare Krsna Channel</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_47" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_47">Hare Krsna Music</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_48" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_48">Hare Krsna Pravachan</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_78" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_78">Power kids</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_79" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_79">Jungle Book</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_85" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_85">Epic TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_86" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_86">Epic Bharat</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_88" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_88">GFN Soccer TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_120" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_120">Histroy Connect</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_123" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_123">Bloomberg Television</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_124" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_124">Bloomberg Originals</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_149" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_149">BWealthy</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_163" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_163">ZEE NEWS</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_164" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_164">ZEE BIHAR</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_165" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_165">ZEE BUSINESS</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_166" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_166">ZEE PUNJAB</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_167" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_167">ZEE MPCG</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_168" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_168">ZEE 24 GHANTA</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_171" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_171">Bollywood Masala</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_184" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_184">Divya TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_185" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_185">Divya Bhajan TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_264" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_264">Shortfundly Tamil</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_265" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_265">Shortfundly Hindi</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_278" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_278">Fateh TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_287" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_287">Poker Night in America TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_288" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_288">Documentary +</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_291" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_291">Popular Science</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_295" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_295">Pickleball TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_301" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_301">Purple Turle</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_302" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_302">TidPix</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_308" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_308">Punjabi Shorts</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_309" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_309">GTC Punjabi</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_310" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_310">Green Gold</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_311" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_311">Lallantop TV</channel>
+  <channel site="airtelxstream.in" site_id="SWIFTTV_LIVECHANNEL_312" lang="en" xmltv_id="SWIFTTV_LIVECHANNEL_312">kutingg</channel>
+  <channel site="airtelxstream.in" site_id="TIMESPLAY_LIVECHANNEL_channel_20" lang="en" xmltv_id="TIMESPLAY_LIVECHANNEL_channel_20">PICKLEBALL NOW</channel>
+  <channel site="airtelxstream.in" site_id="ZEEFAST_LIVECHANNEL_1" lang="en" xmltv_id="ZEEFAST_LIVECHANNEL_1">Zee Horror Nights</channel>
+  <channel site="airtelxstream.in" site_id="ZEEFAST_LIVECHANNEL_2" lang="en" xmltv_id="ZEEFAST_LIVECHANNEL_2">Zee Dil Se</channel>
+  <channel site="airtelxstream.in" site_id="ZEEFAST_LIVECHANNEL_3" lang="en" xmltv_id="ZEEFAST_LIVECHANNEL_3">Zee South Flix</channel>
+  <channel site="airtelxstream.in" site_id="ZEEFAST_LIVECHANNEL_4" lang="en" xmltv_id="ZEEFAST_LIVECHANNEL_4">Zee Comedy Nation</channel>
+  <channel site="airtelxstream.in" site_id="ZEEFAST_LIVECHANNEL_5" lang="en" xmltv_id="ZEEFAST_LIVECHANNEL_5">Zee Cine Classic</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_7S_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_7S_MUSIC">7S Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9X_JALWA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_9X_JALWA">9X Jalwa</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9XM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_9XM">9XM</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_9X_TASHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_9X_TASHAN">9X Tashan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_10TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_10TV">10TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AADINATH_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AADINATH_TV">AADINATH TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AAJ_TAK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AAJ_TAK">Aaj Tak</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AAJ_TAK_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AAJ_TAK_HD">Aaj Tak HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AAKASH_AATH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AAKASH_AATH">Aakash Aath</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AASEERVATHAM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AASEERVATHAM_TV">Aaseervatham TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABP_ANANDA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ABP_ANANDA">ABP Ananda</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABP_ASMITA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ABP_ASMITA">ABP Asmita</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABP_MAJHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ABP_MAJHA">ABP Majha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ABP_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ABP_NEWS">ABP News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ADITHYA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ADITHYA_TV">Adithya TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ALANKAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ALANKAR">Alankar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_AMV_NETWORK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_AMV_NETWORK">ONLY BHARAT</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ANB_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ANB_NEWS">ANB News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD">Unite8 Sports 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDFLIX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMANDFLIX">Unite8 Sports 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMAND_PICTURES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMAND_PICTURES_HD">&amp; Pictures HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDPICTURES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMANDPICTURES">&amp;Pictures</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMAND_TV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMAND_TV_HD">&amp; TV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDTV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMANDTV">&amp;TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SYMANDXPLOR_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SYMANDXPLOR_HD">&amp;Xplor HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ANIMAL_PLANET" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ANIMAL_PLANET">Animal Planet</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2">Anmol Cinema 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA">Anmol Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_ANMOL">Anmol TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ARADANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ARADANA">ARADANA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ARGUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ARGUS">ARGUS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET_HD">Asianet HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET">Asianet</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET_MOVIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET_MOVIES_HD">Asianet Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET_MOVIES">Asianet Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET_NEWS">Asianet News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASIANET_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASIANET_PLUS">Asianet Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ASSAM_TALKS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ASSAM_TALKS">Assam Talks</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_B4U_BHOJPURI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_B4U_BHOJPURI">B4U Bhojpuri</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_B4U_KADAK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_B4U_KADAK">B4U Kadak</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_B4U_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_B4U_MOVIES">B4U Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_B4U_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_B4U_MUSIC">B4U Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BANSAL_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BANSAL_NEWS">Bansal News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BBC_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BBC_NEWS">BBC News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHAKTI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BHAKTI_TV">Bhakti TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHARAT_24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BHARAT_24">Bharat 24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS">Bharat Express</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR">Bharat Samachar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA">BHOJPURI CINEMA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_BIG_MAGIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_BIG_MAGIC">Big Magic</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CARTOON_NETWORK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CARTOON_NETWORK">Cartoon Network</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS">CARTOON NETWORK HD+</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CBEEBIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CBEEBIES">CBeebies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHANNEL_WIN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHANNEL_WIN">Channel WIN</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHARDIKLA_TIME_TV">Chardikla Time TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHINTU_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHINTU_TV">Chintu TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHUTTI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHUTTI_TV">Chutti TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNBC_AWAAZ" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNBC_AWAAZ">CNBC AWAAZ</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNBC_BAJAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNBC_BAJAR">CNBC Bajar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNBC_TV18" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNBC_TV18">CNBC TV18</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNBC_PRIME_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNBC_PRIME_HD">CNBC TV18 PRIME HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNN_INTERNATIONAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNN_INTERNATIONAL">CNN International</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CNN_NEWS18" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CNN_NEWS18">CNN News18</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_HD">Colors HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS">Colors</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA_HD">Colors Bangla HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA">Colors Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_BANGLA_CINEMA">Colors Bangla Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_HD">Colors Cineplex HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX">Colors Cineplex</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_BOLLYWOOD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_BOLLYWOOD">COLORS CINEPLEX BOLLYWOOD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS">Colors Cineplex Superhits</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_GUJARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_GUJARATI">COLORS GUJARATI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_GUJARATI_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_GUJARATI_CINEMA">Colors Gujarati Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_INFINITY_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_INFINITY_HD">COLORS INFINITY HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_INFINITY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_INFINITY">Colors Infinity</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA_HD">Colors Kannada HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA">Colors kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_KANNADA_CINEMA">Colors Kannada Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_MARATHI_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_MARATHI_HD">Colors Marathi HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_MARATHI">Colors Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_RISHTEY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_RISHTEY">Colors Rishtey</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_SUPER" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_SUPER">Colors Super</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_TAMIL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_TAMIL_HD">Colors Tamil HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_COLORS_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_COLORS_TAMIL">Colors Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CVR_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CVR_NEWS">CVR NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DANGAL_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DANGAL_2">Dangal 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DANGAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DANGAL">Dangal</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_ARUNPRABHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_ARUNPRABHA">DD Arunprabha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_NORTH_EAST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_NORTH_EAST">DD Assam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_BANGLA">DD Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_BHARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_BHARATI">DD Bharati</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_BIHAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_BIHAR">DD Bihar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_CHANDANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_CHANDANA">DD Chandana</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_GIRNAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_GIRNAR">DD Girnar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SHIMLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SHIMLA">DD Himachal</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_INDIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_INDIA">DD India</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_INDIA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_INDIA_HD">DD India HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_KASHIR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_KASHIR">DD Kashir</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_KISAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_KISAN">DD Kisan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_MP" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_MP">DD Madhya Pradesh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_MALAYALAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_MALAYALAM">DD Malayalam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_IMPHAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_IMPHAL">DD Manipur</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SHILLONG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SHILLONG">DD Meghalaya</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD">DD National HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_NATIONAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_NATIONAL">DD National</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_NEWS">DD News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_NEWS_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_NEWS_HD">DD News HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_ORIYA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_ORIYA">DD ODIA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_PUNJABI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_PUNJABI">DD Punjabi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_RAJASTHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_RAJASTHAN">DD Rajasthan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SAHYADRI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SAHYADRI">DD Sahyadri</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SAPTAGIRI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SAPTAGIRI">DD Saptagiri</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SPORTS_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SPORTS_HD">DD Sports HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_SPORTS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_SPORTS">DD Sports</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_TAMIL">DD Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_TRIPURA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_TRIPURA">DD Tripura</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_URDU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_URDU">DD Urdu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_UP" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_UP">DD UTTAR PRADESH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DD_YADAGIRI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DD_YADAGIRI">DD Yadagiri</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DHARM_SANDESH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DHARM_SANDESH">Dharm Sandesh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DHOOM_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DHOOM_MUSIC">Dhoom Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_CHANNEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISCOVERY_CHANNEL">Discovery Channel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_KIDS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISCOVERY_KIDS">Discovery Kids</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_SCIENCE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISCOVERY_SCIENCE">Discovery Science</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO">Discovery Turbo</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD">DISNEY CHANNEL HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL">Disney Channel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD">Disney International HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR">Disney Junior</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DISNEY_STORIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DISNEY_STORIES">Disney Stories</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_D_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_D_TAMIL">D Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_DY365" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_DY365">DY365</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_E24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_E24">E24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA">Enterr10 Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_EPIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_EPIC">Epic</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ET_NOW" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ET_NOW">ET NOW</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH">ET NOW SWADESH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_ABHIRUCHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_ABHIRUCHI">ETV Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_ANDHRA_PRADESH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_ANDHRA_PRADESH">ETV Andhra Pradesh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_BAL_BHARAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_BAL_BHARAT">ETV Bal Bharat</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_CINEMA">ETV Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_LIFE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_LIFE">ETV LIFE Spiritual</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_PLUS">ETV PLUS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_TELANGANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_TELANGANA">ETV Telangana</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_HD">ETV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ETV_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ETV_TELUGU">ETV Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_EUROSPORT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_EUROSPORT">Eurosport</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FAKT_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FAKT_MARATHI">Fakt Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FILAMCHI_BHOJPURI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FILAMCHI_BHOJPURI">EPIC BHOJPURI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FLOWERS_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FLOWERS_TV">Flowers TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_FRANCE_24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_FRANCE_24">France 24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_COMEDY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_COMEDY">Sun Gemini comedy</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_LIFE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_LIFE">Sun Gemini Life</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_MOVIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_MOVIES_HD">Sun Gemini Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_MOVIES">Sun Gemini Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_MUSIC_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_MUSIC_HD">Sun Gemini Music HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_MUSIC">SUN GEMINI MUSIC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_TV">Sun Gemini</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GEMINI_TV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GEMINI_TV_HD">SUN GEMINI HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOLDMINES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOLDMINES">Goldmines</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOODNESS_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOODNESS_TV">Goodness TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY">Good News Today</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOODNEWS_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOODNEWS_TV">Goodnews TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GUBBARE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GUBBARE">EPIC KIDS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GULISTAN_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GULISTAN_NEWS">Gulistan News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GYANDARSHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GYANDARSHAN">Gyandarshan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HARKHABAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HARKHABAR">HARKHABAR</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7">Harvest TV 24x7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HINDI_KHABAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HINDI_KHABAR">Hindi Khabar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HISTORY_TV18_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HISTORY_TV18_HD">History TV18 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HISTORY_TV18" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HISTORY_TV18">History TV18</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HORNBILL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HORNBILL">HORNBILL</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_HUNGAMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_HUNGAMA">HUNGAMA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_IBC24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_IBC24">IBC24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_IND24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_IND24">IND24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_AHEAD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_AHEAD">INDIA AHEAD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_TODAY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_TODAY">India Today</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_TV">India TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS">INDIA TV SPEED NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INH_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INH_24X7">INH 24X7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY">Investigation Discovery</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ISAI_ARUVI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ISAI_ARUVI">Isai Aruvi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ISHARA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ISHARA_TV">EPIC PARIVAR</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ISHWAR_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ISHWAR_TV">Ishwar Bhakti</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAIHIND_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAIHIND_TV">Jaihind TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAI_MAHARASHTRA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAI_MAHARASHTRA">JAI MAHARASHTRA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JALSHA_MOVIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JALSHA_MOVIES_HD">Jalsha Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JALSHA_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JALSHA_MOVIES">Jalsha Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JANAM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JANAM_TV">JANAM TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JANTA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JANTA_TV">Janta TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAN_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAN_TV">JAN TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAYA_MAX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAYA_MAX">Jaya Max</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAYA_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAYA_PLUS">Jaya Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JAYA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JAYA_TV">Jaya TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_J_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_J_MOVIES">J Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JONACK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JONACK">Jonack</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_JOTHI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_JOTHI_TV">JOTHI TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KAIRALI_NEWS">Kairali News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KAIRALI_TV">Kairali TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KAIRALI_WE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KAIRALI_WE">Kairali We</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MURASU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MURASU">Murasu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SEITHIGAL_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SEITHIGAL_24X7">Seithigal 24x7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KALAIGNAR_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KALAIGNAR_TV">Kalaignar TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KALINGA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KALINGA_TV">Kalinga TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KANAK_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KANAK_NEWS">KANAK NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KAUMUDY_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KAUMUDY_TV">Kaumudy TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA">Khushboo Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KOCHU_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KOCHU_TV">Kochu TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KTV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KTV_HD">KTV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KTV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KTV">KTV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_KUSHI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_KUSHI_TV">Kushi TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MADHA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MADHA_TV">Madha tv</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MAHAA_MAX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MAHAA_MAX">MAHAA MAX</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MAKKAL_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MAKKAL_TV">Makkal TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MANORAMA_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MANORAMA_NEWS">Manorama News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MANORANJAN_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MANORANJAN_TV">Manoranjan Tv</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MATHRUBHUMI_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MATHRUBHUMI_NEWS">Mathrubhumi News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA_HD">Mazhavil Manorama HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MAZHAVIL_MANORAMA">Mazhavil Manorama</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MEDIA_ONE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MEDIA_ONE">MEDIA ONE</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MEGA_24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MEGA_24">Mega 24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MEGA_MUSIQ" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MEGA_MUSIQ">Mega Musiq</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MEGA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MEGA_TV">Mega TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MH1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MH1">MH1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MH_ONE_SHRADDHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MH_ONE_SHRADDHA">MH One Shraddha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MIRROR_NOW" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MIRROR_NOW">MIRROR NOW</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MNX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MNX_HD">MNX - HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MNX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MNX">MNX</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MOVIES_NOW_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MOVIES_NOW_HD">MOVIES NOW HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MOVIES_NOW" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MOVIES_NOW">MOVIES NOW</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MNSYMPLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MNSYMPLUS">MN+</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MTV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MTV">MTV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_MUNSIF_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_MUNSIF_TV">Munsif TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TAMIL_NAAPTOL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TAMIL_NAAPTOL">Tamil Naaptol</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TELUGU_NAAPTOL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TELUGU_NAAPTOL">Telugu Naaptol</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NAMBIKKAI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NAMBIKKAI_TV">Nambikkai TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL_HD">National Geographic Channel HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL">National Geographic Channel</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NAT_GEO_WILD_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NAT_GEO_WILD_HD">Nat Geo Wild HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NAT_GEO_WILD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NAT_GEO_WILD">Nat Geo wild</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_24X7">NDTV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_GOOD_TIMES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_GOOD_TIMES">GOOD TiMES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_INDIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_INDIA">NDTV India</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_MPCG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_MPCG">NDTV MPCG</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_MARATHI">NDTV Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME">NDTV Profit Prime</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN">NDTV Rajasthan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_1_INDIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_1_INDIA">News 1 India</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_7">News7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST">News18 Assam North-East</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_BANGLA">News18 Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_BIHAR_JHARKHAND" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_BIHAR_JHARKHAND">News18 Bihar Jharkhand</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI">News18 Gujarati</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_INDIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_INDIA">News18 India</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_JK_HIMACHAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_JK_HIMACHAL">News18 Delhi NCR JK</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_KANNADA">News18 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_KERALA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_KERALA">News18 Kerala</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT">News18 Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH">News18 Madhya Pradesh Chhattisgarh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_ODIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_ODIA">News18 Odia</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA">News18 Punjab HR HP</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN">News18 Rajasthan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU">News18 Tamil Nadu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND">News18 Uttar Pradesh Uttarakhand</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS24" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS24">News24</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS24_MPCG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS24_MPCG">News24 MPCG</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_LIVE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_LIVE">News Live</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7">NEWS MALAYALAM 24 X 7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH">News State Madhya Pradesh Chhattisgarh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK">News State UP UK</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7">News Tamil 24X7</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NICK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NICK">Nick</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NICK_HDSYMPLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NICK_HDSYMPLUS">NICK HD+</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NICK_JUNIOR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NICK_JUNIOR">Nick Junior</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE">North East Live</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_OTV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_OTV">OTV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE">Paras Gold One</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PEACE_OF_MIND" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PEACE_OF_MIND">Peace of Mind</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PITAARA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PITAARA">Pitaara</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_POGO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_POGO">Pogo</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_POWER_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_POWER_TV">Power TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRARTHANA_BHAWAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRARTHANA_BHAWAN">Prarthana Bhawan</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRATIDIN_TIME" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRATIDIN_TIME">Pratidin Time</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRAVAH_PICTURE_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRAVAH_PICTURE_HD">Pravah Picture HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PRAVAH_PICTURE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PRAVAH_PICTURE">Pravah Picture</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHANNEL_36_UP_UK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHANNEL_36_UP_UK">Prime 9 Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_CHAKDE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_CHAKDE">PTC Chakde</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_MUSIC">PTC Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_NEWS">PTC News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_PUNJABI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_PUNJABI">PTC Punjabi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_PUNJABI_GOLD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_PUNJABI_GOLD">PTC Punjabi Gold</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PTC_SIMRAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PTC_SIMRAN">PTC Simran</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUBLIC_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUBLIC_MOVIES">PUBLIC MOVIES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUBLIC_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUBLIC_MUSIC">PUBLIC MUSIC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUBLIC_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUBLIC_TV">Public TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUDHARI_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUDHARI_NEWS">Pudhari News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUTHIYA_THALAIMURAI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUTHIYA_THALAIMURAI">Puthiya Thalaimurai</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_PUTHU_YUGAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_PUTHU_YUGAM">Puthu Yugam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA">RAFTAAR MEDIA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_NAGAICHUVAI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_NAGAICHUVAI">RAJ NAGAICHUVAI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS">Raj Digital Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_KANNADA">Raj Musix Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_MALAYALAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_MALAYALAM">Raj Musix Malayalam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TAMIL">Raj Musix Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU">Raj Musix Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_TAMIL">Raj News Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_KANNADA">Raj News Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM">Raj News Malayalam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_NEWS_TELUGU">Raj News Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAJ_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAJ_TV">Raj TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RAMDHENU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RAMDHENU">Ramdhenu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RANG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RANG">Rang</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_REPORTER_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_REPORTER_TV">REPORTER TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA">Republic Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_R_BHARAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_R_BHARAT">Republic Bharat</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA">Republic Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_REPUBLIC_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_REPUBLIC_TV">Republic Tv</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ROMEDY_NOW" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ROMEDY_NOW">ROMEDY NOW</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RT">RT</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_RUPOSHI_BANGLA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_RUPOSHI_BANGLA_TV">Ruposhi Bangla TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SAAM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SAAM_TV">Saam TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SADHNA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SADHNA">Sadhna Gold</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SAFARI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SAFARI_TV">Safari TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SAI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SAI_TV">SAI TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SAKSHI_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SAKSHI_TV">Sakshi TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SALAAM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SALAAM_TV">Salaam TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANGEET_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANGEET_BANGLA">Sangeet Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANGEET_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANGEET_MARATHI">Sangeet Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD">Sansad TV - 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANSAD_TV_HD">Sansad TV - 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANSKAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANSKAR">Sanskar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SANTVANI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SANTVANI">Santvani</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM">Sarv Dharam Sangam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SATHIYAM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SATHIYAM_TV">Sathiyam TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SHALOM_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SHALOM_TV">Shalom TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_CHUMBAK_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_CHUMBAK_TV">SHEMAROO JOSH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA">SHEMAROO MARATHIBANA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SHEMAROO_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SHEMAROO_TV">Shemaroo TV</channel>
+  <channel site="airtelxstream.in" site_id="XSTREAMADS_LIVETVCHANNEL_shikshatv" lang="en" xmltv_id="XSTREAMADS_LIVETVCHANNEL_shikshatv">Shiksha TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SHOWBOX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SHOWBOX">EPIC MUSIC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV">Shubhsandesh TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SIRIPPOLI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SIRIPPOLI">Sirippoli</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONIC">Sonic</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_8" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_8">SONY AATH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH_HD">Sony BBC earth HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_BBC_EARTH">Sony BBC earth</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SET_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SET_HD">SET HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SET" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SET">SET</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_MARATHI">Sony Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_MAX_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_MAX_2">Sony Max 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_MAX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_MAX_HD">Sony MAX HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_MAX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_MAX">SONY Max</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_PAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_PAL">Sony Pal</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_PIX_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_PIX_HD">Sony Pix HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_PIX" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_PIX">SONY PIX</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SAB_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SAB_HD">Sony SAB HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SAB" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SAB">SONY SAB</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1_HD">SONY SPORTS TEN 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1">SONY SPORTS TEN 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2_HD">SONY SPORTS TEN 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2">SONY SPORTS TEN 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3_HD">SONY SPORTS TEN 3 HINDI HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_3">Sony Sports Ten 3 Hindi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4">SONY SPORTS TEN 4 TAMIL</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4_HD">Sony Sports Ten 4 Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD">SONY SPORTS TEN 5 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5">SONY SPORTS TEN 5</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_WAH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_WAH">Sony Wah</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SONY_YAY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SONY_YAY">Sony Yay</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_BHARAT_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_BHARAT_HD">Star Bharat HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_BHARAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_BHARAT">Star Bharat</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_2_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_2_HD">Star Gold 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_2">Star Gold 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_HD">Star Gold HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD">Star Gold</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_ROMANCE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_ROMANCE">Star Gold Romance</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT_HD">Star Gold Select HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT">Star Gold Select</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_THRILLS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_GOLD_THRILLS">Star Gold Thrills</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_JALSHA_HD">Star Jalsha HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_JALSHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_JALSHA">Star Jalsha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_KIRAN" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_KIRAN">Star Kiran</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA_HD">Maa TV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA">Maa TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_GOLD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA_GOLD">Maa Gold</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES_HD">Star Maa Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES">Maa Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MUSIC">Star Maa Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD">Star Movies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES">STAR MOVIES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT_HD">Star Movies Select HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT">STAR MOVIES SELECT</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_PLUS_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_PLUS_HD">Star Plus HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_PLUS">Star Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_PRAVAH_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_PRAVAH_HD">Star Pravah HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_PRAVAH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_PRAVAH">Star Pravah</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD">Star Sports 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1">Star Sports 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD_HINDI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD_HINDI">Star Sports Hindi 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HINDI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HINDI">Star Sports Hindi 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_KANNADA">Star Sports 1 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TAMIL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TAMIL_HD">Star Sports 1 Tamil HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_TAMIL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_TAMIL_HD">Star Sports 2 Tamil HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TAMIL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TAMIL">Star Sports 1 Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TELUGU_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TELUGU_HD">Star Sports 1 Telugu HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_TELUGU_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_TELUGU_HD">Star Sports 2 Telugu HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_TELUGU">Star Sports 1 Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD">Star Sports 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_2">Star Sports 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SPORTS18_SYMHYP_1_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SPORTS18_SYMHYP_1_HD">Star Sports 2 Hindi HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SPORTS18SYMHYP1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SPORTS18SYMHYP1">Star Sports 2 Hindi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_FIRST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_FIRST">Star Sports 2 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SPORTS18SYMHYP3" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SPORTS18SYMHYP3">Star Sports 2 Tamil</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SPORTS_18_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SPORTS_18_2">Star Sports 2 Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_3" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_3">Star Sports 3</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL">STAR SPORTS KHEL</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1_HD">Star Sports Select 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1">Star Sports Select 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2_HD">Star Sports Select 2 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2">Star Sports Select 2</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA_HD">Star Suvarna HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA">Star Suvarna</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA_PLUS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_SUVARNA_PLUS">Star Suvarna Plus</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_UTSAV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_UTSAV">Star Utsav</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_UTSAV_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_UTSAV_MOVIES">STAR UTSAV MOVIES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VIJAY_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VIJAY_HD">Star Vijay HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_STAR_VIJAY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_STAR_VIJAY">Star Vijay</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUBHAVAARTHA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUBHAVAARTHA">Subhavaartha</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS">Sudarshan News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_BANGLA">Sun Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_LIFE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_LIFE">Sun Life</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_MARATHI_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_MARATHI_HD">Sun Marathi HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_MARATHI">SUN MARATHI</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_MUSIC_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_MUSIC_HD">Sun Music HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_MUSIC">Sun Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_NEO" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_NEO">SUN NEO</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_NEWS">Sun News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_TV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_TV_HD">Sun TV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUN_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUN_TV">Sun TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SUPER_HUNGAMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SUPER_HUNGAMA">Super Hungama</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SURYA_COMEDY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SURYA_COMEDY">Sun Surya Comedy</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SURYA_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SURYA_MOVIES">Sun Surya Movies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SURYA_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SURYA_MUSIC">Sun Surya Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SURYA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SURYA_HD">Sun Surya HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_SURYA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_SURYA_TV">Sun Surya</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TAMIL_JANAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TAMIL_JANAM">TAMIL JANAM</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TARANG_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TARANG_MUSIC">Tarang Music</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TARANG" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TARANG">Tarang</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TIMES_NOW" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TIMES_NOW">TIMES NOW</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT">NAVBHARAT</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD">Times Now Navbharat HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_WORLD_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_WORLD_HD">Times Now World HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TOTAL_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TOTAL_TV">Total TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TRAVELXP" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TRAVELXP">Travelxp</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV5_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV5_TELUGU">TV5 Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_BANGLA">TV9 Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH">TV9 Bharatvarsh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_GUJARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_GUJARATI">TV9 Gujarati</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_KANNADA">TV9 Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_MARATHI">TV9 Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS">TV9 Telugu News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_TWENTY_FOUR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_TWENTY_FOUR">Twenty Four</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_UDAYA_COMEDY" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_UDAYA_COMEDY">Sun Udaya Comedy</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_UDAYA_MOVIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_UDAYA_MOVIES">SUN UDAYA MOVIES</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_UDAYA_MUSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_UDAYA_MUSIC">SUN UDAYA MUSIC</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_UDAYA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_UDAYA_HD">Sun Udaya HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_UDAYA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_UDAYA_TV">SUN UDAYA</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_V6_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_V6_NEWS">V6 NEWS</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VASANTH_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VASANTH_TV">Vasanth TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VIJAY_SUPER_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VIJAY_SUPER_HD">VIJAY SUPER HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VIJAYSUPER" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VIJAYSUPER">VIJAYSUPER</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VIJAY_TAKKAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VIJAY_TAKKAR">Vijay Takkar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VIP_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VIP_NEWS">VIP News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VISSA_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VISSA_TV">Vissa TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VISTAAR_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VISTAAR_NEWS">Vistaar News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_VTV_GUJARATI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_VTV_GUJARATI">VTV Gujarati</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_WION" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_WION">WION</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_24_GHANTA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_24_GHANTA">Zee 24 Ghanta</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_24_KALAK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_24_KALAK">Zee 24 Kalak</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_24_TAAS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_24_TAAS">Zee 24 Taas</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA_HD">Zee Bangla HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA">Zee Bangla</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BANGLA_CINEMA">Zee Bangla Sonar</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BHARAT" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BHARAT">Zee Bharat</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BIHAR_JHARKHAND" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BIHAR_JHARKHAND">Zee Bihar Jharkhand</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BISKOPE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BISKOPE">Zee Biskope</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BOLLYWOOD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BOLLYWOOD">Zee Bollywood</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_BUSINESS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_BUSINESS">Zee Business</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD">Unite8 Sports 1 HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CAFE" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CAFE">Unite8 Sports 1</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMA_HD">Zee Cinema HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMA">Zee Cinema</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMALU_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMALU_HD">Zee Cinemalu HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMALU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CINEMALU">Zee Cinemalu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_CLASSIC" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_CLASSIC">Zee Classic</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_DELHI_NCR_HARYANA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_DELHI_NCR_HARYANA">ZEE Delhi NCR Haryana</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_KANNADA_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_KANNADA_HD">Zee Kannada HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_KANNADA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_KANNADA">Zee Kannada</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_KERALAM_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_KERALAM_HD">Zee Keralam HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_KERALAM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_KERALAM">Zee Keralam</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_MADHYA_PRADESH_CHHATTISGARH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_MADHYA_PRADESH_CHHATTISGARH">Zee Madhya Pradesh Chhattisgarh</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_MARATHI_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_MARATHI_HD">Zee Marathi HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_MARATHI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_MARATHI">Zee Marathi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_NEWS">Zee News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_PICCHAR_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_PICCHAR_HD">Zee Power HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_PICCHAR" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_PICCHAR">Zee Power</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_PUNJAB_HARYANA_HIMACHAL" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_PUNJAB_HARYANA_HIMACHAL">Zee Punjab Haryana Himachal</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_PUNJABI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_PUNJABI">Zee Punjabi</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_RAJASTHAN_NEWS" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_RAJASTHAN_NEWS">Zee Rajasthan News</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_SARTHAK" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_SARTHAK">Zee Sarthak</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TALKIES_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TALKIES_HD">Zee Talkies HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TALKIES" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TALKIES">Zee Talkies</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TAMIL_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TAMIL_HD">Zee Tamil HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TAMIZH" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TAMIZH">ZEE TAMIZH</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TELUGU_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TELUGU_HD">Zee Telugu HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TELUGU" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TELUGU">Zee Telugu</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_THIRAI_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_THIRAI_HD">ZEE THIRAI HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_THIRAI" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_THIRAI">Zee Thirai</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TV_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TV_HD">Zee TV HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_TV" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_TV">Zee TV</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_UTTAR_PRADESH_UTTARAKHAND" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_UTTAR_PRADESH_UTTARAKHAND">Zee Uttar Pradesh Uttarakhand</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_YUVA" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_YUVA">Zee Yuva</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_ZEST_HD" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_ZEST_HD">ZEE ZEST HD</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZEE_ZEST" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZEE_ZEST">Zee Zest</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZING" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZING">Zing</channel>
+  <channel site="airtelxstream.in" site_id="LIVETV_LIVETVCHANNEL_ZOOM" lang="en" xmltv_id="LIVETV_LIVETVCHANNEL_ZOOM">Zoom</channel>
+</channels>

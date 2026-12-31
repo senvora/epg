@@ -1,0 +1,162 @@
+name: Jio EPG Generator
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jiotv-epg-generator
+  cancel-in-progress: false
+
+jobs:
+  generate-epg:
+    name: Generate JioTV EPG
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+
+      # ------------------------------------------------------
+      # 1. CHECKOUT REPOSITORY
+      # ------------------------------------------------------
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      # ------------------------------------------------------
+      # 2. SETUP NODE.JS
+      # ------------------------------------------------------
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # ------------------------------------------------------
+      # 3. INSTALL DEPENDENCIES
+      # ------------------------------------------------------
+
+      - name: Install dependencies
+        env:
+          npm_config_loglevel: silent
+        run: |
+          set -euo pipefail
+
+          npm install axios@latest https-proxy-agent@latest \
+            --save --no-audit --no-fund \
+            >/dev/null 2>&1
+
+          npm ci --no-audit --no-fund \
+            >/dev/null 2>&1
+
+      # ------------------------------------------------------
+      # 4. GENERATE JIOTV EPG
+      # ------------------------------------------------------
+
+      - name: Generate JioTV EPG
+        id: generate
+        env:
+          TZ: Asia/Kolkata
+          JIOTV_EPG_API: ${{ vars.JIOTV_EPG_API }}
+          HPROXY_API_URL: ${{ vars.HPROXY_API_URL }}
+        run: |
+          set -euo pipefail
+
+          node scripts/jiotv.js >/dev/null 2>&1
+
+      # ------------------------------------------------------
+      # 5. VERIFY GENERATED FILES
+      # ------------------------------------------------------
+
+      - name: Verify generated files
+        id: verify
+        run: |
+          set -euo pipefail
+
+          test -s epg/jiotv.xml.gz
+          test -s epg/channels.json
+
+          gzip -t epg/jiotv.xml.gz
+
+          node -e "
+            JSON.parse(
+              require('node:fs').readFileSync(
+                'epg/channels.json',
+                'utf8'
+              )
+            );
+          " >/dev/null 2>&1
+
+      # ------------------------------------------------------
+      # 6. COMMIT AND PUSH EPG
+      # ------------------------------------------------------
+
+      - name: Commit and push EPG
+        id: commit
+        shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: 0
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add \
+            package.json \
+            package-lock.json \
+            epg/channels.json \
+            epg/jiotv.xml.gz
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git commit -m "Auto Updated JioTV EPG" >/dev/null 2>&1
+
+          for attempt in 1 2 3; do
+
+            git fetch origin main >/dev/null 2>&1
+
+            if ! git rebase origin/main >/dev/null 2>&1; then
+              git rebase --abort >/dev/null 2>&1 || true
+              exit 1
+            fi
+
+            if git push origin HEAD:main >/dev/null 2>&1; then
+              exit 0
+            fi
+
+            sleep 5
+
+          done
+
+          exit 1
+
+      # ------------------------------------------------------
+      # 7. FINAL SUMMARY
+      # ------------------------------------------------------
+
+      - name: Jio EPG Generator Summary
+        if: always()
+        env:
+          GENERATION_STATUS: ${{ steps.generate.outcome }}
+          VERIFICATION_STATUS: ${{ steps.verify.outcome }}
+          COMMIT_STATUS: ${{ steps.commit.outcome }}
+          WORKFLOW_STATUS: ${{ job.status }}
+        run: |
+          echo "======================================"
+          echo "         JIO EPG GENERATOR"
+          echo "======================================"
+          echo "Timezone: Asia/Kolkata"
+          echo "Generation: ${GENERATION_STATUS:-Not run}"
+          echo "Verification: ${VERIFICATION_STATUS:-Not run}"
+          echo "Commit & push: ${COMMIT_STATUS:-Not run}"
+          echo "Workflow status: ${WORKFLOW_STATUS}"
+          echo "======================================"

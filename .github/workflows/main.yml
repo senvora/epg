@@ -1,0 +1,217 @@
+name: Generate EPG
+
+on:
+  workflow_dispatch:
+
+env:
+  TZ: Asia/Kolkata
+  EPG_TIMEZONE: Asia/Kolkata
+
+  RUN_ALL_ENABLED: "false"
+
+  RUNNTV_JSON_URL: ${{ secrets.RUNNTV_JSON_URL }}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-epg
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      # ------------------------------------------------------
+      # 1. CHECKOUT
+      # ------------------------------------------------------
+
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          show-progress: false
+
+      # ------------------------------------------------------
+      # 2. SETUP PYTHON
+      # ------------------------------------------------------
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # ------------------------------------------------------
+      # 3. SETUP NODE.JS
+      # ------------------------------------------------------
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
+      # ------------------------------------------------------
+      # 4. SHOW RUNTIME VERSIONS
+      # ------------------------------------------------------
+
+      - name: Show Runtime Versions
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Node.js:"
+          node --version
+
+          echo "npm:"
+          npm --version
+
+          echo "Python:"
+          python --version
+
+          echo "Timezone: $TZ"
+
+      # ------------------------------------------------------
+      # 5. SYNCHRONIZE PACKAGE LOCK AND INSTALL DEPENDENCIES
+      # ------------------------------------------------------
+
+      - name: Synchronize and Install Dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [ ! -f package.json ]; then
+            echo "::error::package.json not found."
+            exit 1
+          fi
+
+          echo "Synchronizing package-lock.json..."
+
+          npm install --package-lock-only --no-audit --no-fund
+
+          echo "Installing dependencies..."
+
+          npm ci --no-audit --no-fund
+
+          echo "Dependencies installed successfully."
+
+      # ------------------------------------------------------
+      # 6. EXECUTION MODE
+      # ------------------------------------------------------
+
+      - name: Show Execution Mode
+        shell: bash
+        run: |
+          if [ "$RUN_ALL_ENABLED" = "true" ]; then
+            echo "Mode: RUN ALL ENABLED SCRIPTS"
+          else
+            echo "Mode: RESPECT INDIVIDUAL INTERVALS"
+          fi
+
+      # ------------------------------------------------------
+      # 7. GENERATE EPG
+      # ------------------------------------------------------
+
+      - name: Generate EPG
+        id: generate
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          LOG_FILE="$RUNNER_TEMP/epg-private.log"
+
+          if node scripts/index.js > "$LOG_FILE" 2>&1; then
+            rm -f "$LOG_FILE"
+            echo "EPG generation completed successfully."
+          else
+            echo "::error::EPG generation failed. Detailed logs are suppressed."
+            echo "Log file: $LOG_FILE"
+            exit 1
+          fi
+
+      # ------------------------------------------------------
+      # 8. CLEANUP SOURCE
+      # ------------------------------------------------------
+
+      - name: Cleanup Source
+        id: cleanup
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          rm -rf .epg-source
+
+          rm -f playlist/samsung-tvplus-original.m3u8
+        
+          echo "Cleanup completed."
+
+      # ------------------------------------------------------
+      # 9. COMMIT & PUSH
+      # ------------------------------------------------------
+
+      - name: Commit & Push EPG
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "senvora"
+          git config user.email "192395417+senvora@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Auto Updated"
+
+          for attempt in 1 2 3; do
+
+            echo "Push attempt $attempt/3"
+
+            if ! git fetch origin main; then
+              sleep 5
+              continue
+            fi
+
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Git rebase failed."
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "EPG changes successfully pushed."
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "::error::Git push failed after 3 attempts."
+          exit 1
+
+      # ------------------------------------------------------
+      # 10. FINAL SUMMARY
+      # ------------------------------------------------------
+
+      - name: Generate EPG Summary
+        if: always()
+        shell: bash
+        run: |
+          echo "======================================"
+          echo "             GENERATE EPG"
+          echo "======================================"
+          echo "Timezone: Asia/Kolkata"
+          echo "Node.js: $(node --version)"
+          echo "Python: $(python --version)"
+          echo "Execution mode: $RUN_ALL_ENABLED"
+          echo "EPG generation: ${{ steps.generate.outcome || 'Not run' }}"
+          echo "Cleanup: ${{ steps.cleanup.outcome || 'Not run' }}"
+          echo "Commit & push: ${{ steps.commit.outcome || 'Not run' }}"
+          echo "Workflow status: ${{ job.status }}"
+          echo "======================================"
