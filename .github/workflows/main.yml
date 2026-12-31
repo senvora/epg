@@ -7,9 +7,10 @@ env:
   TZ: Asia/Kolkata
   EPG_TIMEZONE: Asia/Kolkata
 
-  RUN_ALL_ENABLED: "false"
+  RUN_ALL_ENABLED: "true"
 
   RUNNTV_JSON_URL: ${{ secrets.RUNNTV_JSON_URL }}
+  LGTV_PLAYLIST_URL: ${{ secrets.LGTV_PLAYLIST_URL }}
 
 permissions:
   contents: write
